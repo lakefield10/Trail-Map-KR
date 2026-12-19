@@ -1,0 +1,24 @@
+Copyright (c) 2026 TrailMap KR (산행지도) · lakefield10
+All rights reserved.
+
+This repository hosts the compiled static web application for TrailMap KR
+(https://lakefield10.github.io/Trail-Map-KR/).
+
+Original UI design, application code, bilingual translations, and curated
+route/trailhead summaries are protected by copyright and may not be copied,
+redistributed, repackaged, or used commercially without prior written
+permission from the author.
+
+Third-Party Data & Libraries (NOT covered by the restriction above)
+------------------------------------------------------------------
+- MapLibre GL JS (BSD-3-Clause)
+- OpenStreetMap contributors (ODbL) via OpenFreeMap
+- AWS Open Data Terrarium DEM tiles
+- Esri World Imagery satellite tiles
+- Open-Meteo weather & air quality API
+- Korea Forest Service (산림청) & Korea National Park Service (국립공원공단)
+  & Hallasan National Park public trail information
+- Blackyak Alpine Club (BAC) mountain listings
+
+All rights to third-party data, imagery, and open-source libraries remain
+with their respective owners and are subject to their own licenses.
