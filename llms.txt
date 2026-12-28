@@ -1,0 +1,20 @@
+# 산행지도 (TrailMap KR)
+
+> 한국 명산(BAC 명산 100·100+)의 등산 코스를 지도로 보여 주는 사이트입니다. 공식 자료로 검증한 코스만 보여 줍니다.
+> A map of hiking courses on Korea's famous mountains (BAC 100 and 100+). Only courses checked against official sources are shown.
+
+## 데이터 / Data
+
+- [data.json](https://lakefield10.github.io/Trail-Map-KR/data.json): 산과 코스 목록 (한·영). Mountains and courses in Korean and English.
+
+## 주소 규칙 / Links
+
+- 산 열기 / Open a mountain: https://lakefield10.github.io/Trail-Map-KR/#m=<산 id>
+- 코스 열기 / Open a course: https://lakefield10.github.io/Trail-Map-KR/#m=<산 id>&r=<코스 id>
+- 영어 화면 / English: 끝에 &lang=en 을 붙입니다. Add &lang=en.
+
+## 쓸 때 지킬 것 / Usage notes
+
+- 날씨와 입산 통제는 이 데이터에 없습니다. 각 코스의 공식 안내 링크에서 확인하세요.
+- Weather and trail closures are not in this data. Check each course's official link.
+- 거리와 시간은 공식 안내 기준입니다. Distances and times follow official guides.
