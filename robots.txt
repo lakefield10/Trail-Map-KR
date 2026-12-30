@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lakefield10.github.io/Trail-Map-KR/sitemap.xml

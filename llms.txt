@@ -5,10 +5,14 @@
 
 ## 데이터 / Data
 
-- [data.json](https://lakefield10.github.io/Trail-Map-KR/data.json): 산과 코스 목록 (한·영). Mountains and courses in Korean and English.
+- [data.json](https://lakefield10.github.io/Trail-Map-KR/data.json): 산과 코스 구조화 목록 (한·영). Structured JSON of mountains and courses in Korean and English.
+- [llms-full.txt](https://lakefield10.github.io/Trail-Map-KR/llms-full.txt): 코스·교통·주차·통제 전체 마크다운 요약. Full Markdown reference for agents.
+- [전국 등산 코스 목록](https://lakefield10.github.io/Trail-Map-KR/m/): 검색엔진·에이전트용 산별 정적 HTML 페이지. Static HTML directory by mountain.
+- [sitemap.xml](https://lakefield10.github.io/Trail-Map-KR/sitemap.xml): 전체 정적 페이지 사이트맵. Sitemap of static pages.
 
 ## 주소 규칙 / Links
 
+- 산별 정적 페이지 / Static page: https://lakefield10.github.io/Trail-Map-KR/m/<산 id>/
 - 산 열기 / Open a mountain: https://lakefield10.github.io/Trail-Map-KR/#m=<산 id>
 - 코스 열기 / Open a course: https://lakefield10.github.io/Trail-Map-KR/#m=<산 id>&r=<코스 id>
 - 영어 화면 / English: 끝에 &lang=en 을 붙입니다. Add &lang=en.
