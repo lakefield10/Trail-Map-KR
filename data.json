@@ -6650,7 +6650,7 @@
       },
       "peak": {
         "ko": "축령산 정상석",
-        "en": "Chukryeongsan Summit Stone"
+        "en": "Chungnyeongsan Summit Stone"
       },
       "region": {
         "ko": "경기",
@@ -6664,8 +6664,152 @@
       "lat": 37.752706,
       "lng": 127.333934,
       "bacGroup": "100+",
+      "pageUrl": "https://lakefield10.github.io/Trail-Map-KR/m/chungnyeongsan/",
       "url": "https://lakefield10.github.io/Trail-Map-KR/#m=chungnyeongsan",
-      "courses": []
+      "courses": [
+        {
+          "id": "cr-hyuyang-round",
+          "url": "https://lakefield10.github.io/Trail-Map-KR/#m=chungnyeongsan&r=cr-hyuyang-round",
+          "name": {
+            "ko": "축령산자연휴양림 · 전나무숲 · 축령산 왕복",
+            "en": "Chungnyeongsan Natural Recreation Forest · Fir Forest · Chungnyeongsan Out and back"
+          },
+          "label": {
+            "ko": "최단 코스",
+            "en": "Shortest"
+          },
+          "trip": {
+            "ko": "왕복",
+            "en": "Out and back"
+          },
+          "difficulty": {
+            "ko": "보통",
+            "en": "Moderate"
+          },
+          "distanceKm": 6.4,
+          "durationMin": 165,
+          "durationWithRestMin": 190,
+          "ascentM": 620,
+          "summary": {
+            "ko": "자연휴양림에서 전나무숲길을 지나 축령산 정상에 오른 뒤 같은 길로 돌아옵니다.",
+            "en": "Follow the fir forest trail from Chungnyeongsan Natural Recreation Forest to the summit and back."
+          },
+          "start": {
+            "ko": "축령산자연휴양림 입구",
+            "en": "Chungnyeongsan Recreation Forest Entrance",
+            "lat": 37.7527,
+            "lng": 127.30891
+          },
+          "end": {
+            "ko": "축령산자연휴양림 입구",
+            "en": "Chungnyeongsan Recreation Forest Entrance",
+            "lat": 37.7527,
+            "lng": 127.30891
+          },
+          "transit": {
+            "start": {
+              "ko": "축령산자연휴양림 버스종점",
+              "en": "Chungnyeongsan Recreation Forest Bus Terminus"
+            }
+          },
+          "parking": {
+            "lots": [
+              {
+                "name": {
+                  "ko": "축령산자연휴양림 주차장",
+                  "en": "Chungnyeongsan Recreation Forest Parking Lot"
+                }
+              }
+            ]
+          },
+          "summit": {
+            "ko": "축령산 정상",
+            "en": "Chungnyeongsan Summit"
+          },
+          "source": {
+            "track": {
+              "ko": "산림청 공식 GPX",
+              "en": "KFS Official GPX"
+            },
+            "guide": {
+              "ko": "한국등산트레킹지원센터",
+              "en": "Korea Trekking Support Center"
+            },
+            "url": "https://www.data.go.kr/data/15098177/fileData.do"
+          }
+        },
+        {
+          "id": "cr-hyuyang-loop",
+          "url": "https://lakefield10.github.io/Trail-Map-KR/#m=chungnyeongsan&r=cr-hyuyang-loop",
+          "name": {
+            "ko": "축령산자연휴양림 · 수리바위 · 축령산 순환",
+            "en": "Chungnyeongsan Natural Recreation Forest · Suribawi · Chungnyeongsan Loop"
+          },
+          "label": {
+            "ko": "대표 코스",
+            "en": "Classic"
+          },
+          "trip": {
+            "ko": "순환",
+            "en": "Loop"
+          },
+          "difficulty": {
+            "ko": "보통",
+            "en": "Moderate"
+          },
+          "distanceKm": 6.5,
+          "durationMin": 170,
+          "durationWithRestMin": 195,
+          "ascentM": 620,
+          "summary": {
+            "ko": "수리바위 능선으로 올라 정상에 선 뒤 전나무숲길로 돌아오는 순환 코스입니다.",
+            "en": "Climb via Suribawi Ridge to the summit and return through the fir forest trail."
+          },
+          "start": {
+            "ko": "축령산자연휴양림 입구",
+            "en": "Chungnyeongsan Recreation Forest Entrance",
+            "lat": 37.7527,
+            "lng": 127.30891
+          },
+          "end": {
+            "ko": "축령산자연휴양림 입구",
+            "en": "Chungnyeongsan Recreation Forest Entrance",
+            "lat": 37.7527,
+            "lng": 127.30891
+          },
+          "transit": {
+            "start": {
+              "ko": "축령산자연휴양림 버스종점",
+              "en": "Chungnyeongsan Recreation Forest Bus Terminus"
+            }
+          },
+          "parking": {
+            "lots": [
+              {
+                "name": {
+                  "ko": "축령산자연휴양림 주차장",
+                  "en": "Chungnyeongsan Recreation Forest Parking Lot"
+                }
+              }
+            ]
+          },
+          "summit": {
+            "ko": "축령산 정상",
+            "en": "Chungnyeongsan Summit"
+          },
+          "source": {
+            "track": {
+              "ko": "산림청 공식 GPX",
+              "en": "KFS Official GPX"
+            },
+            "guide": {
+              "ko": "한국등산트레킹지원센터",
+              "en": "Korea Trekking Support Center"
+            },
+            "url": "https://www.data.go.kr/data/15098177/fileData.do"
+          }
+        }
+      ]
     },
     {
       "id": "hwayasan",
@@ -9428,9 +9572,153 @@
       "lat": 36.54319,
       "lng": 127.8708,
       "bacGroup": "100",
+      "pageUrl": "https://lakefield10.github.io/Trail-Map-KR/m/songnisan/",
       "controlUrl": "https://www.knps.or.kr/front/portal/safe/acsCtrList.do?menuNo=8000340",
       "url": "https://lakefield10.github.io/Trail-Map-KR/#m=songnisan",
-      "courses": []
+      "courses": [
+        {
+          "id": "sr-janggak-round",
+          "url": "https://lakefield10.github.io/Trail-Map-KR/#m=songnisan&r=sr-janggak-round",
+          "name": {
+            "ko": "장각동 · 천왕봉 왕복",
+            "en": "Janggakdong · Cheonwangbong Out and back"
+          },
+          "label": {
+            "ko": "최단 코스",
+            "en": "Shortest"
+          },
+          "trip": {
+            "ko": "왕복",
+            "en": "Out and back"
+          },
+          "difficulty": {
+            "ko": "보통",
+            "en": "Moderate"
+          },
+          "distanceKm": 6,
+          "durationMin": 165,
+          "durationWithRestMin": 190,
+          "ascentM": 740,
+          "summary": {
+            "ko": "장각동 주차장에서 속리산 천왕봉까지 가장 짧게 오르내리는 코스입니다.",
+            "en": "The shortest route to Cheonwangbong, starting and ending at Janggakdong Parking Lot."
+          },
+          "start": {
+            "ko": "장각동 천왕봉 주차장",
+            "en": "Janggakdong Cheonwangbong Parking Lot",
+            "lat": 36.52358,
+            "lng": 127.85918
+          },
+          "end": {
+            "ko": "장각동 천왕봉 주차장",
+            "en": "Janggakdong Cheonwangbong Parking Lot",
+            "lat": 36.52358,
+            "lng": 127.85918
+          },
+          "transit": {
+            "start": {
+              "ko": "상주 화북 장각동 방면 정류장",
+              "en": "Janggakdong Bus Stop (Hwabuk, Sangju)"
+            }
+          },
+          "parking": {
+            "lots": [
+              {
+                "name": {
+                  "ko": "장각동 천왕봉 주차장",
+                  "en": "Janggakdong Cheonwangbong Parking Lot"
+                }
+              }
+            ]
+          },
+          "summit": {
+            "ko": "천왕봉",
+            "en": "Cheonwangbong"
+          },
+          "source": {
+            "track": {
+              "ko": "산림청 공식 GPX",
+              "en": "KFS Official GPX"
+            },
+            "guide": {
+              "ko": "국립공원공단",
+              "en": "KNPS"
+            },
+            "url": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120500"
+          }
+        },
+        {
+          "id": "sr-beopjusa-loop",
+          "url": "https://lakefield10.github.io/Trail-Map-KR/#m=songnisan&r=sr-beopjusa-loop",
+          "name": {
+            "ko": "법주사 · 문장대 · 천왕봉 순환",
+            "en": "Beopjusa · Munjangdae · Cheonwangbong Loop"
+          },
+          "label": {
+            "ko": "대표 코스",
+            "en": "Classic"
+          },
+          "trip": {
+            "ko": "순환",
+            "en": "Loop"
+          },
+          "difficulty": {
+            "ko": "어려움",
+            "en": "Hard"
+          },
+          "distanceKm": 16.5,
+          "durationMin": 420,
+          "durationWithRestMin": 460,
+          "ascentM": 940,
+          "summary": {
+            "ko": "법주사에서 문장대와 주능선을 지나 천왕봉에 오른 뒤 탈골암 방면으로 돌아오는 순환 코스입니다.",
+            "en": "Loop from Beopjusa past Munjangdae and along the main ridge to Cheonwangbong, returning via Talgoram."
+          },
+          "start": {
+            "ko": "법주사 매표소",
+            "en": "Beopjusa Ticket Office",
+            "lat": 36.53502,
+            "lng": 127.82767
+          },
+          "end": {
+            "ko": "법주사 매표소",
+            "en": "Beopjusa Ticket Office",
+            "lat": 36.53502,
+            "lng": 127.82767
+          },
+          "transit": {
+            "start": {
+              "ko": "속리산 시외버스터미널",
+              "en": "Songnisan Intercity Bus Terminal"
+            }
+          },
+          "parking": {
+            "lots": [
+              {
+                "name": {
+                  "ko": "속리산 법주사 대형주차장",
+                  "en": "Songnisan Beopjusa Main Parking Lot"
+                }
+              }
+            ]
+          },
+          "summit": {
+            "ko": "천왕봉",
+            "en": "Cheonwangbong"
+          },
+          "source": {
+            "track": {
+              "ko": "산림청 공식 GPX",
+              "en": "KFS Official GPX"
+            },
+            "guide": {
+              "ko": "국립공원공단",
+              "en": "KNPS"
+            },
+            "url": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120500"
+          }
+        }
+      ]
     },
     {
       "id": "woraksan",
@@ -9885,8 +10173,152 @@
       "lat": 35.53936,
       "lng": 129.05411,
       "bacGroup": "100",
+      "pageUrl": "https://lakefield10.github.io/Trail-Map-KR/m/sinbulsan/",
       "url": "https://lakefield10.github.io/Trail-Map-KR/#m=sinbulsan",
-      "courses": []
+      "courses": [
+        {
+          "id": "sb-deungeok-round",
+          "url": "https://lakefield10.github.io/Trail-Map-KR/#m=sinbulsan&r=sb-deungeok-round",
+          "name": {
+            "ko": "복합웰컴센터 · 홍류폭포 · 신불산 왕복",
+            "en": "Welcome Center · Hongnyu Falls · Sinbulsan Out and back"
+          },
+          "label": {
+            "ko": "최단 코스",
+            "en": "Shortest"
+          },
+          "trip": {
+            "ko": "왕복",
+            "en": "Out and back"
+          },
+          "difficulty": {
+            "ko": "보통",
+            "en": "Moderate"
+          },
+          "distanceKm": 6.5,
+          "durationMin": 200,
+          "durationWithRestMin": 225,
+          "ascentM": 900,
+          "summary": {
+            "ko": "복합웰컴센터에서 홍류폭포 갈림길과 능선을 거쳐 신불산 정상에 오른 뒤 돌아옵니다.",
+            "en": "Climb from Yeongnam Alps Welcome Center past Hongnyu Falls Junction to the summit and return the same way."
+          },
+          "start": {
+            "ko": "영남알프스 복합웰컴센터",
+            "en": "Yeongnam Alps Welcome Center",
+            "lat": 35.5567,
+            "lng": 129.06752
+          },
+          "end": {
+            "ko": "영남알프스 복합웰컴센터",
+            "en": "Yeongnam Alps Welcome Center",
+            "lat": 35.5567,
+            "lng": 129.06752
+          },
+          "transit": {
+            "start": {
+              "ko": "울산 등억온천 복합웰컴센터 정류장",
+              "en": "Welcome Center Bus Stop (Deungeok, Ulsan)"
+            }
+          },
+          "parking": {
+            "lots": [
+              {
+                "name": {
+                  "ko": "영남알프스 복합웰컴센터 주차장",
+                  "en": "Yeongnam Alps Welcome Center Parking Lot"
+                }
+              }
+            ]
+          },
+          "summit": {
+            "ko": "신불산 정상",
+            "en": "Sinbulsan Summit"
+          },
+          "source": {
+            "track": {
+              "ko": "산림청 공식 GPX",
+              "en": "KFS Official GPX"
+            },
+            "guide": {
+              "ko": "한국등산트레킹지원센터",
+              "en": "Korea Trekking Support Center"
+            },
+            "url": "https://www.data.go.kr/data/15098177/fileData.do"
+          }
+        },
+        {
+          "id": "sb-ganwol-loop",
+          "url": "https://lakefield10.github.io/Trail-Map-KR/#m=sinbulsan&r=sb-ganwol-loop",
+          "name": {
+            "ko": "복합웰컴센터 · 간월재 · 신불산 순환",
+            "en": "Welcome Center · Ganwoljae · Sinbulsan Loop"
+          },
+          "label": {
+            "ko": "대표 코스",
+            "en": "Classic"
+          },
+          "trip": {
+            "ko": "순환",
+            "en": "Loop"
+          },
+          "difficulty": {
+            "ko": "보통",
+            "en": "Moderate"
+          },
+          "distanceKm": 7.5,
+          "durationMin": 220,
+          "durationWithRestMin": 245,
+          "ascentM": 900,
+          "summary": {
+            "ko": "간월재 억새평원을 지나 신불산 정상에 오른 뒤 홍류폭포 방면으로 돌아오는 순환 코스입니다.",
+            "en": "Pass Ganwoljae silver-grass plateau to the summit and descend via Hongnyu Falls Junction back to the Welcome Center."
+          },
+          "start": {
+            "ko": "영남알프스 복합웰컴센터",
+            "en": "Yeongnam Alps Welcome Center",
+            "lat": 35.5567,
+            "lng": 129.06752
+          },
+          "end": {
+            "ko": "영남알프스 복합웰컴센터",
+            "en": "Yeongnam Alps Welcome Center",
+            "lat": 35.5567,
+            "lng": 129.06752
+          },
+          "transit": {
+            "start": {
+              "ko": "울산 등억온천 복합웰컴센터 정류장",
+              "en": "Welcome Center Bus Stop (Deungeok, Ulsan)"
+            }
+          },
+          "parking": {
+            "lots": [
+              {
+                "name": {
+                  "ko": "영남알프스 복합웰컴센터 주차장",
+                  "en": "Yeongnam Alps Welcome Center Parking Lot"
+                }
+              }
+            ]
+          },
+          "summit": {
+            "ko": "신불산 정상",
+            "en": "Sinbulsan Summit"
+          },
+          "source": {
+            "track": {
+              "ko": "산림청 공식 GPX",
+              "en": "KFS Official GPX"
+            },
+            "guide": {
+              "ko": "한국등산트레킹지원센터",
+              "en": "Korea Trekking Support Center"
+            },
+            "url": "https://www.data.go.kr/data/15098177/fileData.do"
+          }
+        }
+      ]
     },
     {
       "id": "jaeyaksan",
@@ -10086,9 +10518,153 @@
       "lat": 35.85988,
       "lng": 127.74632,
       "bacGroup": "100",
+      "pageUrl": "https://lakefield10.github.io/Trail-Map-KR/m/deogyusan/",
       "controlUrl": "https://www.knps.or.kr/front/portal/safe/acsCtrList.do?menuNo=8000340",
       "url": "https://lakefield10.github.io/Trail-Map-KR/#m=deogyusan",
-      "courses": []
+      "courses": [
+        {
+          "id": "dy-seolcheon-round",
+          "url": "https://lakefield10.github.io/Trail-Map-KR/#m=deogyusan&r=dy-seolcheon-round",
+          "name": {
+            "ko": "설천봉 곤돌라 · 향적봉 왕복",
+            "en": "Seolcheonbong Gondola · Hyangjeokbong Out and back"
+          },
+          "label": {
+            "ko": "최단 코스",
+            "en": "Shortest"
+          },
+          "trip": {
+            "ko": "왕복",
+            "en": "Out and back"
+          },
+          "difficulty": {
+            "ko": "쉬움",
+            "en": "Easy"
+          },
+          "distanceKm": 1.5,
+          "durationMin": 40,
+          "durationWithRestMin": 55,
+          "ascentM": 80,
+          "summary": {
+            "ko": "곤돌라로 설천봉(1,520m)에 오른 뒤 향적봉 정상까지 왕복합니다. 겨울철에는 정상부 바람이 강합니다.",
+            "en": "After riding the gondola to Seolcheonbong (1,520m), walk the short ridge to Hyangjeokbong and back. Summit winds are strong in winter."
+          },
+          "start": {
+            "ko": "설천봉 곤돌라 승강장",
+            "en": "Seolcheonbong Gondola Station",
+            "lat": 35.86556,
+            "lng": 127.74352
+          },
+          "end": {
+            "ko": "설천봉 곤돌라 승강장",
+            "en": "Seolcheonbong Gondola Station",
+            "lat": 35.86556,
+            "lng": 127.74352
+          },
+          "transit": {
+            "start": {
+              "ko": "무주덕유산리조트 곤돌라 승강장",
+              "en": "Muju Deogyusan Resort Gondola Station"
+            }
+          },
+          "parking": {
+            "lots": [
+              {
+                "name": {
+                  "ko": "무주덕유산리조트 곤돌라 주차장",
+                  "en": "Muju Deogyusan Resort Gondola Parking Lot"
+                }
+              }
+            ]
+          },
+          "summit": {
+            "ko": "향적봉",
+            "en": "Hyangjeokbong"
+          },
+          "source": {
+            "track": {
+              "ko": "산림청 공식 GPX",
+              "en": "KFS Official GPX"
+            },
+            "guide": {
+              "ko": "국립공원공단",
+              "en": "KNPS"
+            },
+            "url": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121000"
+          }
+        },
+        {
+          "id": "dy-anseong-round",
+          "url": "https://lakefield10.github.io/Trail-Map-KR/#m=deogyusan&r=dy-anseong-round",
+          "name": {
+            "ko": "안성탐방지원센터 · 동엽령 · 향적봉 왕복",
+            "en": "Anseong Visitor Center · Dongyeopryeong · Hyangjeokbong Out and back"
+          },
+          "label": {
+            "ko": "대표 코스",
+            "en": "Classic"
+          },
+          "trip": {
+            "ko": "왕복",
+            "en": "Out and back"
+          },
+          "difficulty": {
+            "ko": "어려움",
+            "en": "Hard"
+          },
+          "distanceKm": 17.2,
+          "durationMin": 370,
+          "durationWithRestMin": 410,
+          "ascentM": 1410,
+          "summary": {
+            "ko": "칠연계곡을 따라 동엽령에 오른 뒤 주능선으로 향적봉까지 갔다가 돌아옵니다.",
+            "en": "Climb through Chilyeon Valley to Dongyeopryeong, follow the main ridge to Hyangjeokbong, and return the same way."
+          },
+          "start": {
+            "ko": "안성탐방지원센터",
+            "en": "Anseong Visitor Center",
+            "lat": 35.83789,
+            "lng": 127.70017
+          },
+          "end": {
+            "ko": "안성탐방지원센터",
+            "en": "Anseong Visitor Center",
+            "lat": 35.83789,
+            "lng": 127.70017
+          },
+          "transit": {
+            "start": {
+              "ko": "무주 안성면 통안 버스정류장",
+              "en": "Tongan Bus Stop (Anseong, Muju)"
+            }
+          },
+          "parking": {
+            "lots": [
+              {
+                "name": {
+                  "ko": "안성탐방지원센터 주차장",
+                  "en": "Anseong Visitor Center Parking Lot"
+                }
+              }
+            ]
+          },
+          "summit": {
+            "ko": "향적봉",
+            "en": "Hyangjeokbong"
+          },
+          "source": {
+            "track": {
+              "ko": "산림청 공식 GPX",
+              "en": "KFS Official GPX"
+            },
+            "guide": {
+              "ko": "국립공원공단",
+              "en": "KNPS"
+            },
+            "url": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121000"
+          }
+        }
+      ]
     },
     {
       "id": "maisan",
@@ -10779,9 +11355,157 @@
       "lat": 35.12097,
       "lng": 127.00279,
       "bacGroup": "100",
+      "pageUrl": "https://lakefield10.github.io/Trail-Map-KR/m/mudeungsan/",
       "controlUrl": "https://www.knps.or.kr/front/portal/safe/acsCtrList.do?menuNo=8000340",
       "url": "https://lakefield10.github.io/Trail-Map-KR/#m=mudeungsan",
-      "courses": []
+      "courses": [
+        {
+          "id": "md-wonhyosa-round",
+          "url": "https://lakefield10.github.io/Trail-Map-KR/#m=mudeungsan&r=md-wonhyosa-round",
+          "name": {
+            "ko": "원효사 · 서석대 왕복",
+            "en": "Wonhyosa · Seoseokdae Out and back"
+          },
+          "label": {
+            "ko": "최단 코스",
+            "en": "Shortest"
+          },
+          "trip": {
+            "ko": "왕복",
+            "en": "Out and back"
+          },
+          "difficulty": {
+            "ko": "보통",
+            "en": "Moderate"
+          },
+          "distanceKm": 7.9,
+          "durationMin": 210,
+          "durationWithRestMin": 235,
+          "ascentM": 720,
+          "summary": {
+            "ko": "원효사 주차장에서 출발해 서석대 주상절리까지 오른 뒤 같은 길로 돌아옵니다.",
+            "en": "Start at Wonhyosa Parking Lot, climb past Kkomakjae and Jungbong to Seoseokdae, and return the same way."
+          },
+          "start": {
+            "ko": "원효사 주차장",
+            "en": "Wonhyosa Parking Lot",
+            "lat": 35.14581,
+            "lng": 126.98733
+          },
+          "end": {
+            "ko": "원효사 주차장",
+            "en": "Wonhyosa Parking Lot",
+            "lat": 35.14581,
+            "lng": 126.98733
+          },
+          "transit": {
+            "start": {
+              "ko": "광주 1187번 버스 원효사 종점",
+              "en": "Gwangju Bus 1187 Wonhyosa Terminus"
+            }
+          },
+          "parking": {
+            "lots": [
+              {
+                "name": {
+                  "ko": "원효사 공영주차장",
+                  "en": "Wonhyosa Public Parking Lot"
+                }
+              }
+            ]
+          },
+          "summit": {
+            "ko": "서석대",
+            "en": "Seoseokdae"
+          },
+          "source": {
+            "track": {
+              "ko": "산림청 공식 GPX",
+              "en": "KFS Official GPX"
+            },
+            "guide": {
+              "ko": "국립공원공단",
+              "en": "KNPS"
+            },
+            "url": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=122100"
+          }
+        },
+        {
+          "id": "md-jeungsimsa-wonhyo",
+          "url": "https://lakefield10.github.io/Trail-Map-KR/#m=mudeungsan&r=md-jeungsimsa-wonhyo",
+          "name": {
+            "ko": "증심사 → 중머리재 → 서석대 → 원효사",
+            "en": "Jeungsimsa → Jungmeorijae → Seoseokdae → Wonhyosa"
+          },
+          "label": {
+            "ko": "대표 코스",
+            "en": "Classic"
+          },
+          "trip": {
+            "ko": "편도",
+            "en": "Point to point"
+          },
+          "difficulty": {
+            "ko": "보통",
+            "en": "Moderate"
+          },
+          "distanceKm": 9.5,
+          "durationMin": 260,
+          "durationWithRestMin": 290,
+          "ascentM": 1000,
+          "summary": {
+            "ko": "증심사에서 중머리재와 장불재를 지나 서석대에 오른 뒤 원효사로 내려오는 편도 코스입니다.",
+            "en": "Start at Jeungsimsa, cross Jungmeorijae and Jangbuljae to Seoseokdae, and descend to Wonhyosa."
+          },
+          "start": {
+            "ko": "증심사 입구",
+            "en": "Jeungsimsa Entrance",
+            "lat": 35.13412,
+            "lng": 126.95574
+          },
+          "end": {
+            "ko": "원효사 주차장",
+            "en": "Wonhyosa Parking Lot",
+            "lat": 35.14581,
+            "lng": 126.98733
+          },
+          "transit": {
+            "start": {
+              "ko": "광주 증심사 입구 버스정류장",
+              "en": "Jeungsimsa Entrance Bus Stop (Gwangju)"
+            },
+            "end": {
+              "ko": "광주 1187번 버스 원효사 종점",
+              "en": "Gwangju Bus 1187 Wonhyosa Terminus"
+            }
+          },
+          "parking": {
+            "lots": [
+              {
+                "name": {
+                  "ko": "증심사지구 공원주차장",
+                  "en": "Jeungsimsa Park Parking Lot"
+                }
+              }
+            ]
+          },
+          "summit": {
+            "ko": "서석대",
+            "en": "Seoseokdae"
+          },
+          "source": {
+            "track": {
+              "ko": "산림청 공식 GPX",
+              "en": "KFS Official GPX"
+            },
+            "guide": {
+              "ko": "국립공원공단",
+              "en": "KNPS"
+            },
+            "url": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=122100"
+          }
+        }
+      ]
     },
     {
       "id": "bulgapsan",
@@ -10855,9 +11579,153 @@
       "lat": 34.76668,
       "lng": 126.70408,
       "bacGroup": "100",
+      "pageUrl": "https://lakefield10.github.io/Trail-Map-KR/m/wolchulsan/",
       "controlUrl": "https://www.knps.or.kr/front/portal/safe/acsCtrList.do?menuNo=8000340",
       "url": "https://lakefield10.github.io/Trail-Map-KR/#m=wolchulsan",
-      "courses": []
+      "courses": [
+        {
+          "id": "wc-gyeongpo-round",
+          "url": "https://lakefield10.github.io/Trail-Map-KR/#m=wolchulsan&r=wc-gyeongpo-round",
+          "name": {
+            "ko": "경포대 · 천황봉 왕복",
+            "en": "Gyeongpodae · Cheonhwangbong Out and back"
+          },
+          "label": {
+            "ko": "최단 코스",
+            "en": "Shortest"
+          },
+          "trip": {
+            "ko": "왕복",
+            "en": "Out and back"
+          },
+          "difficulty": {
+            "ko": "보통",
+            "en": "Moderate"
+          },
+          "distanceKm": 6,
+          "durationMin": 185,
+          "durationWithRestMin": 210,
+          "ascentM": 610,
+          "summary": {
+            "ko": "경포대탐방지원센터에서 계곡과 능선을 따라 천황봉에 오른 뒤 같은 길로 돌아옵니다.",
+            "en": "The shortest route to Cheonhwangbong, climbing the valley and ridge from Gyeongpodae Visitor Center and back."
+          },
+          "start": {
+            "ko": "경포대탐방지원센터",
+            "en": "Gyeongpodae Visitor Center",
+            "lat": 34.74552,
+            "lng": 126.709
+          },
+          "end": {
+            "ko": "경포대탐방지원센터",
+            "en": "Gyeongpodae Visitor Center",
+            "lat": 34.74552,
+            "lng": 126.709
+          },
+          "transit": {
+            "start": {
+              "ko": "강진 성전 경포대 방면 정류장",
+              "en": "Gyeongpodae Bus Stop (Seongjeon, Gangjin)"
+            }
+          },
+          "parking": {
+            "lots": [
+              {
+                "name": {
+                  "ko": "월출산 경포대 주차장",
+                  "en": "Wolchulsan Gyeongpodae Parking Lot"
+                }
+              }
+            ]
+          },
+          "summit": {
+            "ko": "천황봉",
+            "en": "Cheonhwangbong"
+          },
+          "source": {
+            "track": {
+              "ko": "산림청 공식 GPX",
+              "en": "KFS Official GPX"
+            },
+            "guide": {
+              "ko": "국립공원공단",
+              "en": "KNPS"
+            },
+            "url": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121900"
+          }
+        },
+        {
+          "id": "wc-cheonghwang-loop",
+          "url": "https://lakefield10.github.io/Trail-Map-KR/#m=wolchulsan&r=wc-cheonghwang-loop",
+          "name": {
+            "ko": "천황탐방지원센터 · 구름다리 · 천황봉 순환",
+            "en": "Cheonhwang Visitor Center · Suspension Bridge · Cheonhwangbong Loop"
+          },
+          "label": {
+            "ko": "대표 코스",
+            "en": "Classic"
+          },
+          "trip": {
+            "ko": "순환",
+            "en": "Loop"
+          },
+          "difficulty": {
+            "ko": "어려움",
+            "en": "Hard"
+          },
+          "distanceKm": 6.1,
+          "durationMin": 200,
+          "durationWithRestMin": 225,
+          "ascentM": 790,
+          "summary": {
+            "ko": "천황사에서 구름다리를 건너 천황봉에 오른 뒤 바람폭포 방면으로 내려오는 순환 코스입니다.",
+            "en": "Cross the suspension bridge from Cheonhwangsa to Cheonhwangbong, then descend past Baram Falls."
+          },
+          "start": {
+            "ko": "천황탐방지원센터",
+            "en": "Cheonhwang Visitor Center",
+            "lat": 34.77779,
+            "lng": 126.72253
+          },
+          "end": {
+            "ko": "천황탐방지원센터",
+            "en": "Cheonhwang Visitor Center",
+            "lat": 34.77779,
+            "lng": 126.72253
+          },
+          "transit": {
+            "start": {
+              "ko": "영암 천황사 입구 정류장",
+              "en": "Cheonhwangsa Entrance Bus Stop (Yeongam)"
+            }
+          },
+          "parking": {
+            "lots": [
+              {
+                "name": {
+                  "ko": "월출산 천황주차장",
+                  "en": "Wolchulsan Cheonhwang Parking Lot"
+                }
+              }
+            ]
+          },
+          "summit": {
+            "ko": "천황봉",
+            "en": "Cheonhwangbong"
+          },
+          "source": {
+            "track": {
+              "ko": "산림청 공식 GPX",
+              "en": "KFS Official GPX"
+            },
+            "guide": {
+              "ko": "국립공원공단",
+              "en": "KNPS"
+            },
+            "url": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121900"
+          }
+        }
+      ]
     },
     {
       "id": "jogyesan",
@@ -11082,8 +11950,152 @@
       "lat": 35.40189,
       "lng": 127.04834,
       "bacGroup": "100+",
+      "pageUrl": "https://lakefield10.github.io/Trail-Map-KR/m/gangcheonsan/",
       "url": "https://lakefield10.github.io/Trail-Map-KR/#m=gangcheonsan",
-      "courses": []
+      "courses": [
+        {
+          "id": "gc-gitdae-round",
+          "url": "https://lakefield10.github.io/Trail-Map-KR/#m=gangcheonsan&r=gc-gitdae-round",
+          "name": {
+            "ko": "강천산 매표소 · 깃대봉 · 왕자봉 왕복",
+            "en": "Gangcheonsan Ticket Office · Gitdaebong · Wangjabong Out and back"
+          },
+          "label": {
+            "ko": "최단 코스",
+            "en": "Shortest"
+          },
+          "trip": {
+            "ko": "왕복",
+            "en": "Out and back"
+          },
+          "difficulty": {
+            "ko": "쉬움",
+            "en": "Easy"
+          },
+          "distanceKm": 5.9,
+          "durationMin": 150,
+          "durationWithRestMin": 175,
+          "ascentM": 490,
+          "summary": {
+            "ko": "병풍폭포 옆 능선으로 깃대봉을 지나 왕자봉에 오른 뒤 같은 길로 돌아옵니다.",
+            "en": "Climb past Byeongpung Falls and Gitdaebong to Wangjabong and return the same way."
+          },
+          "start": {
+            "ko": "강천산 매표소",
+            "en": "Gangcheonsan Ticket Office",
+            "lat": 35.40894,
+            "lng": 127.06769
+          },
+          "end": {
+            "ko": "강천산 매표소",
+            "en": "Gangcheonsan Ticket Office",
+            "lat": 35.40894,
+            "lng": 127.06769
+          },
+          "transit": {
+            "start": {
+              "ko": "강천산 입구 버스정류장",
+              "en": "Gangcheonsan Entrance Bus Stop"
+            }
+          },
+          "parking": {
+            "lots": [
+              {
+                "name": {
+                  "ko": "강천산 공영주차장",
+                  "en": "Gangcheonsan Public Parking Lot"
+                }
+              }
+            ]
+          },
+          "summit": {
+            "ko": "왕자봉",
+            "en": "Wangjabong"
+          },
+          "source": {
+            "track": {
+              "ko": "산림청 공식 GPX",
+              "en": "KFS Official GPX"
+            },
+            "guide": {
+              "ko": "한국등산트레킹지원센터",
+              "en": "Korea Trekking Support Center"
+            },
+            "url": "https://www.data.go.kr/data/15098177/fileData.do"
+          }
+        },
+        {
+          "id": "gc-loop",
+          "url": "https://lakefield10.github.io/Trail-Map-KR/#m=gangcheonsan&r=gc-loop",
+          "name": {
+            "ko": "강천산 매표소 · 현수교 · 왕자봉 순환",
+            "en": "Gangcheonsan Ticket Office · Suspension Bridge · Wangjabong Loop"
+          },
+          "label": {
+            "ko": "대표 코스",
+            "en": "Classic"
+          },
+          "trip": {
+            "ko": "순환",
+            "en": "Loop"
+          },
+          "difficulty": {
+            "ko": "쉬움",
+            "en": "Easy"
+          },
+          "distanceKm": 6.2,
+          "durationMin": 155,
+          "durationWithRestMin": 180,
+          "ascentM": 440,
+          "summary": {
+            "ko": "강천사와 현수교를 지나 왕자봉에 오른 뒤 깃대봉 능선으로 내려오는 순환 코스입니다.",
+            "en": "Pass Gangcheonsa and the suspension bridge to Wangjabong, then return along Gitdaebong Ridge."
+          },
+          "start": {
+            "ko": "강천산 매표소",
+            "en": "Gangcheonsan Ticket Office",
+            "lat": 35.40894,
+            "lng": 127.06769
+          },
+          "end": {
+            "ko": "강천산 매표소",
+            "en": "Gangcheonsan Ticket Office",
+            "lat": 35.40894,
+            "lng": 127.06769
+          },
+          "transit": {
+            "start": {
+              "ko": "강천산 입구 버스정류장",
+              "en": "Gangcheonsan Entrance Bus Stop"
+            }
+          },
+          "parking": {
+            "lots": [
+              {
+                "name": {
+                  "ko": "강천산 공영주차장",
+                  "en": "Gangcheonsan Public Parking Lot"
+                }
+              }
+            ]
+          },
+          "summit": {
+            "ko": "왕자봉",
+            "en": "Wangjabong"
+          },
+          "source": {
+            "track": {
+              "ko": "산림청 공식 GPX",
+              "en": "KFS Official GPX"
+            },
+            "guide": {
+              "ko": "한국등산트레킹지원센터",
+              "en": "Korea Trekking Support Center"
+            },
+            "url": "https://www.data.go.kr/data/15098177/fileData.do"
+          }
+        }
+      ]
     },
     {
       "id": "georyusan",
@@ -11633,8 +12645,152 @@
       "lat": 36.67174,
       "lng": 126.62435,
       "bacGroup": "100+",
+      "pageUrl": "https://lakefield10.github.io/Trail-Map-KR/m/deoksungsan/",
       "url": "https://lakefield10.github.io/Trail-Map-KR/#m=deoksungsan",
-      "courses": []
+      "courses": [
+        {
+          "id": "ds-sudeok-round",
+          "url": "https://lakefield10.github.io/Trail-Map-KR/#m=deoksungsan&r=ds-sudeok-round",
+          "name": {
+            "ko": "수덕사 · 정혜사 · 덕숭산 왕복",
+            "en": "Sudeoksa · Jeonghyesa · Deoksungsan Out and back"
+          },
+          "label": {
+            "ko": "최단 코스",
+            "en": "Shortest"
+          },
+          "trip": {
+            "ko": "왕복",
+            "en": "Out and back"
+          },
+          "difficulty": {
+            "ko": "쉬움",
+            "en": "Easy"
+          },
+          "distanceKm": 5,
+          "durationMin": 110,
+          "durationWithRestMin": 130,
+          "ascentM": 400,
+          "summary": {
+            "ko": "수덕사와 정혜사를 지나 덕숭산 정상까지 올랐다가 같은 길로 돌아옵니다.",
+            "en": "Walk past Sudeoksa and Jeonghyesa to the summit of Deoksungsan and return the same way."
+          },
+          "start": {
+            "ko": "수덕사 주차장",
+            "en": "Sudeoksa Parking Lot",
+            "lat": 36.65602,
+            "lng": 126.62129
+          },
+          "end": {
+            "ko": "수덕사 주차장",
+            "en": "Sudeoksa Parking Lot",
+            "lat": 36.65602,
+            "lng": 126.62129
+          },
+          "transit": {
+            "start": {
+              "ko": "수덕사 시내버스 종점",
+              "en": "Sudeoksa Local Bus Terminus"
+            }
+          },
+          "parking": {
+            "lots": [
+              {
+                "name": {
+                  "ko": "수덕사 공영주차장",
+                  "en": "Sudeoksa Public Parking Lot"
+                }
+              }
+            ]
+          },
+          "summit": {
+            "ko": "덕숭산 정상",
+            "en": "Deoksungsan Summit"
+          },
+          "source": {
+            "track": {
+              "ko": "산림청 공식 GPX",
+              "en": "KFS Official GPX"
+            },
+            "guide": {
+              "ko": "한국등산트레킹지원센터",
+              "en": "Korea Trekking Support Center"
+            },
+            "url": "https://www.data.go.kr/data/15098177/fileData.do"
+          }
+        },
+        {
+          "id": "ds-sudeok-loop",
+          "url": "https://lakefield10.github.io/Trail-Map-KR/#m=deoksungsan&r=ds-sudeok-loop",
+          "name": {
+            "ko": "수덕사 · 정혜사 · 덕숭산 순환",
+            "en": "Sudeoksa · Jeonghyesa · Deoksungsan Loop"
+          },
+          "label": {
+            "ko": "대표 코스",
+            "en": "Classic"
+          },
+          "trip": {
+            "ko": "순환",
+            "en": "Loop"
+          },
+          "difficulty": {
+            "ko": "쉬움",
+            "en": "Easy"
+          },
+          "distanceKm": 5.4,
+          "durationMin": 120,
+          "durationWithRestMin": 140,
+          "ascentM": 390,
+          "summary": {
+            "ko": "정혜사를 거쳐 정상에 오른 뒤 서쪽 능선을 타고 수덕사로 돌아오는 순환 코스입니다.",
+            "en": "Climb via Jeonghyesa to the summit and descend along the west ridge back to Sudeoksa."
+          },
+          "start": {
+            "ko": "수덕사 주차장",
+            "en": "Sudeoksa Parking Lot",
+            "lat": 36.65602,
+            "lng": 126.62129
+          },
+          "end": {
+            "ko": "수덕사 주차장",
+            "en": "Sudeoksa Parking Lot",
+            "lat": 36.65602,
+            "lng": 126.62129
+          },
+          "transit": {
+            "start": {
+              "ko": "수덕사 시내버스 종점",
+              "en": "Sudeoksa Local Bus Terminus"
+            }
+          },
+          "parking": {
+            "lots": [
+              {
+                "name": {
+                  "ko": "수덕사 공영주차장",
+                  "en": "Sudeoksa Public Parking Lot"
+                }
+              }
+            ]
+          },
+          "summit": {
+            "ko": "덕숭산 정상",
+            "en": "Deoksungsan Summit"
+          },
+          "source": {
+            "track": {
+              "ko": "산림청 공식 GPX",
+              "en": "KFS Official GPX"
+            },
+            "guide": {
+              "ko": "한국등산트레킹지원센터",
+              "en": "Korea Trekking Support Center"
+            },
+            "url": "https://www.data.go.kr/data/15098177/fileData.do"
+          }
+        }
+      ]
     },
     {
       "id": "dojangsan",
@@ -11819,7 +12975,7 @@
       },
       "peak": {
         "ko": "만행산천황봉정상석",
-        "en": "Manhaengsancheonhwangbong Summit Stone"
+        "en": "Manhaengsan Cheonhwangbong Summit Stone"
       },
       "region": {
         "ko": "전북",
@@ -11933,8 +13089,156 @@
       "lat": 35.20998,
       "lng": 128.53545,
       "bacGroup": "100+",
+      "pageUrl": "https://lakefield10.github.io/Trail-Map-KR/m/muhaksan/",
       "url": "https://lakefield10.github.io/Trail-Map-KR/#m=muhaksan",
-      "courses": []
+      "courses": [
+        {
+          "id": "mh-seowon-round",
+          "url": "https://lakefield10.github.io/Trail-Map-KR/#m=muhaksan&r=mh-seowon-round",
+          "name": {
+            "ko": "서원곡 · 무학산 왕복",
+            "en": "Seowongok · Muhaksan Out and back"
+          },
+          "label": {
+            "ko": "최단 코스",
+            "en": "Shortest"
+          },
+          "trip": {
+            "ko": "왕복",
+            "en": "Out and back"
+          },
+          "difficulty": {
+            "ko": "보통",
+            "en": "Moderate"
+          },
+          "distanceKm": 6.7,
+          "durationMin": 180,
+          "durationWithRestMin": 205,
+          "ascentM": 660,
+          "summary": {
+            "ko": "서원곡에서 백운사를 거쳐 무학산 정상에 오른 뒤 같은 길로 돌아옵니다.",
+            "en": "Climb from Seowongok past Baegunsa to the summit of Muhaksan and return the same way."
+          },
+          "start": {
+            "ko": "서원곡 입구",
+            "en": "Seowongok Entrance",
+            "lat": 35.21119,
+            "lng": 128.56293
+          },
+          "end": {
+            "ko": "서원곡 입구",
+            "en": "Seowongok Entrance",
+            "lat": 35.21119,
+            "lng": 128.56293
+          },
+          "transit": {
+            "start": {
+              "ko": "창원 마산 서원곡 입구 정류장",
+              "en": "Seowongok Entrance Bus Stop (Masan, Changwon)"
+            }
+          },
+          "parking": {
+            "lots": [
+              {
+                "name": {
+                  "ko": "서원곡 공영주차장",
+                  "en": "Seowongok Public Parking Lot"
+                }
+              }
+            ]
+          },
+          "summit": {
+            "ko": "무학산 정상",
+            "en": "Muhaksan Summit"
+          },
+          "source": {
+            "track": {
+              "ko": "산림청 공식 GPX",
+              "en": "KFS Official GPX"
+            },
+            "guide": {
+              "ko": "한국등산트레킹지원센터",
+              "en": "Korea Trekking Support Center"
+            },
+            "url": "https://www.data.go.kr/data/15098177/fileData.do"
+          }
+        },
+        {
+          "id": "mh-jungni-seowon",
+          "url": "https://lakefield10.github.io/Trail-Map-KR/#m=muhaksan&r=mh-jungni-seowon",
+          "name": {
+            "ko": "중리역 → 시루봉 → 무학산 → 서원곡",
+            "en": "Jungni Station → Sirubong → Muhaksan → Seowongok"
+          },
+          "label": {
+            "ko": "대표 코스",
+            "en": "Classic"
+          },
+          "trip": {
+            "ko": "편도",
+            "en": "Point to point"
+          },
+          "difficulty": {
+            "ko": "보통",
+            "en": "Moderate"
+          },
+          "distanceKm": 9.1,
+          "durationMin": 230,
+          "durationWithRestMin": 260,
+          "ascentM": 760,
+          "summary": {
+            "ko": "중리역에서 시루봉 능선을 따라 정상에 오른 뒤 서원곡으로 내려오는 편도 코스입니다.",
+            "en": "Start at Jungni Station, follow Sirubong Ridge to the summit, and descend to Seowongok."
+          },
+          "start": {
+            "ko": "중리역 입구",
+            "en": "Jungni Station Entrance",
+            "lat": 35.24946,
+            "lng": 128.51842
+          },
+          "end": {
+            "ko": "서원곡 입구",
+            "en": "Seowongok Entrance",
+            "lat": 35.21119,
+            "lng": 128.56293
+          },
+          "transit": {
+            "start": {
+              "ko": "중리역 (경전선)",
+              "en": "Jungni Station (Gyeongjeon Line)"
+            },
+            "end": {
+              "ko": "창원 마산 서원곡 입구 정류장",
+              "en": "Seowongok Entrance Bus Stop (Masan, Changwon)"
+            }
+          },
+          "parking": {
+            "lots": [
+              {
+                "name": {
+                  "ko": "중리역 공영주차장",
+                  "en": "Jungni Station Public Parking Lot"
+                }
+              }
+            ]
+          },
+          "summit": {
+            "ko": "무학산 정상",
+            "en": "Muhaksan Summit"
+          },
+          "source": {
+            "track": {
+              "ko": "산림청 공식 GPX",
+              "en": "KFS Official GPX"
+            },
+            "guide": {
+              "ko": "한국등산트레킹지원센터",
+              "en": "Korea Trekking Support Center"
+            },
+            "url": "https://www.data.go.kr/data/15098177/fileData.do"
+          }
+        }
+      ]
     },
     {
       "id": "misungsan",
@@ -11983,8 +13287,152 @@
       "lat": 37.27093,
       "lng": 128.77511,
       "bacGroup": "100+",
+      "pageUrl": "https://lakefield10.github.io/Trail-Map-KR/m/mindungsan/",
       "url": "https://lakefield10.github.io/Trail-Map-KR/#m=mindungsan",
-      "courses": []
+      "courses": [
+        {
+          "id": "md2-jeungsan-round",
+          "url": "https://lakefield10.github.io/Trail-Map-KR/#m=mindungsan&r=md2-jeungsan-round",
+          "name": {
+            "ko": "증산초등학교 · 민둥산 왕복",
+            "en": "Jeungsan Elementary School · Mindungsan Out and back"
+          },
+          "label": {
+            "ko": "최단 코스",
+            "en": "Shortest"
+          },
+          "trip": {
+            "ko": "왕복",
+            "en": "Out and back"
+          },
+          "difficulty": {
+            "ko": "보통",
+            "en": "Moderate"
+          },
+          "distanceKm": 4.9,
+          "durationMin": 145,
+          "durationWithRestMin": 170,
+          "ascentM": 610,
+          "summary": {
+            "ko": "민둥산역에서 증산초등학교로 이동해 정상 억새군락지까지 오른 뒤 돌아옵니다.",
+            "en": "Walk from Mindungsan Station to Jeungsan Elementary School, climb to the silver-grass summit, and return the same way."
+          },
+          "start": {
+            "ko": "증산초등학교 입구",
+            "en": "Jeungsan Elementary School Entrance",
+            "lat": 37.25444,
+            "lng": 128.77979
+          },
+          "end": {
+            "ko": "증산초등학교 입구",
+            "en": "Jeungsan Elementary School Entrance",
+            "lat": 37.25444,
+            "lng": 128.77979
+          },
+          "transit": {
+            "start": {
+              "ko": "민둥산역 (태백선)",
+              "en": "Mindungsan Station (Taebaek Line)"
+            }
+          },
+          "parking": {
+            "lots": [
+              {
+                "name": {
+                  "ko": "증산초등학교 인근 주차장",
+                  "en": "Parking Lot near Jeungsan Elementary School"
+                }
+              }
+            ]
+          },
+          "summit": {
+            "ko": "민둥산 정상",
+            "en": "Mindungsan Summit"
+          },
+          "source": {
+            "track": {
+              "ko": "산림청 공식 GPX",
+              "en": "KFS Official GPX"
+            },
+            "guide": {
+              "ko": "한국등산트레킹지원센터",
+              "en": "Korea Trekking Support Center"
+            },
+            "url": "https://www.data.go.kr/data/15108086/fileData.do"
+          }
+        },
+        {
+          "id": "md2-jeungsan-balgudeok",
+          "url": "https://lakefield10.github.io/Trail-Map-KR/#m=mindungsan&r=md2-jeungsan-balgudeok",
+          "name": {
+            "ko": "증산초등학교 → 민둥산 → 발구덕마을",
+            "en": "Jeungsan Elementary School → Mindungsan → Balgudeok Village"
+          },
+          "label": {
+            "ko": "대표 코스",
+            "en": "Classic"
+          },
+          "trip": {
+            "ko": "편도",
+            "en": "Point to point"
+          },
+          "difficulty": {
+            "ko": "보통",
+            "en": "Moderate"
+          },
+          "distanceKm": 5,
+          "durationMin": 140,
+          "durationWithRestMin": 165,
+          "ascentM": 610,
+          "summary": {
+            "ko": "증산초등학교에서 민둥산 정상을 지나 발구덕마을 방면으로 내려오는 편도 코스입니다.",
+            "en": "Climb from Jeungsan Elementary School over the summit and descend to Balgudeok Village."
+          },
+          "start": {
+            "ko": "증산초등학교 입구",
+            "en": "Jeungsan Elementary School Entrance",
+            "lat": 37.25444,
+            "lng": 128.77979
+          },
+          "end": {
+            "ko": "발구덕마을 입구",
+            "en": "Balgudeok Village Entrance",
+            "lat": 37.27607,
+            "lng": 128.791
+          },
+          "transit": {
+            "start": {
+              "ko": "민둥산역 (태백선)",
+              "en": "Mindungsan Station (Taebaek Line)"
+            }
+          },
+          "parking": {
+            "lots": [
+              {
+                "name": {
+                  "ko": "증산초등학교 인근 주차장",
+                  "en": "Parking Lot near Jeungsan Elementary School"
+                }
+              }
+            ]
+          },
+          "summit": {
+            "ko": "민둥산 정상",
+            "en": "Mindungsan Summit"
+          },
+          "source": {
+            "track": {
+              "ko": "산림청 공식 GPX",
+              "en": "KFS Official GPX"
+            },
+            "guide": {
+              "ko": "한국등산트레킹지원센터",
+              "en": "Korea Trekking Support Center"
+            },
+            "url": "https://www.data.go.kr/data/15108086/fileData.do"
+          }
+        }
+      ]
     },
     {
       "id": "balwangsan",
