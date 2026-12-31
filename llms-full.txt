@@ -30,7 +30,7 @@
 - 경유·정상 지점 / High point: 백운대 (Baegundae)
 - 대중교통(출발) / Start transit: 우이신설선 북한산우이역 2번 출구 (Ui-Sinseol Line Bukhansan Ui Station Exit 2)
 - 주차장 / Parking: 도선사 광장 주차장
-- 설명: 백운대 직전 철제 난간 암릉이 가파릅니다. 역에서 도선광장까지는 포장 오르막 2.4km가 따로 있습니다.
+- 설명: 백운대 직전 철제 난간 암릉이 가팔라요. 역에서 도선광장까지는 포장 오르막 2.4km가 따로 있어요.
 - Summary: The final rocky climb to Baegundae has metal railings. See the separate directions to Doseon Plaza.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=121500&vcursId=121500V008)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=bukhansan&r=bukh-doseon-round
@@ -43,7 +43,7 @@
 - 대중교통(출발) / Start transit: 3호선 구파발역 1번 출구 (Line 3 Gupabal Station Exit 1)
 - 대중교통(도착) / Return transit: 우이신설선 북한산우이역 2번 출구 (Ui-Sinseol Line Bukhansan Ui Station Exit 2)
 - 주차장 / Parking: 북한산성 제1주차장 / 북한산성 제2주차장
-- 설명: 성문과 완만한 계곡으로 여유 있게 오른 뒤, 도선광장 방면으로 짧게 내려오는 균형 잡힌 흐름입니다.
+- 설명: 성문과 완만한 계곡으로 여유 있게 오른 뒤, 도선광장 쪽으로 짧게 내려와요.
 - Summary: Climb past the Bukhansanseong gates and through the valley, then descend toward Doseon Plaza.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=121500&vcursId=121500V001)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=bukhansan&r=bukh-seong-doseon
@@ -55,7 +55,7 @@
 - 경유·정상 지점 / High point: 백운대 (Baegundae)
 - 대중교통(출발) / Start transit: 3호선 구파발역 1번 출구 (Line 3 Gupabal Station Exit 1)
 - 주차장 / Parking: 북한산성 제1주차장 / 북한산성 제2주차장
-- 설명: 북한산성 계곡을 따라 백운대에 오른 뒤 같은 길로 돌아옵니다. 바위 구간이 비교적 적고 입구 쪽에 식당가가 있습니다.
+- 설명: 북한산성 계곡을 따라 백운대에 오른 뒤 같은 길로 돌아와요. 바위 구간이 비교적 적고 입구 쪽에 식당가가 있어요.
 - Summary: Follow the Bukhansanseong valley to Baegundae and return along the same trail.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=121500&vcursId=121500V001)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=bukhansan&r=bukh-seong-round
@@ -67,7 +67,7 @@
 - 경유·정상 지점 / High point: 대남문 (Daenammun Gate)
 - 대중교통(출발) / Start transit: 3호선 구파발역 1번 출구 (Line 3 Gupabal Station Exit 1)
 - 주차장 / Parking: 북한산성 제1주차장 / 북한산성 제2주차장
-- 설명: 북한산성에서 성문과 계곡 숲길을 거쳐 대남문에 닿습니다. 백운대 정상은 지나지 않습니다.
+- 설명: 북한산성에서 성문과 계곡 숲길을 거쳐 대남문에 닿아요. 백운대 정상은 지나지 않아요.
 - Summary: Follow the fortress gates and wooded valley from Bukhansanseong to Daenammun Gate. This route does not visit Baegundae.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=121500&vcursId=121500V002)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=bukhansan&r=bukh-daenammun
@@ -80,7 +80,7 @@
 - 대중교통(출발) / Start transit: 우이신설선 북한산우이역 2번 출구 (Ui-Sinseol Line Bukhansan Ui Station Exit 2)
 - 대중교통(도착) / Return transit: 우이신설선 솔밭공원역 2번 출구 (Ui-Sinseol Line Solbat Park Station Exit 2)
 - 주차장 / Parking: 우이동 교통광장 공영주차장 (158면 · 5분당 200원 · 하루 최대 10,000원 · 24시간)
-- 설명: 경사가 거의 없는 우이계곡과 울창한 소나무숲을 천천히 걷는 산책형 구간입니다.
+- 설명: 경사가 거의 없는 우이계곡과 울창한 소나무숲을 천천히 걷기 좋은 숲길이에요.
 - Summary: A gentle pine forest walk along Ui Valley.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/portal/dulegil/bukhansan/course01.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=bukhansan&r=bukh-solbat
@@ -92,7 +92,7 @@
 - 경유·정상 지점 / High point: 백운봉암문 (Baegunbong Gate)
 - 대중교통(출발) / Start transit: 7호선 공릉역 2번 출구 / 6호선 화랑대역 4번 출구 (Line 7 Gongneung Station Exit 2 / Line 6 Hwarangdae Station Exit 4)
 - 대중교통(도착) / Return transit: 3·6호선 불광역 2번 출구 (Line 3·6 Bulgwang Station Exit 2)
-- 설명: 불암·수락·사패·도봉·북한산 5개 산을 잇는 BAC 공식 인증지 11곳(제한 36시간) 구간입니다. 암릉·야간 대비와 중간 탈출로(덕릉고개·회룡·우이동)를 미리 정해두세요.
+- 설명: 불암·수락·사패·도봉·북한산 5개 산을 잇는 BAC 공식 인증지 11곳(제한 36시간) 구간이에요. 암릉·야간 대비와 중간 탈출로(덕릉고개·회룡·우이동)를 미리 정해두세요.
 - Summary: BAC traverse linking Buramsan, Suraksan, Sapaesan, Dobongsan, and Bukhansan. Identify exit points along the route before setting out.
 - 출처 / Source: 오픈스트리트맵 경로 · 안내 블랙야크 알파인 클럽 (BAC) (https://bac.blackyak.com/BAC/ChallengeProgram/1010)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=bukhansan&r=bukh-bssdb
@@ -115,7 +115,7 @@
 - 경유·정상 지점 / High point: 연주대 (Yeonjudae)
 - 대중교통(출발) / Start transit: 2호선 서울대입구역 3번 출구 → 5511·5513번 버스 (제2공학관 하차) (Line 2 SNU Station Exit 3 → Bus 5511·5513 (Engineering Building 2))
 - 주차장 / Parking: 서울대 관악캠퍼스 주차장 (30분 2,000원 · 이후 10분당 500원 · 하루 최대 40,000원)
-- 설명: 해발 240m 윗공대에서 바로 시작해 고도 부담이 가장 적습니다. 후반부 바위 구간만 주의하면 됩니다.
+- 설명: 해발 240m 윗공대에서 바로 시작해 고도 부담이 가장 적어요. 후반부 바위 구간만 주의하면 돼요.
 - Summary: Start at SNU Engineering Building 2 and return the same way. The trail becomes rocky near Yeonjudae.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=gwanaksan&r=gwanak-snu-round
@@ -128,7 +128,7 @@
 - 대중교통(출발) / Start transit: 2·4호선 사당역 4번 출구 (Line 2·4 Sadang Station Exit 4)
 - 대중교통(도착) / Return transit: 신림선 관악산역 1번 출구 (Sillim Line Gwanaksan Station Exit 1)
 - 주차장 / Parking: 사당노외 공영주차장 (183면 · 5분당 400원 · 24시간) / 만차 시 남현소공원 공영주차장 (97면 · 5분당 400원 · 24시간)
-- 설명: 사당 쪽 바위 능선(암릉)으로 올라 신림계곡 흙길로 내려옵니다.
+- 설명: 사당 쪽 바위 능선(암릉)으로 올라 신림계곡 흙길로 내려와요.
 - Summary: Climb the rocky ridge from Sadang and descend the dirt trail through Sillim Valley to Gwanaksan Station.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=gwanaksan&r=gwanak-sadang-station
@@ -140,7 +140,7 @@
 - 경유·정상 지점 / High point: 연주대 (Yeonjudae)
 - 대중교통(출발) / Start transit: 신림선 관악산역 1번 출구 (Sillim Line Gwanaksan Station Exit 1)
 - 대중교통(도착) / Return transit: 2호선 서울대입구역 3번 출구 → 5511·5513번 버스 (제2공학관 하차) (Line 2 SNU Station Exit 3 → Bus 5511·5513 (Engineering Building 2))
-- 설명: 관악산역에서 신림계곡을 따라 연주대에 오른 뒤 서울대 제2공학관 방면으로 내려옵니다.
+- 설명: 관악산역에서 신림계곡을 따라 연주대에 오른 뒤 서울대 제2공학관 방면으로 내려와요.
 - Summary: Climb through Sillim Valley from Gwanaksan Station and descend toward SNU Engineering Building 2.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=gwanaksan&r=gwanak-station-snu
@@ -152,7 +152,7 @@
 - 경유·정상 지점 / High point: 연주대 (Yeonjudae)
 - 대중교통(출발) / Start transit: 4호선 정부과천청사역 11번 출구 (Line 4 Government Complex Gwacheon Station Exit 11)
 - 주차장 / Parking: 관악산길 노상공영주차장 (96면 · 5분당 150원 · 하루 최대 14,000원 · 운영 09:00~19:00) / 만차 시 중앙동 소공원 주차장 (33면 · 5분당 300원 · 하루 최대 28,000원 · 운영 09:00~19:00)
-- 설명: 바위 노출이 적고 계곡 그늘과 계단이 잘 정비되어 있어 암릉이 부담스럽거나 여름철에 걷기 좋습니다.
+- 설명: 바위 노출이 적고 계곡 그늘과 계단이 잘 정비되어 있어 암릉이 부담스럽거나 여름철에 걷기 좋아요.
 - Summary: Follow the shaded valley and steps from Gwacheon Hyanggyo to Yeonjuam and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=gwanaksan&r=gwanak-gwacheon-round
@@ -176,7 +176,7 @@
 - 경유·정상 지점 / High point: 신선대(726m) (Sinseondae(726m))
 - 대중교통(출발) / Start transit: 1·7호선 도봉산역 1번 출구 (Line 1·7 Dobongsan Station Exit 1)
 - 주차장 / Parking: 도봉산 공영주차장 (142면 · 5분당 170원 · 운영 08:00~22:00) / 만차 시 도봉산역 공영주차장 (358면 · 5분당 280원 · 24시간)
-- 설명: 마당바위에서 암봉 조망을 즐기고 신선대에 오른 뒤, 계곡 쪽 갈래로 부드럽게 내려옵니다.
+- 설명: 마당바위에서 암봉 조망을 즐기고 신선대에 오른 뒤, 계곡 쪽 갈래로 부드럽게 내려와요.
 - Summary: Climb past Madangbawi to Sinseondae, then loop back down the valley trail to Dobong.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=121500&vcursId=121500V007)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=dobongsan&r=dobong-madang-loop
@@ -188,7 +188,7 @@
 - 경유·정상 지점 / High point: 신선대(726m) (Sinseondae(726m))
 - 대중교통(출발) / Start transit: 1·7호선 도봉산역 1번 출구 (Line 1·7 Dobongsan Station Exit 1)
 - 주차장 / Parking: 도봉산 공영주차장 (142면 · 5분당 170원 · 운영 08:00~22:00) / 만차 시 도봉산역 공영주차장 (358면 · 5분당 280원 · 24시간)
-- 설명: 도봉계곡을 따라 신선대까지 곧장 오릅니다. 정상 직전 쇠난간 급경사 구간만 주의하세요.
+- 설명: 도봉계곡을 따라 신선대까지 곧장 올라요. 정상 직전 쇠난간 급경사 구간만 주의하세요.
 - Summary: Climb up Dobong Valley to Sinseondae and return the same way. The final rock section has metal railings.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=121500&vcursId=121500V007)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=dobongsan&r=dobong-sinseon-round
@@ -201,7 +201,7 @@
 - 대중교통(출발) / Start transit: 1호선 망월사역 3번 출구 (Line 1 Mangwolsa Station Exit 3)
 - 대중교통(도착) / Return transit: 1호선·의정부경전철 회룡역 3번 출구 (Line 1 / Uijeongbu LRT Hoeryong Station Exit 3)
 - 주차장 / Parking: 원도봉 제2주차장 (47면 · 무료 · 24시간)
-- 설명: 도봉산역 인파를 피해 포대능선의 탁 트인 암릉을 지나 완만한 회룡계곡으로 내려옵니다.
+- 설명: 도봉산역 인파를 피해 포대능선의 탁 트인 암릉을 지나 완만한 회룡계곡으로 내려와요.
 - Summary: Climb past Mangwolsa and Podae Ridge, then descend through Hoeryong Valley.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=121500&vcursId=121500V006)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=dobongsan&r=dobong-mangwol-hoeryong
@@ -213,7 +213,7 @@
 - 경유·정상 지점 / High point: 우이암(542m) (Uiam(542m))
 - 대중교통(출발) / Start transit: 1·7호선 도봉산역 1번 출구 (Line 1·7 Dobongsan Station Exit 1)
 - 주차장 / Parking: 도봉산 공영주차장 (142면 · 5분당 170원 · 운영 08:00~22:00) / 만차 시 도봉산역 공영주차장 (358면 · 5분당 280원 · 24시간)
-- 설명: 보문능선을 따라 우이암 전망대까지 걷습니다. 신선대는 지나지 않습니다.
+- 설명: 보문능선을 따라 우이암 전망대까지 걸어요. 신선대는 지나지 않아요.
 - Summary: Follow Bomun Ridge to Uiam and return the same way. This route does not visit Sinseondae.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://archive.knps.or.kr/archive/s/site/item/3941)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=dobongsan&r=dobong-uiam-round
@@ -225,7 +225,7 @@
 - 경유·정상 지점 / High point: 신선대(726m) (Sinseondae(726m))
 - 대중교통(출발) / Start transit: 7호선 공릉역 2번 출구 / 6호선 화랑대역 4번 출구 (Line 7 Gongneung Station Exit 2 / Line 6 Hwarangdae Station Exit 4)
 - 대중교통(도착) / Return transit: 3·6호선 불광역 2번 출구 (Line 3·6 Bulgwang Station Exit 2)
-- 설명: 불암·수락·사패·도봉·북한산 5개 산을 잇는 BAC 공식 인증지 11곳(제한 36시간) 구간입니다. 암릉·야간 대비와 중간 탈출로(덕릉고개·회룡·우이동)를 미리 정해두세요.
+- 설명: 불암·수락·사패·도봉·북한산 5개 산을 잇는 BAC 공식 인증지 11곳(제한 36시간) 구간이에요. 암릉·야간 대비와 중간 탈출로(덕릉고개·회룡·우이동)를 미리 정해두세요.
 - Summary: BAC traverse linking Buramsan, Suraksan, Sapaesan, Dobongsan, and Bukhansan. Identify exit points along the route before setting out.
 - 출처 / Source: 오픈스트리트맵 경로 · 안내 블랙야크 알파인 클럽 (BAC) (https://bac.blackyak.com/BAC/ChallengeProgram/1010)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=dobongsan&r=dobong-bssdb
@@ -248,7 +248,7 @@
 - 경유·정상 지점 / High point: 매봉(582.5m) (Maebong(582.5m))
 - 대중교통(출발) / Start transit: 신분당선 청계산입구역 2번 출구 (Shinbundang Line Cheonggyesan Station Exit 2)
 - 주차장 / Parking: 청계산근린광장 공영주차장 (95면 · 5분당 100원 · 하루 최대 6,000원 · 유료 09:00~18:00) / 만차 시 청계산 청룡공영주차장 (41면 · 5분당 100원 · 하루 최대 3,000원)
-- 설명: 정비된 나무계단이 길게 이어집니다. 매봉에 오르면 강남·롯데타워·관악산이 시원하게 펼쳐집니다.
+- 설명: 정비된 나무계단이 길게 이어져요. 매봉에 오르면 강남·롯데타워·관악산이 한눈에 내려다보여요.
 - Summary: Climb wooden stairs from Wonteogol to Maebong and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=cheonggyesan&r=cheonggye-wonteo-round
@@ -261,7 +261,7 @@
 - 대중교통(출발) / Start transit: 신분당선 청계산입구역 2번 출구 (Shinbundang Line Cheonggyesan Station Exit 2)
 - 대중교통(도착) / Return transit: 4432번 버스 옛골 종점 (양재역·청계산입구역 출발) (Bus 4432 Yetgol Terminus (Yangjae Station·Cheonggyesan Station Start))
 - 주차장 / Parking: 청계산근린광장 공영주차장 (95면 · 5분당 100원 · 하루 최대 6,000원 · 유료 09:00~18:00) / 만차 시 청계산 청룡공영주차장 (41면 · 5분당 100원 · 하루 최대 3,000원)
-- 설명: 원터골 계단 구간으로 올라 매봉을 지난 뒤 옛골 흙길로 내려옵니다.
+- 설명: 원터골 계단 구간으로 올라 매봉을 지난 뒤 옛골 흙길로 내려와요.
 - Summary: Climb via Wonteogol's wooden stairs and descend on the dirt trail to Yetgol.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=cheonggyesan&r=cheonggye-wonteo-yetgol
@@ -272,7 +272,7 @@
 - 출발 → 도착 / Start → Finish: 옛골 등산로 입구 → 옛골 등산로 입구 (Yetgol Trailhead → Yetgol Trailhead)
 - 경유·정상 지점 / High point: 매봉(582.5m) (Maebong(582.5m))
 - 대중교통(출발) / Start transit: 4432번 버스 옛골 종점 (양재역·청계산입구역 출발) (Bus 4432 Yetgol Terminus (Yangjae Station·Cheonggyesan Station Start))
-- 설명: 붐비는 원터골 대신 호젓한 흙길과 완만한 능선을 따라 차분하게 매봉에 오릅니다.
+- 설명: 붐비는 원터골 대신 호젓한 흙길과 완만한 능선을 따라 차분하게 매봉에 올라요.
 - Summary: Follow the dirt ridge trail from Yetgol to Maebong and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=cheonggyesan&r=cheonggye-yetgol-round
@@ -285,7 +285,7 @@
 - 대중교통(출발) / Start transit: 신분당선 청계산입구역 2번 출구 (Shinbundang Line Cheonggyesan Station Exit 2)
 - 대중교통(도착) / Return transit: 신분당선 광교역 1번 출구 / 수원역 (Shinbundang Line Gwanggyo Station Exit 1 / Suwon Station)
 - 주차장 / Parking: 청계산근린광장 공영주차장 (95면 · 5분당 100원 · 하루 최대 6,000원 · 유료 09:00~18:00) / 만차 시 청계산 청룡공영주차장 (41면 · 5분당 100원 · 하루 최대 3,000원)
-- 설명: 청계산·바라산·백운산·광교산을 잇는 BAC 공식 인증지 10곳 구간입니다. 역방향(광청종주)으로도 많이 걷습니다.
+- 설명: 청계산·바라산·백운산·광교산을 잇는 BAC 공식 인증지 10곳 구간이에요. 역방향(광청종주)으로도 많이 걸어요.
 - Summary: BAC traverse linking Cheonggyesan, Barasan, Baegunsan, and Gwanggyosan.
 - 출처 / Source: 산림청 공식 GPX · 안내 블랙야크 알파인 클럽 (BAC) (https://bac.blackyak.com/BAC/ChallengeProgram/1030)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=cheonggyesan&r=cheonggye-cheonggwang
@@ -307,7 +307,7 @@
 - 출발 → 도착 / Start → Finish: 인왕산 호랑이동상 → 인왕산 호랑이동상 (Inwangsan Tiger Statue → Inwangsan Tiger Statue)
 - 경유·정상 지점 / High point: 인왕산 정상 (Inwangsan Summit)
 - 대중교통(출발) / Start transit: 3호선 경복궁역 1번 출구 / 독립문역 (Line 3 Gyeongbokgung Station Exit 1 / Dongnimmun Station)
-- 설명: 호랑이동상에서 성곽길을 따라 정상에 오른 뒤 같은 길로 돌아옵니다.
+- 설명: 호랑이동상에서 성곽길을 따라 정상에 오른 뒤 같은 길로 돌아와요.
 - Summary: Follow the city wall from the Tiger Statue to the summit, then return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 서울특별시 (https://seoulcitywall.seoul.go.kr/wallcourse/6.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=inwangsan&r=inwang-horangi-round
@@ -319,7 +319,7 @@
 - 경유·정상 지점 / High point: 인왕산 정상 (Inwangsan Summit)
 - 대중교통(출발) / Start transit: 5호선 서대문역 4번 출구 (Line 5 Seodaemun Station Exit 4)
 - 대중교통(도착) / Return transit: 3호선 경복궁역 3번 출구 → 1020·7022·7212번 버스 10분 (Line 3 Gyeongbokgung Station Exit 3 → Bus 1020·7022·7212 10 min)
-- 설명: 한양도성 인왕구간 성곽을 따라 정상을 넘고, 윤동주문학관과 부암동 골목으로 내려옵니다.
+- 설명: 한양도성 인왕구간 성곽을 따라 정상을 넘고, 윤동주문학관과 부암동 골목으로 내려와요.
 - Summary: Follow the Seoul City Wall from Donuimun Site over the summit to Changuimun Gate.
 - 출처 / Source: 산림청 공식 GPX · 안내 서울특별시 (https://seoulcitywall.seoul.go.kr/wallcourse/6.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=inwangsan&r=inwang-citywall
@@ -332,7 +332,7 @@
 - 대중교통(출발) / Start transit: 3호선 경복궁역 3번 출구 → 1020·7022·7212번 버스 10분 (Line 3 Gyeongbokgung Station Exit 3 → Bus 1020·7022·7212 10 min)
 - 대중교통(도착) / Return transit: 3호선 경복궁역 1번 출구 (Line 3 Gyeongbokgung Station Exit 1)
 - 주차장 / Parking: 무계원 공영주차장 (22면 · 24시간)
-- 설명: 창의문 아래에서 수성동계곡과 숲 데크길을 따라 사직단까지 걷습니다. 정상은 지나지 않습니다.
+- 설명: 창의문 아래에서 수성동계곡과 숲 데크길을 따라 사직단까지 걸어요. 정상은 지나지 않아요.
 - Summary: Walk the forest boardwalk and Suseongdong Valley trail. This route does not visit the summit.
 - 출처 / Source: 산림청 공식 GPX · 안내 서울특별시 (https://gil.seoul.go.kr/trail/view.do?key=2405200008&sc_trailSeCd=SE002&sc_trailSn=111)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=inwangsan&r=inwang-jarak
@@ -359,7 +359,7 @@
 - 주차장 / Parking: 성판악 주차장 (1시간 1,000원 · 하루 최대 13,000원) / 만차 시 제주국제대 환승주차장 (199면)
 - 예약 / Reservation: 사전 예약 필요 (Reservation required)
 - 공식 통제 시각 / Cutoffs: 진달래밭 통제소 (동절기 11:30 / 하절기 12:30) · 백록담 정상 하산 마감 (동절기 13:30 / 하절기 14:30)
-- 설명: 완만한 숲길로 체력을 아껴 백록담에 오른 뒤, 화산 계곡 풍경이 웅장한 관음사로 내려오는 조합입니다.
+- 설명: 완만한 숲길로 체력을 아껴 백록담에 오른 뒤, 관음사 화산 계곡으로 내려오는 코스예요.
 - Summary: Climb from Seongpanak to Baengnokdam and descend through the Gwaneumsa valley.
 - 출처 / Source: 산림청 공식 GPX · 안내 제주특별자치도 한라산국립공원 (https://visithalla.jeju.go.kr/contents/contents.do?id=61&language=ko_KR)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=hallasan&r=halla-seong-gwan
@@ -373,7 +373,7 @@
 - 주차장 / Parking: 성판악 주차장 (1시간 1,000원 · 하루 최대 13,000원) / 만차 시 제주국제대 환승주차장 (199면)
 - 예약 / Reservation: 사전 예약 필요 (Reservation required)
 - 공식 통제 시각 / Cutoffs: 진달래밭 통제소 (동절기 11:30 / 하절기 12:30) · 백록담 정상 하산 마감 (동절기 13:30 / 하절기 14:30)
-- 설명: 관음사보다 경사가 훨씬 완만해 같은 백록담 코스 중 체력 소모가 가장 적습니다. 긴 돌길과 데크가 이어집니다.
+- 설명: 관음사보다 경사가 훨씬 완만해 같은 백록담 코스 중 체력 부담이 가장 적어요. 긴 돌길과 데크가 이어져요.
 - Summary: Climb from Seongpanak to Baengnokdam on long rocky paths and boardwalks, then return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 제주특별자치도 한라산국립공원 (https://visithalla.jeju.go.kr/contents/contents.do?id=61&language=ko_KR)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=hallasan&r=halla-seongpanak-round
@@ -387,7 +387,7 @@
 - 주차장 / Parking: 관음사지구 주차장 (1시간 1,000원 · 하루 최대 13,000원)
 - 예약 / Reservation: 사전 예약 필요 (Reservation required)
 - 공식 통제 시각 / Cutoffs: 삼각봉 통제소 (동절기 11:30 / 하절기 12:30) · 백록담 정상 하산 마감 (동절기 13:30 / 하절기 14:30)
-- 설명: 출발 고도가 낮아(+1,327m 상승) 오르막이 길고 가파릅니다. 대신 삼각봉과 용진각 계곡의 웅장한 풍경을 품습니다.
+- 설명: 출발 고도가 낮아(+1,327m 상승) 오르막이 길고 가팔라요. 대신 삼각봉과 용진각 계곡을 지나요.
 - Summary: Long, steep climb from Gwaneumsa past Samgakbong and volcanic valleys to Baengnokdam, returning the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 제주특별자치도 한라산국립공원 (https://visithalla.jeju.go.kr/contents/contents.do?id=62&language=ko_KR)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=hallasan&r=halla-gwaneumsa-round
@@ -401,7 +401,7 @@
 - 대중교통(도착) / Return transit: 제주 240번 버스 (어리목 입구) (Jeju Bus 240 (Eorimok Entrance))
 - 주차장 / Parking: 영실휴게소 주차장 (1시간 1,000원 · 하루 최대 13,000원)
 - 공식 통제 시각 / Cutoffs: 영실/어리목 입산 마감 (동절기 12:00 / 하절기 14:00)
-- 설명: 영실에서 윗세오름을 거쳐 어리목으로 내려옵니다. 백록담은 지나지 않습니다.
+- 설명: 영실에서 윗세오름을 거쳐 어리목으로 내려와요. 백록담은 지나지 않아요.
 - Summary: Hike from Yeongsil to Eorimok via Witseoreum. This route does not visit Baengnokdam.
 - 출처 / Source: 오픈스트리트맵 경로 · 안내 제주특별자치도 한라산국립공원 (https://visithalla.jeju.go.kr/contents/contents.do?id=60&language=ko_KR)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=hallasan&r=halla-yeongsil-eorimok
@@ -426,7 +426,7 @@
 - 대중교통(출발) / Start transit: 동서울→오색 시외버스 / 양양 시내버스 (Dong Seoul→Osaek Intercity Bus / Yangyang Local Bus)
 - 주차장 / Parking: 오색 공영타워주차장 (470면 · 10분당 200원 · 하루 최대 10,000원 · 24시간)
 - 공식 통제 시각 / Cutoffs: 오색 탐방지원센터 입산 마감 (동절기 11:00 / 하절기 12:00)
-- 설명: 5km 동안 고도 1,250m를 쉬지 않고 오르는 가파른 돌계단길입니다. 스틱과 무릎 보호대를 꼭 챙기세요.
+- 설명: 5km 동안 고도 1,250m를 쉬지 않고 오르는 가파른 돌계단길이에요. 스틱과 무릎 보호대를 꼭 챙기세요.
 - Summary: Steep stone-stair climb from Osaek to Daecheongbong, returning the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120400&vcursId=120400V012)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=seoraksan&r=seorak-osaek-round
@@ -440,7 +440,7 @@
 - 대중교통(도착) / Return transit: 속초시외·고속버스터미널 → 7·7-1번 시내버스 (Sokcho Bus Terminal → Bus 7·7-1)
 - 주차장 / Parking: 한계령휴게소 주차장
 - 공식 통제 시각 / Cutoffs: 한계령 입산 마감 (동절기 11:00 / 하절기 12:00)
-- 설명: 해발 920m 한계령에서 서북능선을 따라 대청봉을 넘고, 기암절벽이 늘어선 천불동계곡으로 하산합니다.
+- 설명: 해발 920m 한계령에서 서북능선을 따라 대청봉을 넘고, 천불동계곡으로 내려와요.
 - Summary: Start at Hangyeryeong along the Northwest Ridge to Daecheongbong, then descend through Cheonbuldong Valley to Sogongwon.
 - 출처 / Source: 산림청 GPX + 오픈스트리트맵 · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120400&vcursId=120400V014)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=seoraksan&r=seorak-hangye-sogong
@@ -452,7 +452,7 @@
 - 경유·정상 지점 / High point: 울산바위(873m) (Ulsanbawi(873m))
 - 대중교통(출발) / Start transit: 속초시외·고속버스터미널 → 7·7-1번 시내버스 (Sokcho Bus Terminal → Bus 7·7-1)
 - 주차장 / Parking: 설악산 소공원 주차장
-- 설명: 신흥사와 흔들바위를 지나 동해와 외설악을 조망합니다. 마지막 808 철계단 구간만 가파릅니다.
+- 설명: 신흥사와 흔들바위를 지나 동해와 외설악을 조망해요. 마지막 808 철계단 구간만 가팔라요.
 - Summary: Pass Sinheungsa and Heundeulbawi from Sogongwon; the final section climbs steep metal stairs to Ulsanbawi.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120400&vcursId=120400V003)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=seoraksan&r=seorak-ulsanbawi-round
@@ -464,7 +464,7 @@
 - 경유·정상 지점 / High point: 용소폭포 (Yongso Falls)
 - 대중교통(출발) / Start transit: 동서울→오색 시외버스 / 양양 시내버스 (Dong Seoul→Osaek Intercity Bus / Yangyang Local Bus)
 - 주차장 / Parking: 오색 공영타워주차장 (470면 · 10분당 200원 · 하루 최대 10,000원 · 24시간)
-- 설명: 주전골 계곡과 기암절벽을 따라 평탄하게 걷는 계곡길입니다. 대청봉은 지나지 않습니다.
+- 설명: 주전골 계곡과 기암절벽을 따라 평탄하게 걷는 계곡길이에요. 대청봉은 지나지 않아요.
 - Summary: Flat valley walk alongside Jujeongol cliffs and streams. This route does not visit Daecheongbong.
 - 출처 / Source: 오픈스트리트맵 경로 · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120400&vcursId=120400V002)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=seoraksan&r=seorak-yongso
@@ -489,7 +489,7 @@
 - 대중교통(출발) / Start transit: 진주시외버스터미널 → 중산리행 버스 (Jinju Bus Terminal → Bus to Jungsanri)
 - 주차장 / Parking: 중산리 주차장
 - 공식 통제 시각 / Cutoffs: 중산리 입산 마감 (동절기 11:00 / 하절기 12:00)
-- 설명: 남한 내륙 최고봉 천왕봉으로 가장 직선적으로 오릅니다. 법계사 이후 마지막 2km가 가파른 바위·계단입니다.
+- 설명: 남한 내륙 최고봉 천왕봉으로 가장 곧장 올라요. 법계사 이후 마지막 2km가 가파른 바위·계단이에요.
 - Summary: Climb from Jungsanri past Beopgyesa to Cheonwangbong, then return the same way. The final 2km is steep rock and stairs.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120100&vcursId=120100V011)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=jirisan&r=jiri-jungsanri-round
@@ -501,7 +501,7 @@
 - 경유·정상 지점 / High point: 천왕봉 (Cheonwangbong)
 - 대중교통(출발) / Start transit: 진주시외버스터미널 → 중산리행 버스 (Jinju Bus Terminal → Bus to Jungsanri)
 - 주차장 / Parking: 중산리 주차장
-- 설명: 유암폭포와 장터목, 제석봉 고사목 지대를 거쳐 천왕봉에 오른 뒤 법계사 방면으로 내려옵니다.
+- 설명: 유암폭포와 장터목, 제석봉 고사목 지대를 거쳐 천왕봉에 오른 뒤 법계사 방면으로 내려와요.
 - Summary: Climb via Yuam Falls, Jangteomok Shelter, and Jeseokbong to Cheonwangbong, returning via Beopgyesa.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120100&vcursId=120100V010)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=jirisan&r=jiri-jangteomok-loop
@@ -514,7 +514,7 @@
 - 대중교통(출발) / Start transit: 동서울·함양 → 백무동 시외버스 종점 (Dong Seoul·Hamyang → Baekmudong Intercity Bus Terminus)
 - 대중교통(도착) / Return transit: 진주시외버스터미널 → 중산리행 버스 (Jinju Bus Terminal → Bus to Jungsanri)
 - 주차장 / Parking: 백무동 주차장 (194면 · 무료 · 24시간)
-- 설명: 백무동 계곡에서 장터목과 천왕봉을 넘어 남쪽 중산리로 내려옵니다.
+- 설명: 백무동 계곡에서 장터목과 천왕봉을 넘어 남쪽 중산리로 내려와요.
 - Summary: Cross Jirisan's main crest from Baekmudong to Jungsanri via Jangteomok and Cheonwangbong.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120100&vcursId=120100V012)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=jirisan&r=jiri-baekmudong
@@ -540,7 +540,7 @@
 - 대중교통(도착) / Return transit: 태백역 / 태백터미널 → 7번 시내버스(당골 종점) (Taebaek Station / Taebaek Terminal → Bus 7(Danggol Terminus))
 - 주차장 / Parking: 유일사 주차장
 - 공식 통제 시각 / Cutoffs: 동절기 입산 마감 (매표소) (동절기 14:00 / 하절기 15:00)
-- 설명: 완만한 임도와 천년 주목 군락지를 지나 천제단을 밟고, 망경사와 계곡을 따라 내려옵니다. 겨울 눈꽃과 일출로 유명합니다.
+- 설명: 완만한 임도와 천년 주목 군락지를 지나 천제단을 밟고, 망경사와 계곡을 따라 내려와요. 겨울 눈꽃과 일출로 유명해요.
 - Summary: Climb from Yuilsa past yew trees to Cheonjedan, then descend via Manggyeongsa to Danggol.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=122200&vcursId=122200V001)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=taebaeksan&r=taebaek-yuilsa-danggol
@@ -552,7 +552,7 @@
 - 경유·정상 지점 / High point: 장군봉·천제단 (Janggunbong·Cheonjedan)
 - 대중교통(출발) / Start transit: 태백역 / 태백시외버스터미널 (Taebaek Station / Taebaek Bus Terminal)
 - 주차장 / Parking: 유일사 주차장
-- 설명: 초반 임도가 넓고 경사가 일정해 야간 일출이나 눈길 아이젠 산행에 가장 안정적입니다.
+- 설명: 초반 임도가 넓고 경사가 일정해 야간 일출이나 눈길 아이젠 산행에 가장 안정적이에요.
 - Summary: Wide forest trail with a steady grade from Yuilsa to Cheonjedan, returning the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=122200&vcursId=122200V001)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=taebaeksan&r=taebaek-yuilsa-round
@@ -564,7 +564,7 @@
 - 경유·정상 지점 / High point: 천제단 (Cheonjedan)
 - 대중교통(출발) / Start transit: 태백역 / 태백터미널 → 7번 시내버스(당골 종점) (Taebaek Station / Taebaek Terminal → Bus 7(Danggol Terminus))
 - 주차장 / Parking: 당골 제1주차장
-- 설명: 단군성전과 망경사를 지나 능선에 올라섭니다. 유일사보다 숲 계곡 구간이 길고 완만하게 이어집니다.
+- 설명: 단군성전과 망경사를 지나 능선에 올라서요. 유일사보다 숲 계곡 구간이 길고 완만하게 이어져요.
 - Summary: Follow the shaded valley from Danggol past Dangun Shrine and Manggyeongsa to the summit ridge, returning the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=122200&vcursId=122200V007)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=taebaeksan&r=taebaek-danggol-round
@@ -587,7 +587,7 @@
 - 경유·정상 지점 / High point: 수락산 주봉 (Suraksan Main Peak)
 - 대중교통(출발) / Start transit: 7호선 장암역 1번 출구 (Line 7 Jangam Station Exit 1)
 - 주차장 / Parking: 장암역 공영주차장 (188면 · 10분당 300원 · 하루 최대 9,000원 · 24시간)
-- 설명: 석림사를 지나 주봉으로 곧장 오릅니다. 바위와 너덜 구간이 잦아 장갑과 접지력 좋은 등산화가 필요합니다.
+- 설명: 석림사를 지나 주봉으로 곧장 올라요. 바위와 너덜 구간이 잦아 장갑과 접지력 좋은 등산화가 필요해요.
 - Summary: Climb from Jangam past Seongnimsa over rock and scree sections to the summit, returning the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=suraksan&r=surak-jangam-round
@@ -600,7 +600,7 @@
 - 대중교통(출발) / Start transit: 7호선 장암역 1번 출구 (Line 7 Jangam Station Exit 1)
 - 대중교통(도착) / Return transit: 7호선 수락산역 1번 출구 (Line 7 Suraksan Station Exit 1)
 - 주차장 / Parking: 장암역 공영주차장 (188면 · 10분당 300원 · 하루 최대 9,000원 · 24시간)
-- 설명: 주봉에 오른 뒤 철모바위·코끼리바위·치마바위 등 기암 능선을 모두 거치며 내려옵니다.
+- 설명: 주봉에 오른 뒤 철모바위·코끼리바위·치마바위 등 기암 능선을 모두 거치며 내려와요.
 - Summary: Climb from Jangam to the summit and descend past rock formations toward Suraksan Station.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=suraksan&r=surak-jangam-station
@@ -612,7 +612,7 @@
 - 경유·정상 지점 / High point: 수락산 주봉 (Suraksan Main Peak)
 - 대중교통(출발) / Start transit: 7호선 수락산역 1번 출구 (Line 7 Suraksan Station Exit 1)
 - 주차장 / Parking: 수락산 디자인거리 공영주차장 (62면 · 5분당 150원 · 유료 평일 09:00~19:00)
-- 설명: 석림사 방면보다 길이 넓고 정비가 잘 되어 있어 초행자도 안정적으로 주봉에 오를 수 있습니다.
+- 설명: 석림사 방면보다 길이 넓고 정비가 잘 되어 있어 초행자도 안정적으로 주봉에 오를 수 있어요.
 - Summary: Climb the Byeogun Valley trail from Suraksan Station to the summit and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 서울특별시 (https://mediahub.seoul.go.kr/archives/2015124)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=suraksan&r=surak-station-round
@@ -624,7 +624,7 @@
 - 경유·정상 지점 / High point: 수락산 주봉 (Suraksan Main Peak)
 - 대중교통(출발) / Start transit: 7호선 공릉역 2번 출구 / 6호선 화랑대역 4번 출구 (Line 7 Gongneung Station Exit 2 / Line 6 Hwarangdae Station Exit 4)
 - 대중교통(도착) / Return transit: 3·6호선 불광역 2번 출구 (Line 3·6 Bulgwang Station Exit 2)
-- 설명: 불암·수락·사패·도봉·북한산 5개 산을 잇는 BAC 공식 인증지 11곳(제한 36시간) 구간입니다. 암릉·야간 대비와 중간 탈출로(덕릉고개·회룡·우이동)를 미리 정해두세요.
+- 설명: 불암·수락·사패·도봉·북한산 5개 산을 잇는 BAC 공식 인증지 11곳(제한 36시간) 구간이에요. 암릉·야간 대비와 중간 탈출로(덕릉고개·회룡·우이동)를 미리 정해두세요.
 - Summary: BAC traverse linking Buramsan, Suraksan, Sapaesan, Dobongsan, and Bukhansan. Identify exit points along the route before setting out.
 - 출처 / Source: 오픈스트리트맵 경로 · 안내 블랙야크 알파인 클럽 (BAC) (https://bac.blackyak.com/BAC/ChallengeProgram/1010)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=suraksan&r=surak-bssdb
@@ -647,7 +647,7 @@
 - 경유·정상 지점 / High point: 참성단 (Chamseongdan)
 - 대중교통(출발) / Start transit: 강화버스터미널 / 김포골드라인 구래역 (Ganghwa Bus Terminal / Gimpo Goldline Gurae Station)
 - 주차장 / Parking: 마니산 주차장 (286면 · 무료 · 24시간)
-- 설명: 마니산 매표소에서 가파른 돌계단이 이어지는 계단로로 참성단에 오른 뒤 같은 길로 돌아옵니다.
+- 설명: 마니산 매표소에서 가파른 돌계단이 이어지는 계단로로 참성단에 오른 뒤 같은 길로 돌아와요.
 - Summary: Climb the Stair Trail from the Manisan ticket office to Chamseongdan, then return the same way. The ascent includes steep stone steps.
 - 출처 / Source: 산림청 공식 GPX · 안내 강화군 마니산 관광지 (https://www.ganghwa.go.kr/manisan/introduce/stair.jsp)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=manisan&r=mani-gyedan-round
@@ -659,7 +659,7 @@
 - 경유·정상 지점 / High point: 참성단 (Chamseongdan)
 - 대중교통(출발) / Start transit: 강화버스터미널 / 김포골드라인 구래역 (Ganghwa Bus Terminal / Gimpo Goldline Gurae Station)
 - 주차장 / Parking: 마니산 주차장 (286면 · 무료 · 24시간)
-- 설명: 마니산 매표소에서 계단로로 올라 단군로로 내려와 매표소로 돌아옵니다. 오르는 길에 가파른 돌계단이 있습니다.
+- 설명: 마니산 매표소에서 계단로로 올라 단군로로 내려와 매표소로 돌아와요. 오르는 길에 가파른 돌계단이 있어요.
 - Summary: From the Manisan ticket office, climb via the Stair Trail and return via the Dangun Trail. The ascent includes steep stone steps.
 - 출처 / Source: 산림청 공식 GPX · 안내 강화군 마니산 관광지 (https://www.ganghwa.go.kr/manisan/introduce/dangun.jsp)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=manisan&r=mani-gyedan-dangun
@@ -672,7 +672,7 @@
 - 대중교통(출발) / Start transit: 강화버스터미널 (또는 마두·송정역 3000번 환승) (Ganghwa Bus Terminal (or Madu·Songjeong Station Bus 3000 Transfer))
 - 대중교통(도착) / Return transit: 강화버스터미널 / 김포골드라인 구래역 (Ganghwa Bus Terminal / Gimpo Goldline Gurae Station)
 - 주차장 / Parking: 함허동천 주차장 (451면 · 무료 · 24시간)
-- 설명: 함허동천 계곡과 바다가 내려다보이는 암릉 능선을 지나 정상에 오른 뒤 단군로로 하산합니다.
+- 설명: 함허동천 계곡과 바다가 내려다보이는 암릉 능선을 지나 정상에 오른 뒤 단군로로 내려와요.
 - Summary: Climb from Hamheodongcheon along the rocky ridge to Chamseongdan and descend via Dangun Trail to the ticket office.
 - 출처 / Source: 산림청 공식 GPX · 안내 강화군 마니산 관광지 (https://www.ganghwa.go.kr/manisan/introduce/dangun.jsp)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=manisan&r=mani-hamheo-dangun
@@ -695,7 +695,7 @@
 - 경유·정상 지점 / High point: 의상대 (Uisangdae)
 - 대중교통(출발) / Start transit: 1호선 소요산역 1번 출구 (Line 1 Soyosan Station Exit 1)
 - 주차장 / Parking: 소요산관광지 주차장 (336면)
-- 설명: 소요산역에서 출발해 백운대 능선과 의상대를 지나 공주봉 쪽으로 내려와 역으로 돌아옵니다.
+- 설명: 소요산역에서 출발해 백운대 능선과 의상대를 지나 공주봉 쪽으로 내려와 역으로 돌아와요.
 - Summary: Start at Soyosan Station, follow the ridge to Uisangdae, then return to the station via Gongjubong.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=soyosan&r=soyo-baekundae-loop
@@ -707,7 +707,7 @@
 - 경유·정상 지점 / High point: 의상대 (Uisangdae)
 - 대중교통(출발) / Start transit: 1호선 소요산역 1번 출구 (Line 1 Soyosan Station Exit 1)
 - 주차장 / Parking: 소요산관광지 주차장 (336면)
-- 설명: 자재암 일주문에서 공주봉을 지나 의상대까지 오른 뒤 같은 길로 돌아옵니다.
+- 설명: 자재암 일주문에서 공주봉을 지나 의상대까지 오른 뒤 같은 길로 돌아와요.
 - Summary: Hike from the Jajaeam Entrance Gate to Uisangdae via Gongjubong, then return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=soyosan&r=soyo-jajaeam-rt
@@ -730,7 +730,7 @@
 - 경유·정상 지점 / High point: 감악산 (Gamaksan)
 - 대중교통(출발) / Start transit: 1호선 양주역 2번 출구 / 경의중앙선 문산역 (Line 1 Yangju Station Exit 2 / Gyeongui-Jungang Line Munsan Station)
 - 주차장 / Parking: 감악산 제1주차장 (2,000원) / 감악산 제5주차장 (2,000원)
-- 설명: 출렁다리와 범륜사를 지나 정상에 오른 뒤 까치봉 능선으로 내려와 돌아오는 순환 코스입니다.
+- 설명: 출렁다리와 범륜사를 지나 정상에 오른 뒤 까치봉 능선으로 내려와 돌아오는 순환 코스예요.
 - Summary: Loop past the suspension bridge and Beomnyunsa to the summit, returning via Kkachibong Ridge.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=gamaksan&r=gamak-beomnyunsa-loop
@@ -741,7 +741,7 @@
 - 출발 → 도착 / Start → Finish: 적성 객현리(산머루마을) → 적성 객현리(산머루마을) (Jeokseong Gaekhyeon-ri(Sanmeoru Village) → Jeokseong Gaekhyeon-ri(Sanmeoru Village))
 - 경유·정상 지점 / High point: 감악산 (Gamaksan)
 - 대중교통(출발) / Start transit: 경의중앙선 문산역 / 1호선 전곡역 (Gyeongui-Jungang Line Munsan Station / Line 1 Jeongok Station)
-- 설명: 출렁다리 방면의 혼잡을 피해 파주 적성 객현리에서 조용한 숲길을 따라 정상에 다녀오는 코스입니다.
+- 설명: 출렁다리 방면의 혼잡을 피해 파주 적성 객현리에서 조용한 숲길을 따라 정상에 다녀오는 코스예요.
 - Summary: Loop through the forest from Gaekhyeon-ri to the summit and back.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=gamaksan&r=gamak-gaekhyeon-loop
@@ -764,7 +764,7 @@
 - 경유·정상 지점 / High point: 천마산 정상 (Cheonmasan Summit)
 - 대중교통(출발) / Start transit: 경춘선 평내호평역 1번 출구 (Gyeongchun Line Pyeongnae Hopyeong Station Exit 1)
 - 주차장 / Parking: 호평 제1공영주차장 (64면 · 30분 600원 · 하루 최대 7,000원 · 일요일·공휴일 무료)
-- 설명: 은행나무 군락지와 계곡을 지나 정돈된 흙길을 따라 오릅니다. 경사가 비교적 고르게 이어져 무난하게 걷기 좋습니다.
+- 설명: 은행나무 군락지와 계곡을 지나 정돈된 흙길을 따라 올라요. 경사가 비교적 고르게 이어져 무난하게 걷기 좋아요.
 - Summary: Climb from Hopyeong past the ginkgo grove on a dirt valley trail to the summit, returning the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=cheonmasan&r=cheonma-hopyeong-round
@@ -777,7 +777,7 @@
 - 대중교통(출발) / Start transit: 경춘선 천마산역 1번 출구 (Gyeongchun Line Cheonmasan Station Exit 1)
 - 대중교통(도착) / Return transit: 경춘선 평내호평역 1번 출구 (Gyeongchun Line Pyeongnae Hopyeong Station Exit 1)
 - 주차장 / Parking: 화도 제8공영주차장 (81면 · 30분 600원 · 하루 최대 7,000원 · 일요일·공휴일 무료)
-- 설명: 천마산역에서 밤나무 숲을 지나 능선 조망을 즐기며 오른 뒤, 완만한 호평동 흙길로 부드럽게 내려옵니다.
+- 설명: 천마산역에서 밤나무 숲을 지나 능선 조망을 즐기며 오른 뒤, 완만한 호평동 흙길로 부드럽게 내려와요.
 - Summary: Climb from Cheonmasan Station through chestnut woods to the ridge and descend to Hopyeong.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=cheonmasan&r=cheonma-station-hopyeong
@@ -789,7 +789,7 @@
 - 경유·정상 지점 / High point: 천마산 정상 (Cheonmasan Summit)
 - 대중교통(출발) / Start transit: 경춘선 마석역 1번 출구 (Gyeongchun Line Maseok Station Exit 1)
 - 주차장 / Parking: 천마산군립공원 공영주차장
-- 설명: 깔딱고개를 거치는 짧고 굵은 오르막입니다. 능선 위 조망이 시원하게 열립니다.
+- 설명: 깔딱고개를 거치는 짧고 굵은 오르막이에요. 능선 위 조망이 시원하게 열려요.
 - Summary: Climb from Cheonmasan Park Office over Kkalttak Pass to the summit and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=cheonmasan&r=cheonma-gwanri-round
@@ -812,7 +812,7 @@
 - 경유·정상 지점 / High point: 불암산 정상 (Buramsan Summit)
 - 대중교통(출발) / Start transit: 4호선 상계역 2번 출구 (Line 4 Sanggye Station Exit 2)
 - 주차장 / Parking: 불암산 공영주차장 (36면 · 5분당 150원 · 유료 평일 09:00~19:00)
-- 설명: 정암사와 깔딱고개를 지나 거북바위 암릉을 타고 정상에 오릅니다. 도심 북동쪽 조망이 시원합니다.
+- 설명: 정암사와 깔딱고개를 지나 거북바위 암릉을 타고 정상에 올라요. 도심 북동쪽 조망이 시원해요.
 - Summary: Climb from Sanggye past Jeongamsa and Geobukbawi to the summit, returning the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=buramsan&r=buram-sanggye-round
@@ -824,7 +824,7 @@
 - 경유·정상 지점 / High point: 불암산 정상 (Buramsan Summit)
 - 대중교통(출발) / Start transit: 4호선 불암산역(구 당고개역) / 별내별가람역 (Line 4 Buramsan Station(Gu Danggogae Station) / Byeollae Byeolgaram Station)
 - 주차장 / Parking: 불암사 주차장
-- 설명: 석천암과 거북바위를 지나는 사찰 숲길입니다. 진입 고도가 높아 상계 방면보다 오름 부담이 덜합니다.
+- 설명: 석천암과 거북바위를 지나는 사찰 숲길이에요. 진입 고도가 높아 상계 방면보다 오름 부담이 덜해요.
 - Summary: Climb the shaded forest path from Buramsa to the summit and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=buramsan&r=buram-bulamsa-round
@@ -837,7 +837,7 @@
 - 대중교통(출발) / Start transit: 4호선 상계역 2번 출구 (Line 4 Sanggye Station Exit 2)
 - 대중교통(도착) / Return transit: 4호선 불암산역(구 당고개역) / 별내별가람역 (Line 4 Buramsan Station(Gu Danggogae Station) / Byeollae Byeolgaram Station)
 - 주차장 / Parking: 불암산 공영주차장 (36면 · 5분당 150원 · 유료 평일 09:00~19:00)
-- 설명: 바위 능선(암릉)으로 올라 정상에 닿은 뒤 불암사 숲길로 내려옵니다.
+- 설명: 바위 능선(암릉)으로 올라 정상에 닿은 뒤 불암사 숲길로 내려와요.
 - Summary: Climb the rocky ridge from Sanggye to the summit and descend the forest trail to Buramsa.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=buramsan&r=buram-sanggye-bulamsa
@@ -849,7 +849,7 @@
 - 경유·정상 지점 / High point: 불암산 정상 (Buramsan Summit)
 - 대중교통(출발) / Start transit: 7호선 공릉역 2번 출구 / 6호선 화랑대역 4번 출구 (Line 7 Gongneung Station Exit 2 / Line 6 Hwarangdae Station Exit 4)
 - 대중교통(도착) / Return transit: 3·6호선 불광역 2번 출구 (Line 3·6 Bulgwang Station Exit 2)
-- 설명: 불암·수락·사패·도봉·북한산 5개 산을 잇는 BAC 공식 인증지 11곳(제한 36시간) 구간입니다. 암릉·야간 대비와 중간 탈출로(덕릉고개·회룡·우이동)를 미리 정해두세요.
+- 설명: 불암·수락·사패·도봉·북한산 5개 산을 잇는 BAC 공식 인증지 11곳(제한 36시간) 구간이에요. 암릉·야간 대비와 중간 탈출로(덕릉고개·회룡·우이동)를 미리 정해두세요.
 - Summary: BAC traverse linking Buramsan, Suraksan, Sapaesan, Dobongsan, and Bukhansan. Identify exit points along the route before setting out.
 - 출처 / Source: 오픈스트리트맵 경로 · 안내 블랙야크 알파인 클럽 (BAC) (https://bac.blackyak.com/BAC/ChallengeProgram/1010)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=buramsan&r=buram-bssdb
@@ -873,7 +873,7 @@
 - 대중교통(출발) / Start transit: 3호선 경복궁역 3번 출구 → 1020·7022·7212번 버스 10분 (Line 3 Gyeongbokgung Station Exit 3 → Bus 1020·7022·7212 10 min)
 - 대중교통(도착) / Return transit: 4호선 한성대입구역 4번 출구 (Line 4 Hansung University Station Exit 4)
 - 주차장 / Parking: 무계원 공영주차장 (22면 · 24시간)
-- 설명: 한양도성 백악구간 성곽을 따라 백악마루와 숙정문을 넘어 삼청동·대학로 방면으로 내려옵니다.
+- 설명: 한양도성 백악구간 성곽을 따라 백악마루와 숙정문을 넘어 삼청동·대학로 방면으로 내려와요.
 - Summary: Follow the Baegak section of Seoul City Wall from Changuimun over Baegakmaru and Sukjeongmun to Hyehwamun.
 - 출처 / Source: 산림청 공식 GPX · 안내 서울특별시 (https://seoulcitywall.seoul.go.kr/wallcourse/1.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=bugaksan&r=bugak-wall-traverse
@@ -885,7 +885,7 @@
 - 경유·정상 지점 / High point: 백악마루 (Baegakmaru)
 - 대중교통(출발) / Start transit: 3호선 경복궁역 3번 출구 → 1020·7022·7212번 버스 10분 (Line 3 Gyeongbokgung Station Exit 3 → Bus 1020·7022·7212 10 min)
 - 주차장 / Parking: 무계원 공영주차장 (22면 · 24시간)
-- 설명: 짧은 계단길을 오르면 백악마루에서 인왕산과 경복궁 도심 풍경을 한눈에 담을 수 있습니다.
+- 설명: 짧은 계단길을 오르면 백악마루에서 인왕산과 경복궁 도심 풍경을 한눈에 담을 수 있어요.
 - Summary: Climb the stairs from Changuimun to Baegakmaru and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 서울특별시 (https://seoulcitywall.seoul.go.kr/wallcourse/1.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=bugaksan&r=bugak-changui-round
@@ -908,7 +908,7 @@
 - 경유·정상 지점 / High point: 고려산 정상 (Goryeosan Summit)
 - 대중교통(출발) / Start transit: 강화터미널 → 30·32번 군내버스 (고인돌광장/백련사 방면) (Ganghwa Terminal → Bus 30·32 (Dolmen Plaza/Baengnyeonsa toward))
 - 주차장 / Parking: 백련사 주차장
-- 설명: 백련사에서 진달래 군락지 능선으로 곧장 올라섭니다. 4월 진달래 시즌 차량 통제 시 고인돌광장에서 추가 도보가 필요합니다.
+- 설명: 백련사에서 진달래 군락지 능선으로 곧장 올라서요. 4월 진달래 시즌 차량 통제 시 고인돌광장에서 추가 도보가 필요해요.
 - Summary: Climb from Baengnyeonsa to the summit ridge and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=goryeosan&r=goryeo-baengnyeon-round
@@ -919,7 +919,7 @@
 - 출발 → 도착 / Start → Finish: 적석사 입구 → 적석사 입구 (Jeokseoksa Entrance → Jeokseoksa Entrance)
 - 경유·정상 지점 / High point: 고려산 정상 (Goryeosan Summit)
 - 대중교통(출발) / Start transit: 강화터미널 → 30·31번 군내버스 (적석사입구) (Ganghwa Terminal → Bus 30·31 (Jeokseoksa Entrance))
-- 설명: 서해 낙조 명소인 적석사 낙조대를 품은 완만한 능선길입니다. 해 질 녘 조망이 특히 뛰어납니다.
+- 설명: 서해 낙조 명소인 적석사 낙조대를 품은 완만한 능선길이에요. 해 질 녘 조망이 특히 뛰어나요.
 - Summary: Walk from Jeokseoksa past Nakjodae to the summit and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=goryeosan&r=goryeo-jeokseok-round
@@ -932,7 +932,7 @@
 - 대중교통(출발) / Start transit: 강화터미널 → 30·32번 군내버스 (고인돌광장/백련사 방면) (Ganghwa Terminal → Bus 30·32 (Dolmen Plaza/Baengnyeonsa toward))
 - 대중교통(도착) / Return transit: 강화터미널 → 30·31번 군내버스 (적석사입구) (Ganghwa Terminal → Bus 30·31 (Jeokseoksa Entrance))
 - 주차장 / Parking: 백련사 주차장
-- 설명: 백련사로 빠르게 올라 진달래 능선과 적석사 낙조대를 한 번에 거칩니다.
+- 설명: 백련사로 빠르게 올라 진달래 능선과 적석사 낙조대를 한 번에 거쳐요.
 - Summary: Climb from Baengnyeonsa over the summit and descend past Nakjodae to Jeokseoksa.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=goryeosan&r=goryeo-baengnyeon-jeokseok
@@ -955,7 +955,7 @@
 - 경유·정상 지점 / High point: 검단산 정상 (Geomdansan Summit)
 - 대중교통(출발) / Start transit: 5호선 하남검단산역 3번 출구 → 현충탑 방면 도보/버스 (Line 5 Hanam Geomdansan Station Exit 3 → Memorial Tower toward Walk/Bus)
 - 주차장 / Parking: 검단산 공영주차장 (95면 · 하루 2,000원)
-- 설명: 현충탑에서 정상까지 곧장 치고 오르는 가파른 산길입니다. 정상에서 팔당호와 두물머리 조망이 탁 트입니다.
+- 설명: 현충탑에서 정상까지 곧장 치고 오르는 가파른 산길이에요. 정상에서 팔당호와 두물머리 조망이 탁 트여요.
 - Summary: Steep climb from the Memorial Tower to the summit, returning the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=geomdansan&r=geomdan-hyunchung-round
@@ -967,7 +967,7 @@
 - 경유·정상 지점 / High point: 검단산 정상 (Geomdansan Summit)
 - 대중교통(출발) / Start transit: 5호선 하남검단산역 3번 출구 (Line 5 Hanam Geomdansan Station Exit 3)
 - 주차장 / Parking: 검단산 공영주차장 (95면 · 하루 2,000원)
-- 설명: 정비가 잘 된 넓은 흙길과 계단이 이어집니다. 현충탑 갈림길 이후 경사가 조금씩 가팔라집니다.
+- 설명: 정비가 잘 된 넓은 흙길과 계단이 이어져요. 현충탑 갈림길 이후 경사가 조금씩 가팔라져요.
 - Summary: Climb the dirt trail and stairs from Hanam Animation High School to the summit and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=geomdansan&r=geomdan-aeni-round
@@ -980,7 +980,7 @@
 - 대중교통(출발) / Start transit: 5호선 하남검단산역 3번 출구 (Line 5 Hanam Geomdansan Station Exit 3)
 - 대중교통(도착) / Return transit: 5호선 하남검단산역 3번 출구 → 현충탑 방면 도보/버스 (Line 5 Hanam Geomdansan Station Exit 3 → Memorial Tower toward Walk/Bus)
 - 주차장 / Parking: 검단산 공영주차장 (95면 · 하루 2,000원)
-- 설명: 애니고 방면으로 올라 현충탑으로 빠르게 내려옵니다. 두 입구는 도보 10분 내외로 가깝습니다.
+- 설명: 애니고 방면으로 올라 현충탑으로 빠르게 내려와요. 두 입구는 도보 10분 내외로 가까워요.
 - Summary: Climb from Hanam Animation High School to the summit and descend to the Memorial Tower.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=geomdansan&r=geomdan-aeni-hyunchung
@@ -1002,7 +1002,7 @@
 - 출발 → 도착 / Start → Finish: 상광교동 버스종점 → 상광교동 버스종점 (Sanggwanggyo Bus Terminus → Sanggwanggyo Bus Terminus)
 - 경유·정상 지점 / High point: 시루봉 (Sirubong)
 - 대중교통(출발) / Start transit: 1호선 수원역 / 신분당선 광교역 (Line 1 Suwon Station / Shinbundang Line Gwanggyo Station)
-- 설명: 상광교 버스종점에서 사방댐과 토끼재를 거쳐 시루봉에 닿습니다. 하산 후 보리밥 식당가가 바로 이어집니다.
+- 설명: 상광교 버스종점에서 사방댐과 토끼재를 거쳐 시루봉에 닿아요. 내려온 뒤 보리밥 식당가가 바로 이어져요.
 - Summary: Climb from Sanggwanggyo bus terminus past Tokkijae Pass to Sirubong and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 수원시청 (https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-07/sw-visitsuwon-01-07-02/sw-visitsuwon-01-07-02-01.jsp)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=gwanggyosan&r=gwanggyo-sanggwang-round
@@ -1015,7 +1015,7 @@
 - 대중교통(출발) / Start transit: 신분당선 광교역 1번 출구 / 수원역 (Shinbundang Line Gwanggyo Station Exit 1 / Suwon Station)
 - 대중교통(도착) / Return transit: 1호선 수원역 / 신분당선 광교역 (Line 1 Suwon Station / Shinbundang Line Gwanggyo Station)
 - 주차장 / Parking: 광교 공영주차장 (360면 · 10분당 100원 · 하루 최대 4,000원 · 24시간)
-- 설명: 형제봉·종루봉·시루봉을 모두 잇는 부드러운 육산 능선입니다. 가파른 암릉 없이 조망이 이어집니다.
+- 설명: 형제봉·종루봉·시루봉을 모두 잇는 부드러운 육산 능선이에요. 가파른 암릉 없이 조망이 이어져요.
 - Summary: Walk the earthen ridge from Gwanggyo Park over Hyeongjebong and Jongrubong to Sirubong, then descend to Sanggwanggyo.
 - 출처 / Source: 산림청 공식 GPX · 안내 수원시청 (https://www.suwon.go.kr/sw-www/sw-suwonpark/sw-suwonpark-03/sw-suwonpark-03-01/sw-suwonpark-03-01-01.jsp)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=gwanggyosan&r=gwanggyo-bandi-sanggwang
@@ -1027,7 +1027,7 @@
 - 경유·정상 지점 / High point: 형제봉 (Hyeongjebong)
 - 대중교통(출발) / Start transit: 신분당선 광교역 1번 출구 / 수원역 (Shinbundang Line Gwanggyo Station Exit 1 / Suwon Station)
 - 주차장 / Parking: 광교 공영주차장 (360면 · 10분당 100원 · 하루 최대 4,000원 · 24시간)
-- 설명: 광교공원에서 형제봉까지 다녀옵니다. 시루봉은 지나지 않습니다.
+- 설명: 광교공원에서 형제봉까지 다녀와요. 시루봉은 지나지 않아요.
 - Summary: Walk from Gwanggyo Park to Hyeongjebong and return the same way. This route does not visit Sirubong.
 - 출처 / Source: 산림청 공식 GPX · 안내 수원시청 (https://www.suwon.go.kr/sw-www/sw-suwonpark/sw-suwonpark-03/sw-suwonpark-03-01/sw-suwonpark-03-01-01.jsp)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=gwanggyosan&r=gwanggyo-bandi-hyeongje
@@ -1040,7 +1040,7 @@
 - 대중교통(출발) / Start transit: 신분당선 청계산입구역 2번 출구 (Shinbundang Line Cheonggyesan Station Exit 2)
 - 대중교통(도착) / Return transit: 신분당선 광교역 1번 출구 / 수원역 (Shinbundang Line Gwanggyo Station Exit 1 / Suwon Station)
 - 주차장 / Parking: 청계산근린광장 공영주차장 (95면 · 5분당 100원 · 하루 최대 6,000원 · 유료 09:00~18:00) / 만차 시 청계산 청룡공영주차장 (41면 · 5분당 100원 · 하루 최대 3,000원)
-- 설명: 청계산·바라산·백운산·광교산을 잇는 BAC 공식 인증지 10곳 구간입니다. 역방향(광청종주)으로도 많이 걷습니다.
+- 설명: 청계산·바라산·백운산·광교산을 잇는 BAC 공식 인증지 10곳 구간이에요. 역방향(광청종주)으로도 많이 걸어요.
 - Summary: BAC traverse linking Cheonggyesan, Barasan, Baegunsan, and Gwanggyosan.
 - 출처 / Source: 산림청 공식 GPX · 안내 블랙야크 알파인 클럽 (BAC) (https://bac.blackyak.com/BAC/ChallengeProgram/1030)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=gwanggyosan&r=gwanggyo-cheonggwang
@@ -1063,7 +1063,7 @@
 - 경유·정상 지점 / High point: 남한산 정상 (Namhansan Summit)
 - 대중교통(출발) / Start transit: 8호선 산성역 2번 출구 → 9번 버스 (남한산성 로터리 하차) (Line 8 Sanseong Station Exit 2 → Bus 9 (Namhansanseong Rotary))
 - 주차장 / Parking: 남한산성 로터리주차장 (평일 3,000원 · 공휴일 5,000원 · 유료 09:00~20:00) / 만차 시 남한산성 중앙주차장 (평일 3,000원 · 공휴일 5,000원 · 유료 09:00~20:00)
-- 설명: 동장대터를 지나 성곽 능선을 따라 완만하게 걷습니다. 경사가 부드러워 초보자도 가볍게 오를 수 있습니다.
+- 설명: 동장대터를 지나 성곽 능선을 따라 완만하게 걸어요. 경사가 부드러워 초보자도 가볍게 오를 수 있어요.
 - Summary: Walk along the fortress wall from North Gate via Dongjangdae Site and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=namhansan&r=namhan-bukmun-round
@@ -1075,7 +1075,7 @@
 - 경유·정상 지점 / High point: 남한산 정상 (Namhansan Summit)
 - 대중교통(출발) / Start transit: 8호선 산성역 2번 출구 → 9·9-1·52번 버스 (Line 8 Sanseong Station Exit 2 → Bus 9·9-1·52)
 - 주차장 / Parking: 남한산성 남문주차장 (평일 3,000원 · 공휴일 5,000원 · 유료 09:00~20:00) / 만차 시 남한산성 로터리주차장 (평일 3,000원 · 공휴일 5,000원 · 유료 09:00~20:00)
-- 설명: 남문(지화문)에서 성곽과 숲길을 여유롭게 따라 정상에 닿습니다. 성곽 너머 조망이 군데군데 열립니다.
+- 설명: 남문(지화문)에서 성곽과 숲길을 여유롭게 따라 정상에 닿아요. 성곽 너머 조망이 군데군데 열려요.
 - Summary: Walk the fortress wall and forest trail from South Gate (Jihwamun) and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=namhansan&r=namhan-namun-round
@@ -1088,7 +1088,7 @@
 - 대중교통(출발) / Start transit: 8호선 산성역 2번 출구 → 9·9-1·52번 버스 (Line 8 Sanseong Station Exit 2 → Bus 9·9-1·52)
 - 대중교통(도착) / Return transit: 8호선 산성역 2번 출구 → 9번 버스 (남한산성 로터리 하차) (Line 8 Sanseong Station Exit 2 → Bus 9 (Namhansanseong Rotary))
 - 주차장 / Parking: 남한산성 남문주차장 (평일 3,000원 · 공휴일 5,000원 · 유료 09:00~20:00) / 만차 시 남한산성 로터리주차장 (평일 3,000원 · 공휴일 5,000원 · 유료 09:00~20:00)
-- 설명: 남문으로 올라 정상을 밟고 북문으로 내려오는 성곽길입니다. 두 문은 산성 로터리로 바로 이어집니다.
+- 설명: 남문으로 올라 정상을 밟고 북문으로 내려오는 성곽길이에요. 두 문은 산성 로터리로 바로 이어져요.
 - Summary: Climb via South Gate along the fortress wall and return via North Gate to the central rotary.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=namhansan&r=namhan-namun-bukmun
@@ -1111,7 +1111,7 @@
 - 경유·정상 지점 / High point: 태을봉 (Taeeulbong)
 - 대중교통(출발) / Start transit: 4호선 수리산역 3번 출구 (Line 4 Surisan Station Exit 3)
 - 주차장 / Parking: 철쭉공원 공영주차장 (260면 · 30분 600원 · 1일권 6,000원 · 24시간)
-- 설명: 임도오거리와 슬기봉을 지나 칼바위 능선을 타고 태을봉에 오릅니다.
+- 설명: 임도오거리와 슬기봉을 지나 칼바위 능선을 타고 태을봉에 올라요.
 - Summary: Climb from Surisan Station via Forest Road 5-Way Junction, Seulgibong, and Kalbawi Ridge to Taeeulbong, returning the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=surisan&r=suri-station-round
@@ -1123,7 +1123,7 @@
 - 경유·정상 지점 / High point: 태을봉 (Taeeulbong)
 - 대중교통(출발) / Start transit: 1호선 안양역 1번 출구 (Line 1 Anyang Station Exit 1)
 - 주차장 / Parking: 병목안시민공원 주차장 (170면 · 1일권 6,000원 · 운영 09:00~19:00)
-- 설명: 관모봉·태을봉·슬기봉·수암봉까지 수리산 4대 봉우리를 한 바퀴 모두 잇는 능선길입니다.
+- 설명: 관모봉·태을봉·슬기봉·수암봉까지 수리산 4대 봉우리를 한 바퀴 모두 잇는 능선길이에요.
 - Summary: Loop over Gwanmobong, Taeeulbong, Seulgibong, and Suambong starting and finishing at Byeongmokan Park.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=surisan&r=suri-byeongmokan-loop
@@ -1136,7 +1136,7 @@
 - 대중교통(출발) / Start transit: 1호선 명학역 2번 출구 (Line 1 Myeonghak Station Exit 2)
 - 대중교통(도착) / Return transit: 4호선 수리산역 3번 출구 (Line 4 Surisan Station Exit 3)
 - 주차장 / Parking: 명학역 노상공영주차장 (87면 · 30분 400원 · 1일권 7,000원 · 토·일요일 무료)
-- 설명: 성결대 뒷산과 관모봉을 지나 태을봉에 오른 뒤 수리산역 방면의 완만한 숲길로 내려옵니다.
+- 설명: 성결대 뒷산과 관모봉을 지나 태을봉에 오른 뒤 수리산역 방면의 완만한 숲길로 내려와요.
 - Summary: Cross Gwanmobong and Taeeulbong from Myeonghak and descend toward Surisan Station.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=surisan&r=suri-myeonghak-suri
@@ -1159,7 +1159,7 @@
 - 경유·정상 지점 / High point: 축령산 정상 (Chungnyeongsan Summit)
 - 대중교통(출발) / Start transit: 축령산자연휴양림 버스종점 (Chungnyeongsan Recreation Forest Bus Terminus)
 - 주차장 / Parking: 축령산자연휴양림 주차장
-- 설명: 자연휴양림에서 전나무숲길을 지나 축령산 정상에 오른 뒤 같은 길로 돌아옵니다.
+- 설명: 자연휴양림에서 전나무숲길을 지나 축령산 정상에 오른 뒤 같은 길로 돌아와요.
 - Summary: Follow the fir forest trail from Chungnyeongsan Natural Recreation Forest to the summit and back.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=chungnyeongsan&r=cr-hyuyang-round
@@ -1171,7 +1171,7 @@
 - 경유·정상 지점 / High point: 축령산 정상 (Chungnyeongsan Summit)
 - 대중교통(출발) / Start transit: 축령산자연휴양림 버스종점 (Chungnyeongsan Recreation Forest Bus Terminus)
 - 주차장 / Parking: 축령산자연휴양림 주차장
-- 설명: 수리바위 능선으로 올라 정상에 선 뒤 전나무숲길로 돌아오는 순환 코스입니다.
+- 설명: 수리바위 능선으로 올라 정상에 선 뒤 전나무숲길로 돌아오는 순환 코스예요.
 - Summary: Climb via Suribawi Ridge to the summit and return through the fir forest trail.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=chungnyeongsan&r=cr-hyuyang-loop
@@ -1195,7 +1195,7 @@
 - 경유·정상 지점 / High point: 비로봉 (Birobong)
 - 대중교통(출발) / Start transit: 단양역(KTX-이음) / 단양시외버스터미널 → 새밭행 농어촌버스 (Danyang Station(KTX-Ieum) / Danyang Bus Terminal → Bus to Saebat)
 - 주차장 / Parking: 새밭 공영주차장
-- 설명: 계곡 숲길을 지나 능선에 올라서면 소백산 특유의 광활한 초원과 겨울 상고대가 펼쳐집니다. 능선 바람이 강합니다.
+- 설명: 계곡 숲길을 지나 능선에 올라서면 소백산 특유의 광활한 초원과 겨울 상고대가 펼쳐져요. 능선 바람이 강해요.
 - Summary: Climb from Eouigok through the forest valley to the grassy Birobong ridge and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.data.go.kr/data/15165516/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=sobaeksan&r=sobaek-eouigok-round
@@ -1207,7 +1207,7 @@
 - 경유·정상 지점 / High point: 비로봉 (Birobong)
 - 대중교통(출발) / Start transit: 풍기역(KTX-이음) → 27번 시내버스(삼가리 종점) (Punggi Station(KTX-Ieum) → Bus 27(Samgari Terminus))
 - 주차장 / Parking: 삼가 주차장
-- 설명: 비로사와 달밭골 숲길을 지나 양반바위 능선으로 올라서면 탁 트인 남쪽 조망과 함께 비로봉에 닿습니다.
+- 설명: 비로사와 달밭골 숲길을 지나 양반바위 능선으로 올라서면 탁 트인 남쪽 조망과 함께 비로봉에 닿아요.
 - Summary: Climb from Samga past Birosa and Yangbanbawi Ridge to Birobong and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=121600&vcursId=121600V006)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=sobaeksan&r=sobaek-samga-round
@@ -1220,7 +1220,7 @@
 - 대중교통(출발) / Start transit: 단양역(KTX-이음) / 단양시외버스터미널 → 새밭행 농어촌버스 (Danyang Station(KTX-Ieum) / Danyang Bus Terminal → Bus to Saebat)
 - 대중교통(도착) / Return transit: 풍기역(KTX-이음) → 27번 시내버스(삼가리 종점) (Punggi Station(KTX-Ieum) → Bus 27(Samgari Terminus))
 - 주차장 / Parking: 새밭 공영주차장
-- 설명: 단양에서 올라 백두대간 주능선 비로봉을 넘어 영주 방면으로 도 경계를 건너는 능선길입니다.
+- 설명: 단양에서 올라 백두대간 주능선 비로봉을 넘어 영주 방면으로 도 경계를 건너는 능선길이에요.
 - Summary: Cross Birobong from Eouigok (Danyang) to Samga (Yeongju).
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.data.go.kr/data/15165516/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=sobaeksan&r=sobaek-eouigok-samga
@@ -1232,7 +1232,7 @@
 - 경유·정상 지점 / High point: 비로봉 (Birobong)
 - 대중교통(출발) / Start transit: 단양역(KTX-이음) → 천동·다리안행 버스 (Danyang Station(KTX-Ieum) → Bus to Cheondong·Darian)
 - 주차장 / Parking: 다리안관광지 주차장 (하루 3,000원)
-- 설명: 소백산 주요 길 중 경사가 가장 완만해 꾸준히 걷기 좋습니다. 천동계곡을 거쳐 주목 군락지 능선으로 이어집니다.
+- 설명: 소백산 주요 길 중 경사가 가장 완만해 꾸준히 걷기 좋아요. 천동계곡을 거쳐 주목 군락지 능선으로 이어져요.
 - Summary: Climb through Cheondong Valley to the yew grove and Birobong, returning the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.data.go.kr/data/15165516/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=sobaeksan&r=sobaek-cheondong-round
@@ -1256,7 +1256,7 @@
 - 경유·정상 지점 / High point: 비로봉 (Birobong)
 - 대중교통(출발) / Start transit: 대구 급행1번 버스 (수태골 정류장 하차) (Express Bus 1 (Sutaegol Bus Stop))
 - 주차장 / Parking: 수태골 주차장
-- 설명: 계곡과 바위 능선을 따라 비로봉에 오릅니다. 중반 이후 경사가 꾸준히 이어져 스틱이 유용합니다.
+- 설명: 계곡과 바위 능선을 따라 비로봉에 올라요. 중반 이후 경사가 꾸준히 이어져 스틱이 유용해요.
 - Summary: Climb from Sutaegol through the valley and rocky ridge to Birobong, returning the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=122400&vcursId=122400V001)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=palgongsan&r=palgong-sutae-round
@@ -1269,7 +1269,7 @@
 - 대중교통(출발) / Start transit: 대구 급행1번 버스 (수태골 정류장 하차) (Express Bus 1 (Sutaegol Bus Stop))
 - 대중교통(도착) / Return transit: 대구 급행1번 · 팔공1번 버스 (동화사시설집단지구) (Express Bus 1 · Palgong Bus 1 (Donghwasa Area))
 - 주차장 / Parking: 수태골 주차장
-- 설명: 수태골에서 비로봉과 동봉(석조약사여래입상)을 거쳐 염불암을 지나 동화지구로 내려옵니다.
+- 설명: 수태골에서 비로봉과 동봉(석조약사여래입상)을 거쳐 염불암을 지나 동화지구로 내려와요.
 - Summary: Climb from Sutaegol over Birobong and Dongbong, then descend past Yeombulam to Donghwa Area.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=122400&vcursId=122400V001)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=palgongsan&r=palgong-sutae-donghwa
@@ -1281,7 +1281,7 @@
 - 경유·정상 지점 / High point: 비로봉 (Birobong)
 - 대중교통(출발) / Start transit: 영천 신녕면 · 치산관광지 시내버스 (Yeongcheon Sinnyeongmyeon · Chisan Valley Local Bus)
 - 주차장 / Parking: 치산관광지 주차장 (281면 · 무료 · 24시간)
-- 설명: 북사면 원시 숲과 팔공산 최대 규모의 공산폭포를 품고 있습니다. 여름철 시원하고 한적합니다.
+- 설명: 북사면 원시 숲과 팔공산 최대 규모의 공산폭포를 품고 있어요. 여름철 시원하고 한적해요.
 - Summary: Climb the north-slope forest from Chisan past Gongsan Falls and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=122400&vcursId=122400V003)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=palgongsan&r=palgong-chisan-round
@@ -1305,7 +1305,7 @@
 - 경유·정상 지점 / High point: 고당봉 (Godangbong)
 - 대중교통(출발) / Start transit: 부산 1호선 범어사역 5·7번 출구 → 90번 순환버스 10분 (Busan Line 1 Beomeosa Station Exit 5·7 → Bus 90 10 min)
 - 주차장 / Parking: 범어사 주차장 / 만차 시 범어사상마 공영주차장 (114면 · 무료 · 24시간)
-- 설명: 북문까지 완만한 숲길을 오른 뒤 고당봉에 닿습니다. 북문 이후 낙동강과 부산 시가지 조망이 탁 트입니다.
+- 설명: 북문까지 완만한 숲길을 오른 뒤 고당봉에 닿아요. 북문 이후 낙동강과 부산 시가지 조망이 탁 트여요.
 - Summary: Climb from Beomeosa past North Gate to Godangbong and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.data.go.kr/data/15165516/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=geumjeongsan&r=geumjeong-beomeo-round
@@ -1318,7 +1318,7 @@
 - 대중교통(출발) / Start transit: 부산 2호선 호포역 2번 출구 (Busan Line 2 Hopo Station Exit 2)
 - 대중교통(도착) / Return transit: 부산 1호선 범어사역 5·7번 출구 → 90번 순환버스 10분 (Busan Line 1 Beomeosa Station Exit 5·7 → Bus 90 10 min)
 - 주차장 / Parking: 호포역 환승주차장 (309면 · 10분당 300원 · 하루 최대 8,000원)
-- 설명: 낙동강을 굽어보며 긴 능선을 올라 고당봉을 넘고, 범어사 방면으로 가볍게 내려옵니다.
+- 설명: 낙동강을 굽어보며 긴 능선을 올라 고당봉을 넘고, 범어사 방면으로 가볍게 내려와요.
 - Summary: Climb the ridge from Hopo overlooking the Nakdong River and descend toward Beomeosa.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=geumjeongsan&r=geumjeong-hopo-beomeo
@@ -1331,7 +1331,7 @@
 - 대중교통(출발) / Start transit: 부산 1호선 범어사역 5·7번 출구 → 90번 순환버스 10분 (Busan Line 1 Beomeosa Station Exit 5·7 → Bus 90 10 min)
 - 대중교통(도착) / Return transit: 부산 1호선 온천장역 1번 출구 (또는 203번 산성버스) (Busan Line 1 Oncheonjang Station Exit 1 (or Bus 203))
 - 주차장 / Parking: 범어사 주차장 / 만차 시 범어사상마 공영주차장 (114면 · 무료 · 24시간)
-- 설명: 고당봉·원효봉·의상봉·동문으로 이어지는 국내 최장 산성 주능선을 따라 걸은 뒤 온천장으로 하산합니다.
+- 설명: 고당봉·원효봉·의상봉·동문으로 이어지는 금정산성 주능선을 따라 걸은 뒤 온천장으로 내려와요.
 - Summary: Follow Geumjeongsanseong fortress wall from Beomeosa over Godangbong and East Gate to Oncheonjang.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=geumjeongsan&r=geumjeong-beomeo-dongmun
@@ -1354,7 +1354,7 @@
 - 경유·정상 지점 / High point: 장산 정상 (Jangsan Summit)
 - 대중교통(출발) / Start transit: 부산 2호선 장산역 → 대천공원 방면 마을버스 (도보 30분) (Busan Line 2 Jangsan Station → Daecheon Park toward Shuttle Bus (about a 30-minute walk))
 - 주차장 / Parking: 대천공원 공영주차장 (78면 · 10분당 200원 · 하루 최대 4,700원 · 24시간)
-- 설명: 대천공원과 폭포사 계곡을 따라 올라 정상에서 해운대·광안대교·동해 바다를 한눈에 내려다봅니다.
+- 설명: 대천공원과 폭포사 계곡을 따라 올라 정상에서 해운대·광안대교·동해 바다를 한눈에 내려다봐요.
 - Summary: Climb from Daecheon Park past Pokposa to the summit and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=jangsan&r=jangsan-daecheon-round
@@ -1366,7 +1366,7 @@
 - 경유·정상 지점 / High point: 장산 정상 (Jangsan Summit)
 - 대중교통(출발) / Start transit: 부산 2호선 장산역 → 대천공원 방면 마을버스 (도보 30분) (Busan Line 2 Jangsan Station → Daecheon Park toward Shuttle Bus (about a 30-minute walk))
 - 주차장 / Parking: 대천공원 공영주차장 (78면 · 10분당 200원 · 하루 최대 4,700원 · 24시간)
-- 설명: 광안대교와 센텀시티가 발아래 펼쳐지는 옥녀봉 능선으로 올라 정상을 밟고 계곡으로 돌아옵니다.
+- 설명: 광안대교와 센텀시티가 발아래 펼쳐지는 옥녀봉 능선으로 올라 정상을 밟고 계곡으로 돌아와요.
 - Summary: Climb Oknyeobong Ridge from Daecheon Park and return via Daecheon Valley.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=jangsan&r=jangsan-oknyeo-loop
@@ -1390,7 +1390,7 @@
 - 경유·정상 지점 / High point: 계방산 (Gyebangsan)
 - 대중교통(출발) / Start transit: 진부(오대산)역 / 장평버스터미널 (Jinbu (Odaesan) Station / Jangpyeong Bus Terminal)
 - 주차장 / Parking: 운두령쉼터 주차장
-- 설명: 운두령 쉼터에서 전망대와 능선을 거쳐 계방산 정상에 오른 뒤 같은 길로 돌아옵니다.
+- 설명: 운두령 쉼터에서 전망대와 능선을 거쳐 계방산 정상에 오른 뒤 같은 길로 돌아와요.
 - Summary: Start at Unduryeong and follow the ridge to the summit, returning the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120900&vcursId=120900V007)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=gyebangsan&r=gyebang-unduryeong-rt
@@ -1403,7 +1403,7 @@
 - 대중교통(출발) / Start transit: 진부(오대산)역 / 장평버스터미널 (Jinbu (Odaesan) Station / Jangpyeong Bus Terminal)
 - 대중교통(도착) / Return transit: 장평버스터미널 / 진부(오대산)역 (Jangpyeong Bus Terminal / Jinbu (Odaesan) Station)
 - 주차장 / Parking: 운두령쉼터 주차장
-- 설명: 운두령에서 편하게 올라 정상 조망을 즐긴 뒤 주목군락지와 노동계곡으로 내려오는 계방산 대표 코스입니다.
+- 설명: 운두령에서 편하게 올라 정상 조망을 즐긴 뒤 주목군락지와 노동계곡으로 내려오는 계방산 대표 코스예요.
 - Summary: Climb from Unduryeong to the summit and descend past the yew grove into Nodong Valley.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120900&vcursId=120900V007)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=gyebangsan&r=gyebang-unduryeong-nodong
@@ -1415,7 +1415,7 @@
 - 경유·정상 지점 / High point: 계방산 (Gyebangsan)
 - 대중교통(출발) / Start transit: 장평버스터미널 / 진부(오대산)역 (Jangpyeong Bus Terminal / Jinbu (Odaesan) Station)
 - 주차장 / Parking: 계방산 공영주차장 (26면 · 무료 · 24시간)
-- 설명: 노동계곡에서 주목군락지를 거쳐 계방산 정상에 오른 뒤 같은 길로 돌아옵니다. 오르막 고도차가 800m 이상입니다.
+- 설명: 노동계곡에서 주목군락지를 거쳐 계방산 정상에 오른 뒤 같은 길로 돌아와요. 오르막 고도차가 800m 이상이에요.
 - Summary: Climb from Nodong Valley through the forest and yew grove to the summit, returning the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120900&vcursId=120900V007)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=gyebangsan&r=gyebang-nodong-rt
@@ -1439,7 +1439,7 @@
 - 경유·정상 지점 / High point: 비로봉 (Birobong)
 - 대중교통(출발) / Start transit: KTX 진부(오대산)역 (KTX Jinbu (Odaesan) Station)
 - 주차장 / Parking: 상원사 주차장
-- 설명: 상원사에서 중대 사자암과 적멸보궁을 거쳐 오대산 주봉 비로봉에 오른 뒤 같은 길로 돌아옵니다.
+- 설명: 상원사에서 중대 사자암과 적멸보궁을 거쳐 오대산 주봉 비로봉에 오른 뒤 같은 길로 돌아와요.
 - Summary: Climb from Sangwonsa past Jungdae Sajaam and Jeongmyeolbogung to Birobong and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120900&vcursId=120900V005)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=odaesan&r=odae-sangwonsa-rt
@@ -1451,7 +1451,7 @@
 - 경유·정상 지점 / High point: 비로봉 (Birobong)
 - 대중교통(출발) / Start transit: KTX 진부(오대산)역 (KTX Jinbu (Odaesan) Station)
 - 주차장 / Parking: 상원사 주차장
-- 설명: 비로봉 정상에 오른 뒤 부드러운 능선을 따라 상왕봉과 두로령, 북대미륵암을 거쳐 상원사로 돌아오는 대표 순환 코스입니다.
+- 설명: 비로봉 정상에 오른 뒤 부드러운 능선을 따라 상왕봉과 두로령, 북대미륵암을 거쳐 상원사로 돌아오는 대표 순환 코스예요.
 - Summary: Loop from Sangwonsa over Birobong and Sangwangbong, returning via Duroryeong and Bukdae Mireugam.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120900&vcursId=120900V003)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=odaesan&r=odae-sangwangbong-loop
@@ -1475,7 +1475,7 @@
 - 경유·정상 지점 / High point: 노인봉 (Noinbong)
 - 대중교통(출발) / Start transit: 강릉역 / 진부(오대산)역 (Gangneung Station / Jinbu (Odaesan) Station)
 - 주차장 / Parking: 진고개 주차장
-- 설명: 진고개에서 출발해 능선을 따라 노인봉에 오른 뒤 같은 길로 돌아옵니다.
+- 설명: 진고개에서 출발해 능선을 따라 노인봉에 오른 뒤 같은 길로 돌아와요.
 - Summary: Start at Jingogae and follow the ridge to Noinbong, returning the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120900&vcursId=120900V004)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=odaesan-noinbong&r=noinbong-jingogae-rt
@@ -1488,7 +1488,7 @@
 - 대중교통(출발) / Start transit: 강릉역 / 진부(오대산)역 (Gangneung Station / Jinbu (Odaesan) Station)
 - 대중교통(도착) / Return transit: 강릉역 (KTX) (Gangneung Station (KTX))
 - 주차장 / Parking: 진고개 주차장
-- 설명: 진고개에서 노인봉을 오른 뒤 기암괴석과 폭포가 이어지는 소금강 계곡으로 하산하는 오대산 대표 코스입니다.
+- 설명: 진고개에서 노인봉을 오른 뒤 기암괴석과 폭포가 이어지는 소금강 계곡으로 내려오는 코스예요.
 - Summary: Cross Noinbong from Jingogae and descend through Sogeumgang gorge.
 - 출처 / Source: 산림청 GPX + 오픈스트리트맵 · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120900&vcursId=120900V004)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=odaesan-noinbong&r=noinbong-sogeumgang-traverse
@@ -1512,7 +1512,7 @@
 - 경유·정상 지점 / High point: 비로봉 (Birobong)
 - 대중교통(출발) / Start transit: 원주역(KTX) / 원주터미널 → 82번 시내버스 (황골 종점) (Wonju Station(KTX) / Wonju Terminal → Bus 82 (Hwanggol Terminus))
 - 주차장 / Parking: 황골 주차장
-- 설명: 입석사까지 포장 임도를 지난 뒤 쥐너미재부터 가파른 오르막이 이어집니다. 정상 미륵불상 돌탑이 상징적입니다.
+- 설명: 입석사까지 포장 임도를 지난 뒤 쥐너미재부터 가파른 오르막이 이어져요. 정상 미륵불상 돌탑이 상징적이에요.
 - Summary: Follow the paved road from Hwanggol to Ipseoksa, then climb steeply via Jwineomijae to Birobong and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=121300&vcursId=121300V008)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=chiaksan&r=chiak-hwanggol-round
@@ -1523,7 +1523,7 @@
 - 출발 → 도착 / Start → Finish: 부곡탐방지원센터 → 부곡탐방지원센터 (Bugok Ranger Station → Bugok Ranger Station)
 - 경유·정상 지점 / High point: 비로봉 (Birobong)
 - 대중교통(출발) / Start transit: 횡성역(KTX) / 횡성터미널 → 부곡리 방면 버스 (Hoengseong Station(KTX) / Hoengseong Terminal → Bugokri toward Bus)
-- 설명: 횡성 방면 큰무레골과 천사봉 전망대를 지나 오릅니다. 황골이나 구룡사에 비해 인파가 적고 한적합니다.
+- 설명: 횡성 방면 큰무레골과 천사봉 전망대를 지나 올라요. 황골이나 구룡사에 비해 인파가 적고 한적해요.
 - Summary: Climb Keunmuregol Valley from Bugok past the Cheonsabong viewpoint to Birobong and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=121300&vcursId=121300V011)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=chiaksan&r=chiak-bugok-round
@@ -1536,7 +1536,7 @@
 - 대중교통(출발) / Start transit: 원주역(KTX) / 원주터미널 → 82번 시내버스 (황골 종점) (Wonju Station(KTX) / Wonju Terminal → Bus 82 (Hwanggol Terminus))
 - 대중교통(도착) / Return transit: 횡성역(KTX) / 횡성터미널 → 부곡리 방면 버스 (Hoengseong Station(KTX) / Hoengseong Terminal → Bugokri toward Bus)
 - 주차장 / Parking: 황골 주차장
-- 설명: 황골에서 가파르게 비로봉에 오른 뒤, 상대적으로 완만한 부곡 계곡길로 하산하며 원주에서 횡성으로 넘어갑니다.
+- 설명: 황골에서 가파르게 비로봉에 오른 뒤, 상대적으로 완만한 부곡 계곡길로 내려오며 원주에서 횡성으로 넘어가요.
 - Summary: Climb from Hwanggol to Birobong and descend through the valley to Bugok.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=121300&vcursId=121300V011)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=chiaksan&r=chiak-hwanggol-bugok
@@ -1560,7 +1560,7 @@
 - 경유·정상 지점 / High point: 관음봉 (Gwaneumbong)
 - 대중교통(출발) / Start transit: 대전 1호선 현충원역 3번 출구 → 107번 시내버스 (동학사 종점) (Daejeon Line 1 Hyeonchungwon Station Exit 3 → Bus 107 (Donghaksa Terminus))
 - 주차장 / Parking: 동학사 주차장
-- 설명: 동학사와 남매탑·삼불봉을 거쳐 관음봉에 닿습니다. 자연성릉과 천황봉 능선 조망이 압권입니다.
+- 설명: 동학사와 남매탑·삼불봉을 거쳐 관음봉에 닿아요. 자연성릉과 천황봉 능선 조망이 트여요.
 - Summary: Climb from Donghaksa past Nammaetap and Sambulbong to Gwaneumbong and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120200)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=gyeryongsan&r=gyeryong-donghaksa-round
@@ -1572,7 +1572,7 @@
 - 경유·정상 지점 / High point: 관음봉 (Gwaneumbong)
 - 대중교통(출발) / Start transit: 공주종합버스터미널 → 320·360번 버스 (갑사 종점) (Gongju Bus Terminal → Bus 320·360 (Gapsa Terminus))
 - 주차장 / Parking: 갑사 제1주차장
-- 설명: 가을 단풍으로 유명한 갑사 계곡에서 금잔디고개와 삼불봉 자연성릉을 따라 관음봉까지 걷습니다.
+- 설명: 가을 단풍으로 유명한 갑사 계곡에서 금잔디고개와 삼불봉 자연성릉을 따라 관음봉까지 걸어요.
 - Summary: Climb Gapsa Valley via Geumjandi Pass and Sambulbong to Gwaneumbong and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120200)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=gyeryongsan&r=gyeryong-gapsa-round
@@ -1585,7 +1585,7 @@
 - 대중교통(출발) / Start transit: 대전 1호선 현충원역 3번 출구 → 107번 시내버스 (동학사 종점) (Daejeon Line 1 Hyeonchungwon Station Exit 3 → Bus 107 (Donghaksa Terminus))
 - 대중교통(도착) / Return transit: 공주종합버스터미널 → 320·360번 버스 (갑사 종점) (Gongju Bus Terminal → Bus 320·360 (Gapsa Terminus))
 - 주차장 / Parking: 동학사 주차장
-- 설명: 동학사로 올라 남매탑·삼불봉·자연성릉·관음봉을 모두 거친 뒤 갑사 계곡으로 내려오는 흐름입니다.
+- 설명: 동학사로 올라 남매탑·삼불봉·자연성릉·관음봉을 모두 거친 뒤 갑사 계곡으로 내려오는 흐름이에요.
 - Summary: Hike from Donghaksa to Gapsa via Nammaetap, Sambulbong, and Gwaneumbong.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120200)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=gyeryongsan&r=gyeryong-donghaksa-gapsa
@@ -1609,7 +1609,7 @@
 - 경유·정상 지점 / High point: 천왕봉 (Cheonwangbong)
 - 대중교통(출발) / Start transit: 상주 화북 장각동 방면 정류장 (Janggakdong Bus Stop (Hwabuk, Sangju))
 - 주차장 / Parking: 장각동 천왕봉 주차장
-- 설명: 장각동 주차장에서 속리산 천왕봉까지 가장 짧게 오르내리는 코스입니다.
+- 설명: 장각동 주차장에서 속리산 천왕봉까지 가장 짧게 오르내리는 코스예요.
 - Summary: The shortest route to Cheonwangbong, starting and ending at Janggakdong Parking Lot.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120500)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=songnisan&r=sr-janggak-round
@@ -1621,7 +1621,7 @@
 - 경유·정상 지점 / High point: 천왕봉 (Cheonwangbong)
 - 대중교통(출발) / Start transit: 속리산 시외버스터미널 (Songnisan Intercity Bus Terminal)
 - 주차장 / Parking: 속리산 법주사 대형주차장
-- 설명: 법주사에서 문장대와 주능선을 지나 천왕봉에 오른 뒤 탈골암 방면으로 돌아오는 순환 코스입니다.
+- 설명: 법주사에서 문장대와 주능선을 지나 천왕봉에 오른 뒤 탈골암 방면으로 돌아오는 순환 코스예요.
 - Summary: Loop from Beopjusa past Munjangdae and along the main ridge to Cheonwangbong, returning via Talgoram.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120500)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=songnisan&r=sr-beopjusa-loop
@@ -1644,7 +1644,7 @@
 - 경유·정상 지점 / High point: 신불산 정상 (Sinbulsan Summit)
 - 대중교통(출발) / Start transit: 울산 등억온천 복합웰컴센터 정류장 (Welcome Center Bus Stop (Deungeok, Ulsan))
 - 주차장 / Parking: 영남알프스 복합웰컴센터 주차장
-- 설명: 복합웰컴센터에서 홍류폭포 갈림길과 능선을 거쳐 신불산 정상에 오른 뒤 돌아옵니다.
+- 설명: 복합웰컴센터에서 홍류폭포 갈림길과 능선을 거쳐 신불산 정상에 오른 뒤 돌아와요.
 - Summary: Climb from Yeongnam Alps Welcome Center past Hongnyu Falls Junction to the summit and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=sinbulsan&r=sb-deungeok-round
@@ -1656,7 +1656,7 @@
 - 경유·정상 지점 / High point: 신불산 정상 (Sinbulsan Summit)
 - 대중교통(출발) / Start transit: 울산 등억온천 복합웰컴센터 정류장 (Welcome Center Bus Stop (Deungeok, Ulsan))
 - 주차장 / Parking: 영남알프스 복합웰컴센터 주차장
-- 설명: 간월재 억새평원을 지나 신불산 정상에 오른 뒤 홍류폭포 방면으로 돌아오는 순환 코스입니다.
+- 설명: 간월재 억새평원을 지나 신불산 정상에 오른 뒤 홍류폭포 방면으로 돌아오는 순환 코스예요.
 - Summary: Pass Ganwoljae silver-grass plateau to the summit and descend via Hongnyu Falls Junction back to the Welcome Center.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=sinbulsan&r=sb-ganwol-loop
@@ -1680,7 +1680,7 @@
 - 경유·정상 지점 / High point: 향적봉 (Hyangjeokbong)
 - 대중교통(출발) / Start transit: 무주덕유산리조트 곤돌라 승강장 (Muju Deogyusan Resort Gondola Station)
 - 주차장 / Parking: 무주덕유산리조트 곤돌라 주차장
-- 설명: 곤돌라로 설천봉(1,520m)에 오른 뒤 향적봉 정상까지 왕복합니다. 겨울철에는 정상부 바람이 강합니다.
+- 설명: 곤돌라로 설천봉(1,520m)에 오른 뒤 향적봉 정상까지 왕복해요. 겨울철에는 정상부 바람이 강해요.
 - Summary: After riding the gondola to Seolcheonbong (1,520m), walk the short ridge to Hyangjeokbong and back. Summit winds are strong in winter.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121000)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=deogyusan&r=dy-seolcheon-round
@@ -1692,7 +1692,7 @@
 - 경유·정상 지점 / High point: 향적봉 (Hyangjeokbong)
 - 대중교통(출발) / Start transit: 무주 안성면 통안 버스정류장 (Tongan Bus Stop (Anseong, Muju))
 - 주차장 / Parking: 안성탐방지원센터 주차장
-- 설명: 칠연계곡을 따라 동엽령에 오른 뒤 주능선으로 향적봉까지 갔다가 돌아옵니다.
+- 설명: 칠연계곡을 따라 동엽령에 오른 뒤 주능선으로 향적봉까지 갔다가 돌아와요.
 - Summary: Climb through Chilyeon Valley to Dongyeopryeong, follow the main ridge to Hyangjeokbong, and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121000)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=deogyusan&r=dy-anseong-round
@@ -1716,7 +1716,7 @@
 - 경유·정상 지점 / High point: 바래봉 (Baraebong)
 - 대중교통(출발) / Start transit: 남원역(KTX) / 남원시외버스터미널 → 운봉·용산리 농어촌버스 (Namwon Station(KTX) / Namwon Bus Terminal → Unbong·Yongsan-ri Local Bus)
 - 주차장 / Parking: 지리산허브밸리 주차장 / 바래봉 용산마을 주차장
-- 설명: 완만한 임도를 따라 바래봉 삼거리까지 오릅니다. 5월 철쭉이 절정이며, 허브밸리 주차장에서는 임도 0.9km를 더 걷습니다.
+- 설명: 완만한 임도를 따라 바래봉 삼거리까지 올라요. 5월 철쭉이 절정이며, 허브밸리 주차장에서는 임도 0.9km를 더 걸어요.
 - Summary: Climb the forest road from Yongsan-ri to Baraebong and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120100)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=jirisan-baraebong&r=barae-yongsan-round
@@ -1729,7 +1729,7 @@
 - 대중교통(출발) / Start transit: 남원역(KTX) / 남원시외버스터미널 → 운봉·용산리 농어촌버스 (Namwon Station(KTX) / Namwon Bus Terminal → Unbong·Yongsan-ri Local Bus)
 - 대중교통(도착) / Return transit: 남원시외버스터미널 / 인월 → 산내·내령리(팔랑) 방면 (Namwon Bus Terminal / Inwol → Sannae·Naeryeongri(Palrang) toward)
 - 주차장 / Parking: 지리산허브밸리 주차장 / 바래봉 용산마을 주차장
-- 설명: 정상을 넘어 철쭉 최대 군락지인 팔랑치(1,000m)를 가로지릅니다. 바래봉 왕복보다 능선 조망이 훨씬 길게 이어집니다.
+- 설명: 정상을 넘어 철쭉 최대 군락지인 팔랑치(1,000m)를 가로질러요. 바래봉 왕복보다 능선 조망이 훨씬 길게 이어져요.
 - Summary: Continue past Baraebong across Palangchi to Palang Village.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120100)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=jirisan-baraebong&r=barae-yongsan-palang
@@ -1753,7 +1753,7 @@
 - 경유·정상 지점 / High point: 반야봉 (Banyabong)
 - 대중교통(출발) / Start transit: 구례구역 / 구례터미널 → 성삼재 군내버스 (Guryegu Station / Gurye Terminal → Seongsamjae Local Bus)
 - 주차장 / Parking: 성삼재 주차장 (1시간 1,100원 · 이후 10분당 300원)
-- 설명: 해발 1,102m 성삼재에서 노고단고개와 임걸령을 따라 주능선을 걷습니다. 노루목~반야봉 마지막 1km가 가파릅니다.
+- 설명: 해발 1,102m 성삼재에서 노고단고개와 임걸령을 따라 주능선을 걸어요. 노루목~반야봉 마지막 1km가 가팔라요.
 - Summary: Start at Seongsamjae along Nogodan Pass and Imgeollyeong to Banyabong, returning the same way. The final 1km from Norumok is steep.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120100&vcursId=120100V008)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=jirisan-banyabong&r=banya-seongsamjae-round
@@ -1765,7 +1765,7 @@
 - 경유·정상 지점 / High point: 노고단고개(1,440m) (Nogodan Pass(1,440m))
 - 대중교통(출발) / Start transit: 구례구역 / 구례터미널 → 성삼재 군내버스 (Guryegu Station / Gurye Terminal → Seongsamjae Local Bus)
 - 주차장 / Parking: 성삼재 주차장 (1시간 1,100원 · 이후 10분당 300원)
-- 설명: 성삼재에서 노고단고개까지 걷습니다. 반야봉 정상은 지나지 않으며 노고단 정상은 별도 예약이 필요합니다.
+- 설명: 성삼재에서 노고단고개까지 걸어요. 반야봉 정상은 지나지 않으며 노고단 정상은 별도 예약이 필요해요.
 - Summary: Walk from Seongsamjae to Nogodan Pass and return the same way. This route does not visit Banyabong; Nogodan summit requires a separate reservation.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120100&vcursId=120100V016)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=jirisan-banyabong&r=jiri-nogodan
@@ -1789,7 +1789,7 @@
 - 경유·정상 지점 / High point: 서석대 (Seoseokdae)
 - 대중교통(출발) / Start transit: 광주 1187번 버스 원효사 종점 (Gwangju Bus 1187 Wonhyosa Terminus)
 - 주차장 / Parking: 원효사 공영주차장
-- 설명: 원효사 주차장에서 출발해 서석대 주상절리까지 오른 뒤 같은 길로 돌아옵니다.
+- 설명: 원효사 주차장에서 출발해 서석대 주상절리까지 오른 뒤 같은 길로 돌아와요.
 - Summary: Start at Wonhyosa Parking Lot, climb past Kkomakjae and Jungbong to Seoseokdae, and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=122100)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=mudeungsan&r=md-wonhyosa-round
@@ -1802,7 +1802,7 @@
 - 대중교통(출발) / Start transit: 광주 증심사 입구 버스정류장 (Jeungsimsa Entrance Bus Stop (Gwangju))
 - 대중교통(도착) / Return transit: 광주 1187번 버스 원효사 종점 (Gwangju Bus 1187 Wonhyosa Terminus)
 - 주차장 / Parking: 증심사지구 공원주차장
-- 설명: 증심사에서 중머리재와 장불재를 지나 서석대에 오른 뒤 원효사로 내려오는 편도 코스입니다.
+- 설명: 증심사에서 중머리재와 장불재를 지나 서석대에 오른 뒤 원효사로 내려오는 편도 코스예요.
 - Summary: Start at Jeungsimsa, cross Jungmeorijae and Jangbuljae to Seoseokdae, and descend to Wonhyosa.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=122100)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=mudeungsan&r=md-jeungsimsa-wonhyo
@@ -1826,7 +1826,7 @@
 - 경유·정상 지점 / High point: 천황봉 (Cheonhwangbong)
 - 대중교통(출발) / Start transit: 강진 성전 경포대 방면 정류장 (Gyeongpodae Bus Stop (Seongjeon, Gangjin))
 - 주차장 / Parking: 월출산 경포대 주차장
-- 설명: 경포대탐방지원센터에서 계곡과 능선을 따라 천황봉에 오른 뒤 같은 길로 돌아옵니다.
+- 설명: 경포대탐방지원센터에서 계곡과 능선을 따라 천황봉에 오른 뒤 같은 길로 돌아와요.
 - Summary: The shortest route to Cheonhwangbong, climbing the valley and ridge from Gyeongpodae Visitor Center and back.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121900)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=wolchulsan&r=wc-gyeongpo-round
@@ -1838,7 +1838,7 @@
 - 경유·정상 지점 / High point: 천황봉 (Cheonhwangbong)
 - 대중교통(출발) / Start transit: 영암 천황사 입구 정류장 (Cheonhwangsa Entrance Bus Stop (Yeongam))
 - 주차장 / Parking: 월출산 천황주차장
-- 설명: 천황사에서 구름다리를 건너 천황봉에 오른 뒤 바람폭포 방면으로 내려오는 순환 코스입니다.
+- 설명: 천황사에서 구름다리를 건너 천황봉에 오른 뒤 바람폭포 방면으로 내려오는 순환 코스예요.
 - Summary: Cross the suspension bridge from Cheonhwangsa to Cheonhwangbong, then descend past Baram Falls.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121900)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=wolchulsan&r=wc-cheonghwang-loop
@@ -1861,7 +1861,7 @@
 - 경유·정상 지점 / High point: 왕자봉 (Wangjabong)
 - 대중교통(출발) / Start transit: 강천산 입구 버스정류장 (Gangcheonsan Entrance Bus Stop)
 - 주차장 / Parking: 강천산 공영주차장
-- 설명: 병풍폭포 옆 능선으로 깃대봉을 지나 왕자봉에 오른 뒤 같은 길로 돌아옵니다.
+- 설명: 병풍폭포 옆 능선으로 깃대봉을 지나 왕자봉에 오른 뒤 같은 길로 돌아와요.
 - Summary: Climb past Byeongpung Falls and Gitdaebong to Wangjabong and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=gangcheonsan&r=gc-gitdae-round
@@ -1873,7 +1873,7 @@
 - 경유·정상 지점 / High point: 왕자봉 (Wangjabong)
 - 대중교통(출발) / Start transit: 강천산 입구 버스정류장 (Gangcheonsan Entrance Bus Stop)
 - 주차장 / Parking: 강천산 공영주차장
-- 설명: 강천사와 현수교를 지나 왕자봉에 오른 뒤 깃대봉 능선으로 내려오는 순환 코스입니다.
+- 설명: 강천사와 현수교를 지나 왕자봉에 오른 뒤 깃대봉 능선으로 내려오는 순환 코스예요.
 - Summary: Pass Gangcheonsa and the suspension bridge to Wangjabong, then return along Gitdaebong Ridge.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=gangcheonsan&r=gc-loop
@@ -1896,7 +1896,7 @@
 - 경유·정상 지점 / High point: 덕숭산 정상 (Deoksungsan Summit)
 - 대중교통(출발) / Start transit: 수덕사 시내버스 종점 (Sudeoksa Local Bus Terminus)
 - 주차장 / Parking: 수덕사 공영주차장
-- 설명: 수덕사와 정혜사를 지나 덕숭산 정상까지 올랐다가 같은 길로 돌아옵니다.
+- 설명: 수덕사와 정혜사를 지나 덕숭산 정상까지 올랐다가 같은 길로 돌아와요.
 - Summary: Walk past Sudeoksa and Jeonghyesa to the summit of Deoksungsan and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=deoksungsan&r=ds-sudeok-round
@@ -1908,7 +1908,7 @@
 - 경유·정상 지점 / High point: 덕숭산 정상 (Deoksungsan Summit)
 - 대중교통(출발) / Start transit: 수덕사 시내버스 종점 (Sudeoksa Local Bus Terminus)
 - 주차장 / Parking: 수덕사 공영주차장
-- 설명: 정혜사를 거쳐 정상에 오른 뒤 서쪽 능선을 타고 수덕사로 돌아오는 순환 코스입니다.
+- 설명: 정혜사를 거쳐 정상에 오른 뒤 서쪽 능선을 타고 수덕사로 돌아오는 순환 코스예요.
 - Summary: Climb via Jeonghyesa to the summit and descend along the west ridge back to Sudeoksa.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=deoksungsan&r=ds-sudeok-loop
@@ -1931,7 +1931,7 @@
 - 경유·정상 지점 / High point: 무학산 정상 (Muhaksan Summit)
 - 대중교통(출발) / Start transit: 창원 마산 서원곡 입구 정류장 (Seowongok Entrance Bus Stop (Masan, Changwon))
 - 주차장 / Parking: 서원곡 공영주차장
-- 설명: 서원곡에서 백운사를 거쳐 무학산 정상에 오른 뒤 같은 길로 돌아옵니다.
+- 설명: 서원곡에서 백운사를 거쳐 무학산 정상에 오른 뒤 같은 길로 돌아와요.
 - Summary: Climb from Seowongok past Baegunsa to the summit of Muhaksan and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=muhaksan&r=mh-seowon-round
@@ -1944,7 +1944,7 @@
 - 대중교통(출발) / Start transit: 중리역 (경전선) (Jungni Station (Gyeongjeon Line))
 - 대중교통(도착) / Return transit: 창원 마산 서원곡 입구 정류장 (Seowongok Entrance Bus Stop (Masan, Changwon))
 - 주차장 / Parking: 중리역 공영주차장
-- 설명: 중리역에서 시루봉 능선을 따라 정상에 오른 뒤 서원곡으로 내려오는 편도 코스입니다.
+- 설명: 중리역에서 시루봉 능선을 따라 정상에 오른 뒤 서원곡으로 내려오는 편도 코스예요.
 - Summary: Start at Jungni Station, follow Sirubong Ridge to the summit, and descend to Seowongok.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=muhaksan&r=mh-jungni-seowon
@@ -1967,7 +1967,7 @@
 - 경유·정상 지점 / High point: 민둥산 정상 (Mindungsan Summit)
 - 대중교통(출발) / Start transit: 민둥산역 (태백선) (Mindungsan Station (Taebaek Line))
 - 주차장 / Parking: 증산초등학교 인근 주차장
-- 설명: 민둥산역에서 증산초등학교로 이동해 정상 억새군락지까지 오른 뒤 돌아옵니다.
+- 설명: 민둥산역에서 증산초등학교로 이동해 정상 억새군락지까지 오른 뒤 돌아와요.
 - Summary: Walk from Mindungsan Station to Jeungsan Elementary School, climb to the silver-grass summit, and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=mindungsan&r=md2-jeungsan-round
@@ -1979,7 +1979,7 @@
 - 경유·정상 지점 / High point: 민둥산 정상 (Mindungsan Summit)
 - 대중교통(출발) / Start transit: 민둥산역 (태백선) (Mindungsan Station (Taebaek Line))
 - 주차장 / Parking: 증산초등학교 인근 주차장
-- 설명: 증산초등학교에서 민둥산 정상을 지나 발구덕마을 방면으로 내려오는 편도 코스입니다.
+- 설명: 증산초등학교에서 민둥산 정상을 지나 발구덕마을 방면으로 내려오는 편도 코스예요.
 - Summary: Climb from Jeungsan Elementary School over the summit and descend to Balgudeok Village.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=mindungsan&r=md2-jeungsan-balgudeok
