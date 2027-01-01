@@ -703,7 +703,7 @@
 ### 자재암 일주문 · 공주봉 · 의상대 왕복 (Jajaeam Entrance Gate to Uisangdae (Out and back))
 - 유형·난이도 / Type & Difficulty: 최단 코스 · 왕복 (Out and back) · 보통 (Moderate)
 - 거리·시간 / Distance & Time: 4.3km · 걷는 시간 약 2시간 10분 (휴식 포함 약 2시간 30분) / 2h 10m on foot (2h 30m with breaks) · 상승 +540m
-- 출발 → 도착 / Start → Finish: 자재암 일주문 → 자재암 일주문 (Jajaeam Iljumun → Jajaeam Iljumun)
+- 출발 → 도착 / Start → Finish: 자재암 일주문 → 자재암 일주문 (Jajaeam Iljumun Gate → Jajaeam Iljumun Gate)
 - 경유·정상 지점 / High point: 의상대 (Uisangdae)
 - 대중교통(출발) / Start transit: 1호선 소요산역 1번 출구 (Line 1 Soyosan Station Exit 1)
 - 주차장 / Parking: 소요산관광지 주차장 (336면)
@@ -793,6 +793,110 @@
 - Summary: Climb from Cheonmasan Park Office over Kkalttak Pass to the summit and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=cheonmasan&r=cheonma-gwanri-round
+
+---
+
+## 유명산 (Yumyeongsan)
+
+- 정상 / Peak: 정상 (Summit) · 862m
+- 지역 / Region: 경기 가평군·양평군 (Gyeonggi, Gapyeong · Yangpyeong)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 37.57528, 127.48657
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/yumyeongsan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=yumyeongsan
+
+### 유명산자연휴양림 · 유명산 왕복 (Yumyeongsan Recreation Forest · Yumyeongsan Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 보통 (Moderate)
+- 거리·시간 / Distance & Time: 4.8km · 걷는 시간 약 2시간 10분 (휴식 포함 약 2시간 35분) / 2h 10m on foot (2h 35m with breaks) · 상승 +570m
+- 출발 → 도착 / Start → Finish: 유명산자연휴양림 제2주차장 → 유명산자연휴양림 제2주차장 (Yumyeongsan Recreation Forest Parking Lot 2 → Yumyeongsan Recreation Forest Parking Lot 2)
+- 경유·정상 지점 / High point: 유명산 정상 (Yumyeongsan Summit)
+- 대중교통(출발) / Start transit: 유명산자연휴양림 입구 정류장 (Yumyeongsan Recreation Forest Entrance Bus Stop)
+- 주차장 / Parking: 유명산자연휴양림 제2주차장
+- 설명: 자연휴양림에서 출발해 숲길과 계곡을 따라 유명산 정상에 다녀오는 왕복 코스예요.
+- Summary: Follow the forest and valley trail from Yumyeongsan Recreation Forest to the summit and return the same way.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=yumyeongsan&r=ym-hyuyang-round
+
+---
+
+## 운악산 (Unaksan)
+
+- 정상 / Peak: 서봉 (Seobong) · 936m
+- 지역 / Region: 경기 가평군·포천시 (Gyeonggi, Gapyeong · Pocheon)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 37.87869, 127.3229
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/unaksan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=unaksan
+
+### 운악산휴게소 · 서봉 최단 왕복 (Unaksan Rest Area · Seobong Shortest Out and back)
+- 유형·난이도 / Type & Difficulty: 최단 코스 · 왕복 (Out and back) · 보통 (Moderate)
+- 거리·시간 / Distance & Time: 4.8km · 걷는 시간 약 2시간 20분 (휴식 포함 약 2시간 45분) / 2h 20m on foot (2h 45m with breaks) · 상승 +700m
+- 출발 → 도착 / Start → Finish: 운악산휴게소 입구 → 운악산휴게소 입구 (Unaksan Rest Area Entrance → Unaksan Rest Area Entrance)
+- 경유·정상 지점 / High point: 운악산 서봉 (Unaksan Seobong)
+- 대중교통(출발) / Start transit: 운악산휴게소 정류장 (Unaksan Rest Area Bus Stop)
+- 주차장 / Parking: 운악산휴게소 주차장
+- 설명: 포천 운악산휴게소에서 서봉까지 가장 빠르게 다녀오는 최단 코스예요.
+- Summary: The shortest route to Seobong from Unaksan Rest Area in Pocheon, returning the same way.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=unaksan&r=ua-unak-round
+
+### 현등사 입구 · 서봉 대표 왕복 (Hyeondeungsa Entrance · Seobong Classic Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 어려움 (Hard)
+- 거리·시간 / Distance & Time: 5.6km · 걷는 시간 약 2시간 45분 (휴식 포함 약 3시간 15분) / 2h 45m on foot (3h 15m with breaks) · 상승 +720m
+- 출발 → 도착 / Start → Finish: 현등사 입구 → 현등사 입구 (Hyeondeungsa Entrance → Hyeondeungsa Entrance)
+- 경유·정상 지점 / High point: 운악산 서봉 (Unaksan Seobong)
+- 대중교통(출발) / Start transit: 현등사 입구(하판리) 정류장 (Hyeondeungsa Entrance(Hapan-ri) Bus Stop)
+- 주차장 / Parking: 운악산 하판리 주차장
+- 설명: 가평 하판리 현등사 방면에서 기암 전망을 보며 서봉에 오르는 대표 코스예요.
+- Summary: Climb from the Hyeondeungsa side in Hapan-ri past scenic rock formations to Seobong and return the same way.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=unaksan&r=ua-hapan-round
+
+---
+
+## 용문산 (Yongmunsan)
+
+- 정상 / Peak: 가섭봉 정상석 (Gaseopbong Summit Stone) · 1157m
+- 지역 / Region: 경기 양평군 (Gyeonggi, Yangpyeong)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 37.56215, 127.5486
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/yongmunsan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=yongmunsan
+
+### 용문사 · 가섭봉 왕복 (Yongmunsa · Gaseopbong Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 어려움 (Hard)
+- 거리·시간 / Distance & Time: 7.6km · 걷는 시간 약 4시간 10분 (휴식 포함 약 4시간 45분) / 4h 10m on foot (4h 45m with breaks) · 상승 +940m
+- 출발 → 도착 / Start → Finish: 용문사 입구 → 용문사 입구 (Yongmunsa Entrance → Yongmunsa Entrance)
+- 경유·정상 지점 / High point: 가섭봉 정상석 (Gaseopbong Summit Stone)
+- 대중교통(출발) / Start transit: 용문사 종점 정류장 (Yongmunsa Terminus Bus Stop)
+- 주차장 / Parking: 용문산관광지 주차장
+- 설명: 용문사에서 출발해 긴 오르막을 지나 가섭봉 정상에 다녀오는 왕복 코스예요.
+- Summary: Start at Yongmunsa and take the long climb to Gaseopbong summit, returning the same way.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=yongmunsan&r=yms-sa-round
+
+---
+
+## 명지산 (Myeongjisan)
+
+- 정상 / Peak: 정상 (Summit) · 1267m
+- 지역 / Region: 경기 가평군 (Gyeonggi, Gapyeong)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 37.94153, 127.43221
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/myeongjisan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=myeongjisan
+
+### 익근리 · 명지산 왕복 (Ikgeun-ri · Myeongjisan Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 어려움 (Hard)
+- 거리·시간 / Distance & Time: 11.6km · 걷는 시간 약 5시간 20분 (휴식 포함 약 6시간) / 5h 20m on foot (6h with breaks) · 상승 +1050m
+- 출발 → 도착 / Start → Finish: 명지산 입구 → 명지산 입구 (Myeongjisan Entrance → Myeongjisan Entrance)
+- 경유·정상 지점 / High point: 명지산 정상 (Myeongjisan Summit)
+- 대중교통(출발) / Start transit: 명지산 입구(익근리) 정류장 (Myeongjisan Entrance(Ikgeun-ri) Bus Stop)
+- 주차장 / Parking: 명지산 익근리 주차장
+- 설명: 익근리 명지계곡을 따라 경기도의 대표 고산 명지산 정상에 오르는 코스예요.
+- Summary: Follow Myeongji Valley from Ikgeun-ri up to Gyeonggi’s signature high peak, Myeongjisan, and return the same way.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=myeongjisan&r=mj-ipgu-round
 
 ---
 
@@ -1092,6 +1196,51 @@
 - Summary: Climb via South Gate along the fortress wall and return via North Gate to the central rotary.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=namhansan&r=namhan-namun-bukmun
+
+---
+
+## 모락산 (Moraksan)
+
+- 정상 / Peak: 모락산 국기봉 (Moraksan Gukgibong) · 385m
+- 지역 / Region: 경기 의왕시 (Gyeonggi, Uiwang)
+- BAC 분류 / Group: 명산 100+
+- 좌표 / Coordinates: 37.368198, 126.976906
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/moraksan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=moraksan
+
+### 모락산 남측 · 국기봉 왕복 (Moraksan South · Gukgibong (Out and back))
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 쉬움 (Easy)
+- 거리·시간 / Distance & Time: 4.4km · 걷는 시간 약 1시간 50분 (휴식 포함 약 2시간 10분) / 1h 50m on foot (2h 10m with breaks) · 상승 +280m
+- 출발 → 도착 / Start → Finish: 모락산 남측 입구 → 모락산 남측 입구 (Moraksan South Entrance → Moraksan South Entrance)
+- 경유·정상 지점 / High point: 모락산 국기봉 (Moraksan Gukgibong)
+- 대중교통(출발) / Start transit: 모락산 입구(의왕) 정류장 (Moraksan Entrance(Uiwang) Bus Stop)
+- 설명: 의왕 남측 숲길을 따라 국기봉까지 가볍게 다녀오는 반나절 코스예요.
+- Summary: An easy half-day out-and-back walk along the southern forest trail in Uiwang to Gukgibong.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=moraksan&r=mr-ss-round
+
+---
+
+## 불곡산 (Bulgoksan)
+
+- 정상 / Peak: 불곡산 상봉 정상석 (Bulgoksan Sangbong Summit Stone) · 470m
+- 지역 / Region: 경기 양주시 (Gyeonggi, Yangju)
+- BAC 분류 / Group: 명산 100+
+- 좌표 / Coordinates: 37.799544, 127.025977
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/bulgoksan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=bulgoksan
+
+### 양주시청 방면 · 상봉 왕복 (Yangju City Hall · Sangbong (Out and back))
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 보통 (Moderate)
+- 거리·시간 / Distance & Time: 4km · 걷는 시간 약 1시간 45분 (휴식 포함 약 2시간 5분) / 1h 45m on foot (2h 5m with breaks) · 상승 +430m
+- 출발 → 도착 / Start → Finish: 양주시청 방면 입구 → 양주시청 방면 입구 (Yangju City Hall Entrance → Yangju City Hall Entrance)
+- 경유·정상 지점 / High point: 불곡산 상봉 (Bulgoksan Sangbong)
+- 대중교통(출발) / Start transit: 양주역 (1호선) (Yangju Station (Line 1))
+- 주차장 / Parking: 양주시청 공영주차장
+- 설명: 짧지만 아기자기한 암릉 조망이 펼쳐지는 불곡산 상봉 왕복 코스예요.
+- Summary: Short out-and-back hike to Bulgoksan Sangbong offering charming rocky ridge views.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=bulgoksan&r=bg-yanggok-round
 
 ---
 
@@ -1422,6 +1571,88 @@
 
 ---
 
+## 두타산 (Dutasan)
+
+- 정상 / Peak: 정상 (Summit) · 1353m
+- 지역 / Region: 강원 동해시·삼척시 (Gangwon, Donghae · Samcheok)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 37.42664, 129.00443
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/dutasan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=dutasan
+
+### 천은사 · 두타산 왕복 (Cheoneunsa · Dutasan Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 어려움 (Hard)
+- 거리·시간 / Distance & Time: 10.2km · 걷는 시간 약 4시간 30분 (휴식 포함 약 5시간 5분) / 4h 30m on foot (5h 5m with breaks) · 상승 +1160m
+- 출발 → 도착 / Start → Finish: 천은사주차장 → 천은사주차장 (Cheoneunsa Parking → Cheoneunsa Parking)
+- 경유·정상 지점 / High point: 두타산 정상 (Dutasan Summit)
+- 대중교통(출발) / Start transit: 천은사 입구 정류장 (Cheoneunsa Entrance Bus Stop)
+- 주차장 / Parking: 천은사주차장
+- 설명: 삼척 천은사주차장에서 출발해 두타산 정상까지 길게 오르내리는 대표 코스예요.
+- Summary: Long classic out-and-back route starting at Cheoneunsa Parking in Samcheok up to Dutasan summit.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=dutasan&r=dt-cheoneun-round
+
+---
+
+## 백덕산 (Baekdeoksan)
+
+- 정상 / Peak: 정상 (Summit) · 1350m
+- 지역 / Region: 강원 영월군·평창군 (Gangwon, Yeongwol · Pyeongchang)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 37.39643, 128.2935
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/baekdeoksan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=baekdeoksan
+
+### 문재 · 백덕산 왕복 (Munjae · Baekdeoksan Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 보통 (Moderate)
+- 거리·시간 / Distance & Time: 12.2km · 걷는 시간 약 4시간 55분 (휴식 포함 약 5시간 35분) / 4h 55m on foot (5h 35m with breaks) · 상승 +950m
+- 출발 → 도착 / Start → Finish: 문재 입구 → 문재 입구 (Munjae Entrance → Munjae Entrance)
+- 경유·정상 지점 / High point: 백덕산 정상 (Baekdeoksan Summit)
+- 대중교통(출발) / Start transit: 문재터널 정류장 (Munjae Tunnel Bus Stop)
+- 주차장 / Parking: 문재 쉼터 주차장
+- 설명: 겨울 설경으로 유명한 문재 능선을 따라 백덕산 정상에 오르는 코스예요.
+- Summary: Follow the Munjae ridge—well known for winter snowscapes—up to Baekdeoksan summit and back.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=baekdeoksan&r=bd-munjae-round
+
+---
+
+## 삼악산 (Samaksan)
+
+- 정상 / Peak: 용화봉 (Yonghwabong) · 654m
+- 지역 / Region: 강원 춘천시 (Gangwon, Chuncheon)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 37.83978, 127.66043
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/samaksan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=samaksan
+
+### 의암교차로 · 용화봉 최단 왕복 (Uiam Intersection · Yonghwabong Shortest Out and back)
+- 유형·난이도 / Type & Difficulty: 최단 코스 · 왕복 (Out and back) · 보통 (Moderate)
+- 거리·시간 / Distance & Time: 5.2km · 걷는 시간 약 2시간 30분 (휴식 포함 약 2시간 55분) / 2h 30m on foot (2h 55m with breaks) · 상승 +600m
+- 출발 → 도착 / Start → Finish: 의암교차로 입구 → 의암교차로 입구 (Uiam Intersection Entrance → Uiam Intersection Entrance)
+- 경유·정상 지점 / High point: 용화봉 (Yonghwabong)
+- 대중교통(출발) / Start transit: 의암교차로 정류장 (Uiam Intersection Bus Stop)
+- 주차장 / Parking: 삼악산 신흥사 입구 주차장
+- 설명: 의암호와 춘천 시내 조망이 시원한 용화봉을 가장 짧게 다녀오는 코스예요.
+- Summary: The shortest out-and-back route to Yonghwabong overlooking Uiamho Lake and Chuncheon.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=samaksan&r=sm-sinheung-round
+
+### 강촌유원지 → 용화봉 → 의암교차로 (Gangchon Resort → Yonghwabong → Uiam Intersection)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 편도 (Point to point) · 어려움 (Hard)
+- 거리·시간 / Distance & Time: 7.2km · 걷는 시간 약 3시간 20분 (휴식 포함 약 3시간 50분) / 3h 20m on foot (3h 50m with breaks) · 상승 +750m
+- 출발 → 도착 / Start → Finish: 강촌유원지 입구 → 의암교차로 입구 (Gangchon Resort Entrance → Uiam Intersection Entrance)
+- 경유·정상 지점 / High point: 용화봉 (Yonghwabong)
+- 대중교통(출발) / Start transit: 강촌유원지 정류장 (Gangchon Resort Bus Stop)
+- 대중교통(도착) / Return transit: 의암교차로 정류장 (Uiam Intersection Bus Stop)
+- 주차장 / Parking: 강촌유원지 주차장
+- 설명: 강촌유원지에서 능선을 넘어 의암교차로로 내려오는 인기 편도 코스예요.
+- Summary: Popular point-to-point hike starting at Gangchon Resort, crossing the ridge via Yonghwabong, and finishing at Uiam Intersection.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=samaksan&r=sm-gangchon-uiam
+
+---
+
 ## 오대산 (Odaesan)
 
 - 정상 / Peak: 비로봉 (Birobong) · 1565m
@@ -1543,6 +1774,30 @@
 
 ---
 
+## 함백산 (Hambaeksan)
+
+- 정상 / Peak: 정상 (Summit) · 1573m
+- 지역 / Region: 강원 태백시·정선군 (Gangwon, Taebaek · Jeongseon)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 37.16118, 128.9176
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/hambaeksan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=hambaeksan
+- 공식 통제 확인 / Official trail status: https://www.knps.or.kr/front/portal/safe/acsCtrList.do?menuNo=8000340
+
+### 만항재 · 함백산 왕복 (Manhangjae · Hambaeksan Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 쉬움 (Easy)
+- 거리·시간 / Distance & Time: 5.8km · 걷는 시간 약 2시간 15분 (휴식 포함 약 2시간 40분) / 2h 15m on foot (2h 40m with breaks) · 상승 +330m
+- 출발 → 도착 / Start → Finish: 만항재 입구 → 만항재 입구 (Manhangjae Entrance → Manhangjae Entrance)
+- 경유·정상 지점 / High point: 함백산 정상 (Hambaeksan Summit)
+- 대중교통(출발) / Start transit: 만항재 정류장 (Manhangjae Bus Stop)
+- 주차장 / Parking: 만항재 쉼터 주차장
+- 설명: 높은 출발점 만항재에서 백두대간 능선을 따라 정상에 다녀오는 완만한 코스예요.
+- Summary: Gentle ridge hike along the Baekdudaegan spine from high-elevation Manhangjae to Hambaeksan summit and back.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=hambaeksan&r=hb-manhang-round
+
+---
+
 ## 계룡산 (Gyeryongsan)
 
 - 정상 / Peak: 관음봉 (Gwaneumbong) · 766m
@@ -1592,6 +1847,76 @@
 
 ---
 
+## 대둔산 (Daedunsan)
+
+- 정상 / Peak: 마천대 (Macheondae) · 878m
+- 지역 / Region: 충남 논산시·완주군·금산군 (Chungnam, Nonsan · Wanju · Geumsan)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 36.12459, 127.32047
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/daedunsan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=daedunsan
+
+### 수락계곡 · 마천대 왕복 (Surak Valley · Macheondae Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 보통 (Moderate)
+- 거리·시간 / Distance & Time: 6.8km · 걷는 시간 약 3시간 (휴식 포함 약 3시간 25분) / 3h on foot (3h 25m with breaks) · 상승 +620m
+- 출발 → 도착 / Start → Finish: 수락계곡 입구 → 수락계곡 입구 (Surak Valley Entrance → Surak Valley Entrance)
+- 경유·정상 지점 / High point: 마천대 (Macheondae)
+- 대중교통(출발) / Start transit: 수락리 종점 정류장 (Surak-ri Terminus Bus Stop)
+- 주차장 / Parking: 수락계곡주차장
+- 설명: 수락계곡과 철계단을 따라 기암이 어우러진 마천대 정상에 다녀오는 코스예요.
+- Summary: Climb Surak Valley and iron stairs past rock formations to Macheondae summit and return the same way.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=daedunsan&r=dd-surak-round
+
+---
+
+## 용봉산 (Yongbongsan)
+
+- 정상 / Peak: 정상 (Summit) · 381m
+- 지역 / Region: 충남 홍성군·예산군 (Chungnam, Hongseong · Yesan)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 36.64366, 126.64925
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/yongbongsan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=yongbongsan
+
+### 용봉산 남측 · 정상 왕복 (Yongbongsan South · Summit (Out and back))
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 쉬움 (Easy)
+- 거리·시간 / Distance & Time: 3.2km · 걷는 시간 약 1시간 25분 (휴식 포함 약 1시간 40분) / 1h 25m on foot (1h 40m with breaks) · 상승 +320m
+- 출발 → 도착 / Start → Finish: 용봉산 남측 입구 → 용봉산 남측 입구 (Yongbongsan South Entrance → Yongbongsan South Entrance)
+- 경유·정상 지점 / High point: 용봉산 정상 (Yongbongsan Summit)
+- 대중교통(출발) / Start transit: 용봉산 입구 정류장 (Yongbongsan Entrance Bus Stop)
+- 주차장 / Parking: 용봉산 공영주차장
+- 설명: 짧은 산행으로 바위 능선과 탁 트인 평야 조망을 즐길 수 있는 코스예요.
+- Summary: Short hike across rocky ridges with sweeping views over the surrounding plains.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=yongbongsan&r=yb-main-round
+
+---
+
+## 도락산 (Doraksan)
+
+- 정상 / Peak: 정상 (Summit) · 964m
+- 지역 / Region: 충북 단양군 (Chungbuk, Danyang)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 36.8563, 128.31133
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/doraksan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=doraksan
+- 공식 통제 확인 / Official trail status: https://www.knps.or.kr/front/portal/safe/acsCtrList.do?menuNo=8000340
+
+### 상선암 · 도락산 왕복 (Sangseonam · Doraksan Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 어려움 (Hard)
+- 거리·시간 / Distance & Time: 6.6km · 걷는 시간 약 3시간 30분 (휴식 포함 약 4시간) / 3h 30m on foot (4h with breaks) · 상승 +750m
+- 출발 → 도착 / Start → Finish: 상선암주차장 → 상선암주차장 (Sangseonam Parking → Sangseonam Parking)
+- 경유·정상 지점 / High point: 도락산 정상 (Doraksan Summit)
+- 대중교통(출발) / Start transit: 가산2리 정류장 (Gasan 2-ri Bus Stop)
+- 주차장 / Parking: 상선암주차장
+- 설명: 상선암에서 제봉 바위 능선을 지나 도락산 정상에 오르는 코스예요.
+- Summary: Start at Sangseonam and cross the rocky Jebong ridge to Doraksan summit, returning the same way.
+- 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120600)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=doraksan&r=dr-sangseon-round
+
+---
+
 ## 속리산 (Songnisan)
 
 - 정상 / Peak: 천왕봉 (Cheonwangbong) · 1057m
@@ -1625,6 +1950,147 @@
 - Summary: Loop from Beopjusa past Munjangdae and along the main ridge to Cheonwangbong, returning via Talgoram.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120500)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=songnisan&r=sr-beopjusa-loop
+
+---
+
+## 월악산 (Woraksan)
+
+- 정상 / Peak: 영봉 (Yeongbong) · 1097m
+- 지역 / Region: 충북 제천시·충주시 (Chungbuk, Jecheon · Chungju)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 36.88608, 128.10585
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/woraksan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=woraksan
+- 공식 통제 확인 / Official trail status: https://www.knps.or.kr/front/portal/safe/acsCtrList.do?menuNo=8000340
+
+### 동창교(보덕암) · 영봉 최단 왕복 (Dongchanggyo (Bodeokam) · Yeongbong Shortest Out and back)
+- 유형·난이도 / Type & Difficulty: 최단 코스 · 왕복 (Out and back) · 어려움 (Hard)
+- 거리·시간 / Distance & Time: 9.2km · 걷는 시간 약 4시간 50분 (휴식 포함 약 5시간 25분) / 4h 50m on foot (5h 25m with breaks) · 상승 +1130m
+- 출발 → 도착 / Start → Finish: 동창교(보덕암) 입구 → 동창교(보덕암) 입구 (Dongchanggyo (Bodeokam) Entrance → Dongchanggyo (Bodeokam) Entrance)
+- 경유·정상 지점 / High point: 영봉 (Yeongbong)
+- 대중교통(출발) / Start transit: 동창교 정류장 (Dongchanggyo Bus Stop)
+- 주차장 / Parking: 보덕암 주차장
+- 설명: 보덕암을 지나 월악산 영봉까지 가장 짧게 오르는 코스지만 계단이 가팔라요.
+- Summary: The shortest route to Woraksan Yeongbong via Bodeokam, though the stairs are steep.
+- 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120600&vcursId=120600V002)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=woraksan&r=wa-dongchang-round
+
+### 덕주사 · 영봉 대표 왕복 (Deokjusa · Yeongbong Classic Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 어려움 (Hard)
+- 거리·시간 / Distance & Time: 10.8km · 걷는 시간 약 5시간 35분 (휴식 포함 약 6시간 15분) / 5h 35m on foot (6h 15m with breaks) · 상승 +1020m
+- 출발 → 도착 / Start → Finish: 덕주사 입구 → 덕주사 입구 (Deokjusa Entrance → Deokjusa Entrance)
+- 경유·정상 지점 / High point: 영봉 (Yeongbong)
+- 대중교통(출발) / Start transit: 덕주골 정류소 (Deokjugol Bus Stop)
+- 주차장 / Parking: 덕주사 입구 주차장
+- 설명: 덕주골에서 출발해 철계단과 능선을 거쳐 영봉 정상에 오르는 대표 코스예요.
+- Summary: Classic route from Deokjugol climbing iron stairs and the ridge to Yeongbong summit and back.
+- 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120600&vcursId=120600V001)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=woraksan&r=wa-deokju-round
+
+---
+
+## 금오산 (Geumosan)
+
+- 정상 / Peak: 현월봉 (Hyeonwolbong) · 977m
+- 지역 / Region: 경북 구미시·김천시·칠곡군 (Gyeongbuk, Gumi · Gimcheon · Chilgok)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 36.09179, 128.30023
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/geumosan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=geumosan
+
+### 대혜폭포 · 현월봉 왕복 (Daehye Falls · Hyeonwolbong Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 보통 (Moderate)
+- 거리·시간 / Distance & Time: 7.2km · 걷는 시간 약 3시간 20분 (휴식 포함 약 3시간 50분) / 3h 20m on foot (3h 50m with breaks) · 상승 +840m
+- 출발 → 도착 / Start → Finish: 금오산 공영주차장 → 금오산 공영주차장 (Geumosan Public Parking → Geumosan Public Parking)
+- 경유·정상 지점 / High point: 현월봉 (Hyeonwolbong)
+- 대중교통(출발) / Start transit: 금오산 도립공원 정류장 (Geumosan Provincial Park Bus Stop)
+- 주차장 / Parking: 금오산 공영주차장
+- 설명: 대혜폭포와 할딱고개를 거쳐 구미 금오산 정상 현월봉에 오르는 코스예요.
+- Summary: Pass Daehye Falls and Halttak Pass on the climb to Hyeonwolbong, the summit of Geumosan in Gumi.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=geumosan&r=go-main-round
+
+---
+
+## 비슬산 (Biseulsan)
+
+- 정상 / Peak: 천왕봉 (Cheonwangbong) · 1084m
+- 지역 / Region: 대구 달성군·청도군 (Daegu, Dalseong · Cheongdo)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 35.71545, 128.52379
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/biseulsan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=biseulsan
+
+### 유가사 · 천왕봉 왕복 (Yugasa · Cheonwangbong Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 보통 (Moderate)
+- 거리·시간 / Distance & Time: 6.2km · 걷는 시간 약 2시간 50분 (휴식 포함 약 3시간 15분) / 2h 50m on foot (3h 15m with breaks) · 상승 +720m
+- 출발 → 도착 / Start → Finish: 유가사주차장 → 유가사주차장 (Yugasa Parking → Yugasa Parking)
+- 경유·정상 지점 / High point: 천왕봉 (Cheonwangbong)
+- 대중교통(출발) / Start transit: 유가사 종점 정류장 (Yugasa Terminus Bus Stop)
+- 주차장 / Parking: 유가사 등산객 주차장
+- 설명: 유가사주차장에서 가파른 능선길을 올라 비슬산 천왕봉에 다녀오는 코스예요.
+- Summary: Climb the steep ridge trail from Yugasa Parking to Biseulsan Cheonwangbong and return the same way.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=biseulsan&r=bs-yugasa-round
+
+---
+
+## 주왕산 (Juwangsan)
+
+- 정상 / Peak: 주봉 (Main Peak) · 721m
+- 지역 / Region: 경북 청송군 (Gyeongbuk, Cheongsong)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 36.38935, 129.16239
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/juwangsan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=juwangsan
+- 공식 통제 확인 / Official trail status: https://www.knps.or.kr/front/portal/safe/acsCtrList.do?menuNo=8000340
+
+### 대전사 · 주봉 왕복 (Daejeonsa · Main Peak Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 보통 (Moderate)
+- 거리·시간 / Distance & Time: 3.6km · 걷는 시간 약 1시간 50분 (휴식 포함 약 2시간 10분) / 1h 50m on foot (2h 10m with breaks) · 상승 +430m
+- 출발 → 도착 / Start → Finish: 대전사 입구 → 대전사 입구 (Daejeonsa Entrance → Daejeonsa Entrance)
+- 경유·정상 지점 / High point: 주봉 (Main Peak)
+- 대중교통(출발) / Start transit: 주왕산 터미널 정류장 (Juwangsan Terminal Bus Stop)
+- 주차장 / Parking: 상의주차장
+- 설명: 대전사 뒤 전망대를 따라 기암을 보며 주봉에 다녀오는 코스예요.
+- Summary: Climb past the viewpoints behind Daejeonsa amid striking cliffs to Jubong (Main Peak) and return the same way.
+- 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120700)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=juwangsan&r=jw-daejeon-round
+
+---
+
+## 가지산 (Gajisan)
+
+- 정상 / Peak: 정상 (Summit) · 1241m
+- 지역 / Region: 울산 울주군·밀양시·청도군 (Ulsan, Ulju · Miryang · Cheongdo)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 35.61968, 129.00297
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/gajisan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=gajisan
+
+### 석남터널 · 가지산 최단 왕복 (Seoknam Tunnel · Gajisan Shortest Out and back)
+- 유형·난이도 / Type & Difficulty: 최단 코스 · 왕복 (Out and back) · 보통 (Moderate)
+- 거리·시간 / Distance & Time: 8.4km · 걷는 시간 약 3시간 45분 (휴식 포함 약 4시간 15분) / 3h 45m on foot (4h 15m with breaks) · 상승 +930m
+- 출발 → 도착 / Start → Finish: 석남터널 입구 → 석남터널 입구 (Seoknam Tunnel Entrance → Seoknam Tunnel Entrance)
+- 경유·정상 지점 / High point: 가지산 정상 (Gajisan Summit)
+- 대중교통(출발) / Start transit: 석남터널 정류장 (Seoknam Tunnel Bus Stop)
+- 주차장 / Parking: 석남터널 주차장
+- 설명: 쌀바위와 중봉을 거쳐 영남알프스 최고봉 가지산에 오르는 최단 코스예요.
+- Summary: The shortest route to Gajisan, the highest peak of the Yeongnam Alps, via Ssalbawi and Jungbong.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=gajisan&r=ga-seoknam-round
+
+### 호박소 · 가지산 대표 왕복 (Hobakso · Gajisan Classic Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 어려움 (Hard)
+- 거리·시간 / Distance & Time: 12.4km · 걷는 시간 약 5시간 20분 (휴식 포함 약 6시간) / 5h 20m on foot (6h with breaks) · 상승 +1070m
+- 출발 → 도착 / Start → Finish: 호박소주차장 → 호박소주차장 (Hobakso Parking → Hobakso Parking)
+- 경유·정상 지점 / High point: 가지산 정상 (Gajisan Summit)
+- 대중교통(출발) / Start transit: 호박소 입구 정류장 (Hobakso Entrance Bus Stop)
+- 주차장 / Parking: 호박소주차장
+- 설명: 호박소 계곡에서 능선을 타고 가지산 정상까지 길게 걷는 코스예요.
+- Summary: Long classic climb from Hobakso Valley up the ridge to Gajisan summit and back.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=gajisan&r=ga-hobak-round
 
 ---
 
@@ -1663,6 +2129,88 @@
 
 ---
 
+## 재약산 (Jaeyaksan)
+
+- 정상 / Peak: 수미봉 (Sumibong) · 1119m
+- 지역 / Region: 경남 밀양시·울주군 (Gyeongnam, Miryang · Ulju)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 35.54539, 128.98054
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/jaeyaksan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=jaeyaksan
+
+### 표충사 · 수미봉 왕복 (Pyochungsa · Sumibong Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 보통 (Moderate)
+- 거리·시간 / Distance & Time: 7.6km · 걷는 시간 약 3시간 20분 (휴식 포함 약 3시간 50분) / 3h 20m on foot (3h 50m with breaks) · 상승 +950m
+- 출발 → 도착 / Start → Finish: 표충사 입구 → 표충사 입구 (Pyochungsa Entrance → Pyochungsa Entrance)
+- 경유·정상 지점 / High point: 수미봉 (Sumibong)
+- 대중교통(출발) / Start transit: 표충사 정류장 (Pyochungsa Bus Stop)
+- 주차장 / Parking: 표충사 공영주차장
+- 설명: 표충사에서 시작해 재약산 수미봉에 다녀오는 영남알프스 인기 코스예요.
+- Summary: Popular Yeongnam Alps out-and-back hike from Pyochungsa to Jaeyaksan Sumibong.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=jaeyaksan&r=jy-pyochung-round
+
+---
+
+## 황매산 (Hwangmaesan)
+
+- 정상 / Peak: 정상 (Summit) · 1108m
+- 지역 / Region: 경남 합천군·산청군 (Gyeongnam, Hapcheon · Sancheong)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 35.49407, 127.97461
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/hwangmaesan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=hwangmaesan
+
+### 오토캠핑장 · 황매산 왕복 (Auto Campground · Hwangmaesan Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 보통 (Moderate)
+- 거리·시간 / Distance & Time: 8.8km · 걷는 시간 약 3시간 20분 (휴식 포함 약 3시간 50분) / 3h 20m on foot (3h 50m with breaks) · 상승 +670m
+- 출발 → 도착 / Start → Finish: 황매산 오토캠핑장 입구 → 황매산 오토캠핑장 입구 (Hwangmaesan Auto Campground Entrance → Hwangmaesan Auto Campground Entrance)
+- 경유·정상 지점 / High point: 황매산 정상 (Hwangmaesan Summit)
+- 대중교통(출발) / Start transit: 황매산 군립공원 정류장 (Hwangmaesan County Park Bus Stop)
+- 주차장 / Parking: 황매산 오토캠핑장 주차장
+- 설명: 탁 트인 철쭉·억새 평원을 지나 황매산 정상에 다녀오는 코스예요.
+- Summary: Cross open azalea and silver-grass meadows from the auto campground to Hwangmaesan summit and back.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=hwangmaesan&r=hm-auto-round
+
+---
+
+## 내장산 (Naejangsan)
+
+- 정상 / Peak: 신선봉 (Sinseonbong) · 763m
+- 지역 / Region: 전북 정읍시·순창군 (Jeonbuk, Jeongeup · Sunchang)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 35.47832, 126.88908
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/naejangsan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=naejangsan
+- 공식 통제 확인 / Official trail status: https://www.knps.or.kr/front/portal/safe/acsCtrList.do?menuNo=8000340
+
+### 일주문 · 신선봉 최단 왕복 (Iljumun Gate · Sinseonbong Shortest Out and back)
+- 유형·난이도 / Type & Difficulty: 최단 코스 · 왕복 (Out and back) · 보통 (Moderate)
+- 거리·시간 / Distance & Time: 6.4km · 걷는 시간 약 2시간 55분 (휴식 포함 약 3시간 20분) / 2h 55m on foot (3h 20m with breaks) · 상승 +540m
+- 출발 → 도착 / Start → Finish: 일주문 입구 → 일주문 입구 (Iljumun Gate Entrance → Iljumun Gate Entrance)
+- 경유·정상 지점 / High point: 신선봉 (Sinseonbong)
+- 대중교통(출발) / Start transit: 내장사 셔틀 정류장 (Naejangsa Shuttle Bus Stop)
+- 주차장 / Parking: 내장산 국립공원 유료주차장
+- 설명: 내장산 일주문에서 신선봉 정상까지 가장 짧게 다녀오는 왕복 코스예요.
+- Summary: The shortest out-and-back hike from Naejangsan Iljumun Gate up to Sinseonbong summit.
+- 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120800)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=naejangsan&r=nj-temple-round
+
+### 탐방안내소 · 신선봉 대표 왕복 (Visitor Center · Sinseonbong Classic Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 보통 (Moderate)
+- 거리·시간 / Distance & Time: 12km · 걷는 시간 약 5시간 5분 (휴식 포함 약 5시간 45분) / 5h 5m on foot (5h 45m with breaks) · 상승 +810m
+- 출발 → 도착 / Start → Finish: 내장산 탐방안내소 → 내장산 탐방안내소 (Naejangsan Visitor Center → Naejangsan Visitor Center)
+- 경유·정상 지점 / High point: 신선봉 (Sinseonbong)
+- 대중교통(출발) / Start transit: 내장산 터미널 정류장 (Naejangsan Terminal Bus Stop)
+- 주차장 / Parking: 내장산 국립공원 유료주차장
+- 설명: 탐방안내소에서 단풍 숲길을 따라 신선봉까지 다녀오는 대표 코스예요.
+- Summary: Classic out-and-back route following maple-lined forest trails from the visitor center to Sinseonbong.
+- 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120800)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=naejangsan&r=nj-main-round
+
+---
+
 ## 덕유산 (Deogyusan)
 
 - 정상 / Peak: 향적봉 (Hyangjeokbong) · 1614m
@@ -1696,6 +2244,76 @@
 - Summary: Climb through Chilyeon Valley to Dongyeopryeong, follow the main ridge to Hyangjeokbong, and return the same way.
 - 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121000)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=deogyusan&r=dy-anseong-round
+
+---
+
+## 마이산 (Maisan)
+
+- 정상 / Peak: 비룡대 (Biryongdae) · 686m
+- 지역 / Region: 전북 진안군 (Jeonbuk, Jinan)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 35.76358, 127.39674
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/maisan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=maisan
+
+### 북부주차장 · 비룡대 왕복 (North Parking · Biryongdae Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 보통 (Moderate)
+- 거리·시간 / Distance & Time: 8km · 걷는 시간 약 3시간 20분 (휴식 포함 약 3시간 45분) / 3h 20m on foot (3h 45m with breaks) · 상승 +310m
+- 출발 → 도착 / Start → Finish: 마이산 북부주차장 → 마이산 북부주차장 (Maisan North Parking → Maisan North Parking)
+- 경유·정상 지점 / High point: 비룡대 (Biryongdae)
+- 대중교통(출발) / Start transit: 마이산 북부 정류장 (Maisan North Bus Stop)
+- 주차장 / Parking: 마이산 북부주차장
+- 설명: 암마이봉과 탑사 조망이 돋보이는 마이산 비룡대 대표 왕복 코스예요.
+- Summary: Classic out-and-back hike to Maisan Biryongdae offering clear views of Ammaibong and Tapsa.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=maisan&r=ms-north-round
+
+---
+
+## 변산 (Byeonsan)
+
+- 정상 / Peak: 관음봉 (Gwaneumbong) · 424m
+- 지역 / Region: 전북 부안군 (Jeonbuk, Buan)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 35.62324, 126.5824
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/byeonsan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=byeonsan
+- 공식 통제 확인 / Official trail status: https://www.knps.or.kr/front/portal/safe/acsCtrList.do?menuNo=8000340
+
+### 내변산 · 관음봉 왕복 (Naebyeonsan · Gwaneumbong Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 보통 (Moderate)
+- 거리·시간 / Distance & Time: 6.6km · 걷는 시간 약 2시간 45분 (휴식 포함 약 3시간 10분) / 2h 45m on foot (3h 10m with breaks) · 상승 +630m
+- 출발 → 도착 / Start → Finish: 내변산주차장 → 내변산주차장 (Naebyeonsan Parking → Naebyeonsan Parking)
+- 경유·정상 지점 / High point: 관음봉 (Gwaneumbong)
+- 대중교통(출발) / Start transit: 내변산 탐방지원센터 정류장 (Naebyeonsan Ranger Station Bus Stop)
+- 주차장 / Parking: 내변산주차장
+- 설명: 내변산주차장에서 세봉 능선을 따라 서해 조망 관음봉에 오르는 코스예요.
+- Summary: Follow the Sebong ridge from Naebyeonsan Parking up to Gwaneumbong overlooking the West Sea.
+- 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121800)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=byeonsan&r=by-naebyeon-round
+
+---
+
+## 선운산 (Seonunsan)
+
+- 정상 / Peak: 수리봉 (Suribong) · 336m
+- 지역 / Region: 전북 고창군 (Jeonbuk, Gochang)
+- BAC 분류 / Group: 명산 100
+- 좌표 / Coordinates: 35.49859, 126.56902
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/seonunsan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=seonunsan
+
+### 선운산 입구 · 수리봉 왕복 (Seonunsan Entrance · Suribong Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 쉬움 (Easy)
+- 거리·시간 / Distance & Time: 5.8km · 걷는 시간 약 2시간 25분 (휴식 포함 약 2시간 45분) / 2h 25m on foot (2h 45m with breaks) · 상승 +280m
+- 출발 → 도착 / Start → Finish: 선운산 주차장 입구 → 선운산 주차장 입구 (Seonunsan Parking Entrance → Seonunsan Parking Entrance)
+- 경유·정상 지점 / High point: 수리봉 (Suribong)
+- 대중교통(출발) / Start transit: 선운산 버스터미널 (Seonunsan Bus Terminal)
+- 주차장 / Parking: 선운산 대형주차장
+- 설명: 고찰 선운사 숲길을 지나 완만하게 수리봉 정상에 다녀오는 코스예요.
+- Summary: Gentle climb past historic Seonunsa through shaded forest up to Suribong summit and back.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=seonunsan&r=sn-main-round
 
 ---
 
@@ -1880,6 +2498,52 @@
 
 ---
 
+## 계족산 (Gyejoksan)
+
+- 정상 / Peak: 정상석 (Summit Stone) · 424m
+- 지역 / Region: 대전 대덕구 장동 (Daejeon, Daedeok Jang-dong)
+- BAC 분류 / Group: 명산 100+
+- 좌표 / Coordinates: 36.38471, 127.43918
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/gyejoksan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=gyejoksan
+
+### 장동 방면 · 계족산 왕복 (Jang-dong · Gyejoksan (Out and back))
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 쉬움 (Easy)
+- 거리·시간 / Distance & Time: 3.4km · 걷는 시간 약 1시간 25분 (휴식 포함 약 1시간 40분) / 1h 25m on foot (1h 40m with breaks) · 상승 +330m
+- 출발 → 도착 / Start → Finish: 계족산 서측 입구 → 계족산 서측 입구 (Gyejoksan West Entrance → Gyejoksan West Entrance)
+- 경유·정상 지점 / High point: 계족산 정상석 (Gyejoksan Summit Stone)
+- 대중교통(출발) / Start transit: 장동 산림욕장 방면 정류장 (Jang-dong Forest Park toward Bus Stop)
+- 주차장 / Parking: 장동 산림욕장 주차장
+- 설명: 대전 장동 산림욕장 인근에서 정상석까지 가볍게 다녀오는 코스예요.
+- Summary: Light out-and-back hike from near Jang-dong Forest Park in Daejeon to the Gyejoksan summit stone.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=gyejoksan&r=gj-main-round
+
+---
+
+## 노고단 (Nogodan)
+
+- 정상 / Peak: 노고단 정상석 (Nogodan Summit Stone) · 1507m
+- 지역 / Region: 전남 구례군 (Jeonnam, Gurye)
+- BAC 분류 / Group: 명산 100+
+- 좌표 / Coordinates: 35.29364, 127.53207
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/nogodan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=nogodan
+
+### 성삼재 · 노고단 왕복 (Seongsamjae · Nogodan Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 쉬움 (Easy)
+- 거리·시간 / Distance & Time: 5.8km · 걷는 시간 약 1시간 50분 (휴식 포함 약 2시간 10분) / 1h 50m on foot (2h 10m with breaks) · 상승 +420m
+- 출발 → 도착 / Start → Finish: 성삼재주차장 → 성삼재주차장 (Seongsamjae Parking → Seongsamjae Parking)
+- 경유·정상 지점 / High point: 노고단 정상석 (Nogodan Summit Stone)
+- 대중교통(출발) / Start transit: 성삼재 정류장 (Seongsamjae Bus Stop)
+- 주차장 / Parking: 성삼재주차장
+- 설명: 성삼재에서 완만한 길을 따라 지리산 서부 능선 노고단에 오르는 코스예요.
+- Summary: Gentle walk from Seongsamjae to Nogodan on Jirisan’s western ridge and back.
+- 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120100&vcursId=120100V016)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=nogodan&r=ng-seongsam-round
+
+---
+
 ## 덕숭산 (Deoksungsan)
 
 - 정상 / Peak: 정상석 (Summit Stone) · 495m
@@ -1983,6 +2647,98 @@
 - Summary: Climb from Jeungsan Elementary School over the summit and descend to Balgudeok Village.
 - 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
 - 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=mindungsan&r=md2-jeungsan-balgudeok
+
+---
+
+## 발왕산 (Balwangsan)
+
+- 정상 / Peak: 평화봉 정상석 (Pyeonghwabong Summit Stone) · 1458m
+- 지역 / Region: 강원 평창군 (Gangwon, Pyeongchang)
+- BAC 분류 / Group: 명산 100+
+- 좌표 / Coordinates: 37.60694, 128.67083
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/balwangsan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=balwangsan
+
+### 발왕산 능선 · 평화봉 왕복 (Balwangsan Ridge · Pyeonghwabong Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 쉬움 (Easy)
+- 거리·시간 / Distance & Time: 3.4km · 걷는 시간 약 1시간 15분 (휴식 포함 약 1시간 30분) / 1h 15m on foot (1h 30m with breaks) · 상승 +370m
+- 출발 → 도착 / Start → Finish: 발왕산 능선 입구 → 발왕산 능선 입구 (Balwangsan Ridge Entrance → Balwangsan Ridge Entrance)
+- 경유·정상 지점 / High point: 평화봉 정상석 (Pyeonghwabong Summit Stone)
+- 대중교통(출발) / Start transit: 용평리조트 정류장 (Yongpyong Resort Bus Stop)
+- 주차장 / Parking: 용평리조트 주차장
+- 설명: 완만한 고산 능선을 따라 평화봉 정상석까지 가볍게 다녀오는 코스예요.
+- Summary: Gentle high-elevation ridge walk to the Pyeonghwabong summit stone and back.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=balwangsan&r=bw-gondola-round
+
+---
+
+## 승학산 (Seunghaksan)
+
+- 정상 / Peak: 정상석 (Summit Stone) · 496m
+- 지역 / Region: 부산 사하구 당리동 (Busan, Saha Dangni-dong)
+- BAC 분류 / Group: 명산 100+
+- 좌표 / Coordinates: 35.11677, 128.9799
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/seunghaksan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=seunghaksan
+
+### 동아대 방면 · 승학산 왕복 (Dong-A Univ. · Seunghaksan (Out and back))
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 보통 (Moderate)
+- 거리·시간 / Distance & Time: 5.8km · 걷는 시간 약 2시간 25분 (휴식 포함 약 2시간 45분) / 2h 25m on foot (2h 45m with breaks) · 상승 +390m
+- 출발 → 도착 / Start → Finish: 동아대 승학캠퍼스 방면 입구 → 동아대 승학캠퍼스 방면 입구 (Dong-A Univ. Seunghak Campus Entrance → Dong-A Univ. Seunghak Campus Entrance)
+- 경유·정상 지점 / High point: 승학산 정상석 (Seunghaksan Summit Stone)
+- 대중교통(출발) / Start transit: 하단역 (부산 1호선) (Hadan Station (Busan Line 1))
+- 설명: 억새 능선과 낙동강 하구 조망이 시원한 부산 승학산 왕복 코스예요.
+- Summary: Out-and-back hike on Busan’s Seunghaksan featuring silver-grass ridges and views over the Nakdong River estuary.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15108086/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=seunghaksan&r=sh-main-round
+
+---
+
+## 운문산 (Unmunsan)
+
+- 정상 / Peak: 정상석 (Summit Stone) · 1188m
+- 지역 / Region: 경북 청도군 운문면 (Gyeongbuk, Cheongdo Unmun-myeon)
+- BAC 분류 / Group: 명산 100+
+- 좌표 / Coordinates: 35.61551, 128.95972
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/unmunsan/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=unmunsan
+
+### 원서마을 · 운문산 왕복 (Wonseo Village · Unmunsan Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 어려움 (Hard)
+- 거리·시간 / Distance & Time: 9.6km · 걷는 시간 약 4시간 10분 (휴식 포함 약 4시간 45분) / 4h 10m on foot (4h 45m with breaks) · 상승 +1010m
+- 출발 → 도착 / Start → Finish: 원서마을 입구 → 원서마을 입구 (Wonseo Village Entrance → Wonseo Village Entrance)
+- 경유·정상 지점 / High point: 운문산 정상석 (Unmunsan Summit Stone)
+- 대중교통(출발) / Start transit: 원서 버스정류장 (Wonseo Bus Stop)
+- 주차장 / Parking: 원서마을 공터 주차장
+- 설명: 조용한 원서마을 숲길과 능선을 따라 운문산 정상에 다녀오는 코스예요.
+- Summary: Quiet forest and ridge hike from Wonseo Village up to Unmunsan summit and back.
+- 출처 / Source: 산림청 공식 GPX · 안내 한국등산트레킹지원센터 (https://www.data.go.kr/data/15098177/fileData.do)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=unmunsan&r=um-wonseo-round
+
+---
+
+## 제비봉 (Jebibong)
+
+- 정상 / Peak: 정상석 (Summit Stone) · 721m
+- 지역 / Region: 충북 단양군 단성면 (Chungbuk, Danyang Danseong-myeon)
+- BAC 분류 / Group: 명산 100+
+- 좌표 / Coordinates: 36.92172, 128.27123
+- 정적 페이지 / Page: https://lakefield10.github.io/Trail-Map-KR/m/jebibong/
+- 지도 열기 / Map: https://lakefield10.github.io/Trail-Map-KR/#m=jebibong
+- 공식 통제 확인 / Official trail status: https://www.knps.or.kr/front/portal/safe/acsCtrList.do?menuNo=8000340
+
+### 제비봉공원지킴터 · 정상 왕복 (Jebibong Ranger Post · Summit Out and back)
+- 유형·난이도 / Type & Difficulty: 대표 코스 · 왕복 (Out and back) · 보통 (Moderate)
+- 거리·시간 / Distance & Time: 4.4km · 걷는 시간 약 2시간 10분 (휴식 포함 약 2시간 30분) / 2h 10m on foot (2h 30m with breaks) · 상승 +540m
+- 출발 → 도착 / Start → Finish: 제비봉공원지킴터 → 제비봉공원지킴터 (Jebibong Ranger Post → Jebibong Ranger Post)
+- 경유·정상 지점 / High point: 제비봉 정상석 (Jebibong Summit Stone)
+- 대중교통(출발) / Start transit: 장회나루 정류장 (Janghoenaru Bus Stop)
+- 주차장 / Parking: 장회나루휴게소 주차장
+- 설명: 충주호 풍경을 내려다보며 가볍게 오르기 좋은 단양 대표 코스예요.
+- Summary: Popular easy Danyang hike overlooking Chungjuho Lake from Jebibong summit and back.
+- 출처 / Source: 산림청 공식 GPX · 안내 국립공원공단 (https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120600)
+- 지도 링크 / Map URL: https://lakefield10.github.io/Trail-Map-KR/#m=jebibong&r=jb-janghoe-round
 
 ---
 
