@@ -357,7 +357,7 @@
 - 대중교통(출발) / Start transit: 제주 281번(제주시·서귀포) / 181·182번 급행버스 (Jeju Bus 281(Jeju·Seogwipo) / Bus 181·182)
 - 대중교통(도착) / Return transit: 제주 475번 버스 (관음사탐방로입구) (Jeju Bus 475 (Gwaneumsa Trail Entrance))
 - 주차장 / Parking: 성판악 주차장 (1시간 1,000원 · 하루 최대 13,000원) / 만차 시 제주국제대 환승주차장 (199면)
-- 예약 / Reservation: 사전 예약 필요 (Reservation required)
+- 예약 / Reservation required — 진달래밭에서 백록담까지 가려면 미리 예약해야 해요. 입산할 때 각자 예약 QR코드와 신분증을 보여 주세요. https://visithalla.jeju.go.kr/main/main.do?language=ko_KR
 - 공식 통제 시각 / Cutoffs: 진달래밭 통제소 (동절기 11:30 / 하절기 12:30) · 백록담 정상 하산 마감 (동절기 13:30 / 하절기 14:30)
 - 설명: 완만한 숲길로 체력을 아껴 백록담에 오른 뒤, 관음사 화산 계곡으로 내려오는 코스예요.
 - Summary: Climb from Seongpanak to Baengnokdam and descend through the Gwaneumsa valley.
@@ -371,7 +371,7 @@
 - 경유·정상 지점 / High point: 백록담 (Baengnokdam)
 - 대중교통(출발) / Start transit: 제주 281번(제주시·서귀포) / 181·182번 급행버스 (Jeju Bus 281(Jeju·Seogwipo) / Bus 181·182)
 - 주차장 / Parking: 성판악 주차장 (1시간 1,000원 · 하루 최대 13,000원) / 만차 시 제주국제대 환승주차장 (199면)
-- 예약 / Reservation: 사전 예약 필요 (Reservation required)
+- 예약 / Reservation required — 진달래밭에서 백록담까지 가려면 미리 예약해야 해요. 입산할 때 각자 예약 QR코드와 신분증을 보여 주세요. https://visithalla.jeju.go.kr/main/main.do?language=ko_KR
 - 공식 통제 시각 / Cutoffs: 진달래밭 통제소 (동절기 11:30 / 하절기 12:30) · 백록담 정상 하산 마감 (동절기 13:30 / 하절기 14:30)
 - 설명: 관음사보다 경사가 훨씬 완만해 같은 백록담 코스 중 체력 부담이 가장 적어요. 긴 돌길과 데크가 이어져요.
 - Summary: Climb from Seongpanak to Baengnokdam on long rocky paths and boardwalks, then return the same way.
@@ -385,7 +385,7 @@
 - 경유·정상 지점 / High point: 백록담 (Baengnokdam)
 - 대중교통(출발) / Start transit: 제주 475번 버스 (관음사탐방로입구) (Jeju Bus 475 (Gwaneumsa Trail Entrance))
 - 주차장 / Parking: 관음사지구 주차장 (1시간 1,000원 · 하루 최대 13,000원)
-- 예약 / Reservation: 사전 예약 필요 (Reservation required)
+- 예약 / Reservation required — 삼각봉에서 백록담까지 가려면 미리 예약해야 해요. 입산할 때 각자 예약 QR코드와 신분증을 보여 주세요. https://visithalla.jeju.go.kr/main/main.do?language=ko_KR
 - 공식 통제 시각 / Cutoffs: 삼각봉 통제소 (동절기 11:30 / 하절기 12:30) · 백록담 정상 하산 마감 (동절기 13:30 / 하절기 14:30)
 - 설명: 출발 고도가 낮아(+1,327m 상승) 오르막이 길고 가팔라요. 대신 삼각봉과 용진각 계곡을 지나요.
 - Summary: Long, steep climb from Gwaneumsa past Samgakbong and volcanic valleys to Baengnokdam, returning the same way.
@@ -400,7 +400,7 @@
 - 대중교통(출발) / Start transit: 제주 240번 버스 (영실매표소 하차) (Jeju Bus 240 (Yeongsil Ticket Office))
 - 대중교통(도착) / Return transit: 제주 240번 버스 (어리목 입구) (Jeju Bus 240 (Eorimok Entrance))
 - 주차장 / Parking: 영실휴게소 주차장 (1시간 1,000원 · 하루 최대 13,000원)
-- 공식 통제 시각 / Cutoffs: 영실/어리목 입산 마감 (동절기 12:00 / 하절기 14:00)
+- 공식 통제 시각 / Cutoffs: 영실 입산 마감 (동절기 12:00 / 하절기 15:00) · 윗세오름 하산 마감 (동절기 15:00 / 하절기 17:00)
 - 설명: 영실에서 윗세오름을 거쳐 어리목으로 내려와요. 백록담은 지나지 않아요.
 - Summary: Hike from Yeongsil to Eorimok via Witseoreum. This route does not visit Baengnokdam.
 - 출처 / Source: 오픈스트리트맵 경로 · 안내 제주특별자치도 한라산국립공원 (https://visithalla.jeju.go.kr/contents/contents.do?id=60&language=ko_KR)

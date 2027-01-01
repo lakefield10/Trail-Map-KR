@@ -2049,7 +2049,7 @@
           },
           "label": {
             "ko": "최단 시간",
-            "en": "Shortest"
+            "en": "Fastest"
           },
           "trip": {
             "ko": "왕복",
@@ -2154,7 +2154,7 @@
           },
           "label": {
             "ko": "최단 거리",
-            "en": "Shortest"
+            "en": "Shortest distance"
           },
           "trip": {
             "ko": "왕복",
@@ -2311,11 +2311,19 @@
           "cutoffs": [
             {
               "name": {
-                "ko": "영실/어리목 입산 마감",
-                "en": "Yeongsil/Eorimok Ipsan Magam"
+                "ko": "영실 입산 마감",
+                "en": "Yeongsil Entry Cutoff"
               },
               "winter": "12:00",
-              "summer": "14:00"
+              "summer": "15:00"
+            },
+            {
+              "name": {
+                "ko": "윗세오름 하산 마감",
+                "en": "Witseoreum Descent Cutoff"
+              },
+              "winter": "15:00",
+              "summer": "17:00"
             }
           ],
           "source": {
@@ -2427,7 +2435,7 @@
             {
               "name": {
                 "ko": "오색 탐방지원센터 입산 마감",
-                "en": "Osaek Ranger Station Ipsan Magam"
+                "en": "Osaek Ranger Station Entry Cutoff"
               },
               "winter": "11:00",
               "summer": "12:00"
@@ -2512,7 +2520,7 @@
             {
               "name": {
                 "ko": "한계령 입산 마감",
-                "en": "Hangyeryeong Ipsan Magam"
+                "en": "Hangyeryeong Entry Cutoff"
               },
               "winter": "11:00",
               "summer": "12:00"
@@ -2769,7 +2777,7 @@
             {
               "name": {
                 "ko": "중산리 입산 마감",
-                "en": "Jungsanri Ipsan Magam"
+                "en": "Jungsanri Entry Cutoff"
               },
               "winter": "11:00",
               "summer": "12:00"
@@ -3034,7 +3042,7 @@
             {
               "name": {
                 "ko": "동절기 입산 마감 (매표소)",
-                "en": "Dongjeolgi Ipsan Magam (Ticket Office)"
+                "en": "Ticket Office Entry Cutoff"
               },
               "winter": "14:00",
               "summer": "15:00"
